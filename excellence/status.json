@@ -1,0 +1,465 @@
+{
+  "project": "vibereference",
+  "types": [
+    "site"
+  ],
+  "repos": [
+    "Data-Advantage/VibeReference"
+  ],
+  "domains": [
+    "vibereference.com",
+    "www.vibereference.com"
+  ],
+  "standard_version": "1.4.0",
+  "audited_at": "2026-12-13",
+  "round": 1,
+  "meets_standard": false,
+  "summary": {
+    "P0": {
+      "pass": 2,
+      "fail": 1,
+      "unknown": 1,
+      "n/a": 5
+    },
+    "P1": {
+      "pass": 10,
+      "fail": 21,
+      "unknown": 16,
+      "n/a": 3
+    },
+    "P2": {
+      "pass": 1,
+      "fail": 9,
+      "unknown": 15,
+      "n/a": 1
+    }
+  },
+  "results": {
+    "WRK-01": {
+      "result": "pass",
+      "evidence": "PR #9 body names no deploy step for Michael; Cloudflare Workers Builds check run deploys main (commit ec33fca), Vercel git integration also builds main.",
+      "checked_at": "2026-12-13"
+    },
+    "WRK-02": {
+      "result": "pass",
+      "evidence": "Only open PR is #8 (external contributor, 2026-10-28) and its checks are failing, so no green PR is waiting on a merge.",
+      "checked_at": "2026-12-13"
+    },
+    "WRK-03": {
+      "result": "unknown",
+      "evidence": "Task lists and agent reports live outside the repo. Settle by reading the project's Tasks page and recent reports.",
+      "checked_at": "2026-12-13"
+    },
+    "WRK-04": {
+      "result": "unknown",
+      "evidence": "No task list in the repo. Settle by reading open questions on the Tasks page.",
+      "checked_at": "2026-12-13"
+    },
+    "WRK-05": {
+      "result": "unknown",
+      "evidence": "Reports are outside the repo. Spot-check recent agent reports for sources.",
+      "checked_at": "2026-12-13"
+    },
+    "WRK-06": {
+      "result": "unknown",
+      "evidence": "Reports are outside the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "WRK-07": {
+      "result": "unknown",
+      "evidence": "No status report in the repo. PR #8 (failing checks, idle since 2026-10-28) has no recorded decision.",
+      "checked_at": "2026-12-13"
+    },
+    "WRK-08": {
+      "result": "unknown",
+      "evidence": "Naming in sessions and channels is outside the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "WRK-09": {
+      "result": "unknown",
+      "evidence": "Closed tasks and threads are outside the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "PRD-01": {
+      "result": "fail",
+      "evidence": "No docs/brand.md on main. .interface-design/system.md says indigo #6366F1 primary, live CSS (app/globals.css) uses blue #2563EB; Geist is loaded but not applied (font-sans not mapped).",
+      "checked_at": "2026-12-13"
+    },
+    "PRD-02": {
+      "result": "n/a",
+      "evidence": "The site sells nothing and shows no prices of its own; third-party prices in articles are editorial.",
+      "checked_at": "2026-12-13"
+    },
+    "PRD-03": {
+      "result": "fail",
+      "evidence": "No page or redesign PR links a design canvas or decision (PRs #1 to #9).",
+      "checked_at": "2026-12-13"
+    },
+    "PRD-04": {
+      "result": "pass",
+      "evidence": "No image over 300 KB in public/ or app/ (og-image.png is 35 KB, 1200x630; icon is SVG).",
+      "checked_at": "2026-12-13"
+    },
+    "PRD-05": {
+      "result": "unknown",
+      "evidence": "PageSpeed Insights API returned 429 (daily quota exceeded). Settle with Lighthouse mobile from a browser.",
+      "checked_at": "2026-12-13"
+    },
+    "PRD-06": {
+      "result": "unknown",
+      "evidence": "Same PageSpeed block; no axe run. Settle with Lighthouse/axe in a browser.",
+      "checked_at": "2026-12-13"
+    },
+    "PRD-07": {
+      "result": "unknown",
+      "evidence": "No browser run at 375 px this round. Settle with Playwright or a browser.",
+      "checked_at": "2026-12-13"
+    },
+    "PRD-09": {
+      "result": "fail",
+      "evidence": "No Claude Design System artifact named VibeReference (artifact list search returned none).",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-01": {
+      "result": "fail",
+      "evidence": "Live domain is still served by Vercel (Cloudflare DNS: www CNAME to vercel-dns-016.com, apex A 216.150.1.1, both unproxied; no Workers custom domain). Migration in progress: wrangler.jsonc and worker/ landed in PR #9 (ec33fca) and Workers Builds succeeds. Static site, so Convex/Clerk not needed.",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-02": {
+      "result": "fail",
+      "evidence": "DNS still points at Vercel (see ENG-01) and there is no dated migration plan in docs/decisions/. Repo side is done: vercel.json and @vercel/analytics removed in ec33fca.",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-03": {
+      "result": "fail",
+      "evidence": "Core packages are current (next 16.2.6, react 19.2.6, tailwind 4) and Node is pinned in .node-version, but npm not pnpm, no engines field, and no agent file with a stack versions section on main.",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-04": {
+      "result": "fail",
+      "evidence": "Next.js static export, no astro.config.*, no decision record for the exception. Migration to Cloudflare in progress keeps Next.js.",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-06": {
+      "result": "fail",
+      "evidence": "CI (content-validation.yml) runs validate, lint and next build (typecheck); latest main green. No unit tests; branch protection could not be read (403) and repo rulesets list is empty.",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-07": {
+      "result": "pass",
+      "evidence": "scripts/validate-content.mjs runs in CI (content-validation.yml) and in npm run build.",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-08": {
+      "result": "unknown",
+      "evidence": "No rebrand in recent history to judge.",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-10": {
+      "result": "fail",
+      "evidence": "Remote branches feat/git-articles-DAT-1192, feat/npm-vs-pnpm-article and feat/vibe-coding-articles remain after their PRs (#4 to #6) merged in April 2026.",
+      "checked_at": "2026-12-13"
+    },
+    "ENG-11": {
+      "result": "n/a",
+      "evidence": "The site sends no email: no send code, SPF is v=spf1 -all and DMARC p=reject.",
+      "checked_at": "2026-12-13"
+    },
+    "SEC-01": {
+      "result": "pass",
+      "evidence": "Full history (664 commits, package-lock excluded) has no live-key patterns; only placeholder example keys inside two tutorial articles. No .env file committed (note: .gitignore covers .env*.local only).",
+      "checked_at": "2026-12-13"
+    },
+    "SEC-03": {
+      "result": "fail",
+      "evidence": "No token list in docs (no docs/operations.md).",
+      "checked_at": "2026-12-13"
+    },
+    "SEC-04": {
+      "result": "unknown",
+      "evidence": "GitHub org two-factor setting is not readable from this session (403). Settle on the org security page.",
+      "checked_at": "2026-12-13"
+    },
+    "SEC-05": {
+      "result": "fail",
+      "evidence": "No dependabot.yml or renovate.json and no audit step in CI.",
+      "checked_at": "2026-12-13"
+    },
+    "SEC-07": {
+      "result": "n/a",
+      "evidence": "No teardown yet. The Vercel project teardown after cutover will need a dependency list and rollback.",
+      "checked_at": "2026-12-13"
+    },
+    "SEC-08": {
+      "result": "n/a",
+      "evidence": "Static site with no forms or public endpoints.",
+      "checked_at": "2026-12-13"
+    },
+    "DEP-01": {
+      "result": "pass",
+      "evidence": "Merge to main triggers Cloudflare Workers Builds (check run 'Workers Builds: vibereference' success on ec33fca) and the Vercel git integration.",
+      "checked_at": "2026-12-13"
+    },
+    "DEP-02": {
+      "result": "pass",
+      "evidence": "Vercel builds a preview per commit (status on ec33fca); Workers Builds also runs on pushes.",
+      "checked_at": "2026-12-13"
+    },
+    "DEP-03": {
+      "result": "fail",
+      "evidence": "No rollback workflow or documented command (for example wrangler rollback).",
+      "checked_at": "2026-12-13"
+    },
+    "DEP-05": {
+      "result": "unknown",
+      "evidence": "Branch protection returns 403; repo rulesets list is empty. Settle in repo settings.",
+      "checked_at": "2026-12-13"
+    },
+    "DEP-06": {
+      "result": "fail",
+      "evidence": "Workflow has no concurrency group, no retention-days and no path filters.",
+      "checked_at": "2026-12-13"
+    },
+    "DEP-07": {
+      "result": "fail",
+      "evidence": "No post-deploy smoke step.",
+      "checked_at": "2026-12-13"
+    },
+    "DEP-08": {
+      "result": "pass",
+      "evidence": "Zone has two hostnames: www serves the site (200 via WebFetch) and the apex resolves to the same site with canonical www. TXT records are not hostnames.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-01": {
+      "result": "unknown",
+      "evidence": "A google-site-verification TXT record exists on the apex, so Search Console is likely set up; Ahrefs project and digest coverage not checkable here.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-02": {
+      "result": "pass",
+      "evidence": "robots.txt allows all and lists the sitemap; Cloudflare bot fight mode off and AI bot protection disabled on the zone (records are unproxied anyway).",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-03": {
+      "result": "fail",
+      "evidence": "Validator baseline carries 129 internalLink.missingTarget issues; live llms.txt points to /prompts and /tools, which do not exist (404). Sitemap has 518 URLs, not all fetched.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-04": {
+      "result": "pass",
+      "evidence": "Static export; WebFetch of the home page and /guides returns the h1 and body text in HTML.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-05": {
+      "result": "fail",
+      "evidence": "Home page has no JSON-LD (WebFetch); no Organization or WebSite markup; topic Article markup (app/[category]/[topic]/page.tsx at 7bbc75e) lacks headline, publisher and dateModified.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-06": {
+      "result": "pass",
+      "evidence": "Canonical tags on every template (metadata alternates); apex to www permanent redirect configured (Vercel config at 7bbc75e, Worker 308 in ec33fca); apex fetch shows canonical www.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-07": {
+      "result": "unknown",
+      "evidence": "Needs the Ahrefs orphan page report.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-08": {
+      "result": "fail",
+      "evidence": "/llms.txt returns 200 but describes a prompt library and sections (/prompts, /tools) that don't exist; no Ask AI links.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-10": {
+      "result": "fail",
+      "evidence": "Home shows '506+ articles' and 'expert-written'; site description says '150+ educational articles' (conflicts); llms.txt says 'Every prompt has been tested building real products'; README claims success stories without sources.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-11": {
+      "result": "fail",
+      "evidence": "Vercel production built from ec33fca drops @vercel/analytics, and Cloudflare Web Analytics auto-install can't inject because DNS is unproxied, so the live site likely has no analytics right now. No conversion events documented.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-12": {
+      "result": "fail",
+      "evidence": "No docs/launch.md or linked promotion plan.",
+      "checked_at": "2026-12-13"
+    },
+    "SEO-13": {
+      "result": "fail",
+      "evidence": "No docs/brandscript.md or docs/icp.md; live home headline 'Curated AI Development Resources' does not come from a brandscript.",
+      "checked_at": "2026-12-13"
+    },
+    "BIL-05": {
+      "result": "n/a",
+      "evidence": "No ads.",
+      "checked_at": "2026-12-13"
+    },
+    "BIL-06": {
+      "result": "n/a",
+      "evidence": "No affiliate links found in app/ or content/.",
+      "checked_at": "2026-12-13"
+    },
+    "OBS-01": {
+      "result": "fail",
+      "evidence": "Worker observability is enabled in wrangler.jsonc, but there is no error alert or digest.",
+      "checked_at": "2026-12-13"
+    },
+    "OBS-02": {
+      "result": "fail",
+      "evidence": "No uptime monitor listed (no docs/operations.md).",
+      "checked_at": "2026-12-13"
+    },
+    "OBS-03": {
+      "result": "fail",
+      "evidence": "No cost register.",
+      "checked_at": "2026-12-13"
+    },
+    "OBS-04": {
+      "result": "unknown",
+      "evidence": "The Vercel project becomes idle after DNS cutover; check then.",
+      "checked_at": "2026-12-13"
+    },
+    "OBS-05": {
+      "result": "n/a",
+      "evidence": "No cost or savings claims in PRs.",
+      "checked_at": "2026-12-13"
+    },
+    "DOC-01": {
+      "result": "fail",
+      "evidence": "No AGENTS.md or CLAUDE.md on main.",
+      "checked_at": "2026-12-13"
+    },
+    "DOC-02": {
+      "result": "fail",
+      "evidence": "README describes a 5-day no-code journey with dead links (0-learn/, 1-create/ etc. don't exist), recommends a Vercel default stack, and makes unsourced success claims.",
+      "checked_at": "2026-12-13"
+    },
+    "DOC-03": {
+      "result": "fail",
+      "evidence": "No docs/decisions/ (Next.js instead of Astro, hosting migration plan).",
+      "checked_at": "2026-12-13"
+    },
+    "DOC-04": {
+      "result": "fail",
+      "evidence": "No docs/operations.md.",
+      "checked_at": "2026-12-13"
+    },
+    "DOC-06": {
+      "result": "unknown",
+      "evidence": "handoffs/ exists; whether the hosting migration has a current handoff note is not visible in this repo.",
+      "checked_at": "2026-12-13"
+    },
+    "LEG-01": {
+      "result": "fail",
+      "evidence": "https://www.vibereference.com/policy and /terms return client errors (not found); footer has no legal links; no /privacy either.",
+      "checked_at": "2026-12-13"
+    },
+    "LEG-02": {
+      "result": "pass",
+      "evidence": "No ad or tracking scripts; the only analytics is cookie-free (Vercel Web Analytics, now Cloudflare Web Analytics). Not tested from an EU location.",
+      "checked_at": "2026-12-13"
+    },
+    "LEG-03": {
+      "result": "n/a",
+      "evidence": "No health data.",
+      "checked_at": "2026-12-13"
+    },
+    "LEG-04": {
+      "result": "n/a",
+      "evidence": "The domain sends no email (SPF -all, DMARC p=reject).",
+      "checked_at": "2026-12-13"
+    },
+    "AIX-02": {
+      "result": "fail",
+      "evidence": ".agents/skills/ present, but no AGENTS.md links the playbook.",
+      "checked_at": "2026-12-13"
+    },
+    "AIX-04": {
+      "result": "unknown",
+      "evidence": "Article publish workflow lives in skills/vibereference-article; stop points for risky steps not reviewed this round.",
+      "checked_at": "2026-12-13"
+    },
+    "AIX-05": {
+      "result": "pass",
+      "evidence": "Repeated article work has a skill (skills/vibereference-article/SKILL.md).",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-01": {
+      "result": "unknown",
+      "evidence": "Portfolio-level; not checkable from the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-02": {
+      "result": "unknown",
+      "evidence": "Portfolio-level; not checkable from the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-03": {
+      "result": "unknown",
+      "evidence": "Not checkable from the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-04": {
+      "result": "unknown",
+      "evidence": "Not checkable from the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-05": {
+      "result": "unknown",
+      "evidence": "Not checkable from the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-06": {
+      "result": "unknown",
+      "evidence": "Not checkable from the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-07": {
+      "result": "unknown",
+      "evidence": "Not checkable from the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-08": {
+      "result": "fail",
+      "evidence": "No AGENTS.md or CLAUDE.md carrying or linking the working agreement.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-09": {
+      "result": "unknown",
+      "evidence": "Deploys use the Workers Builds and Vercel integrations (no per-repo token in workflows); the daily connector check routine is not visible from the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "CLD-10": {
+      "result": "unknown",
+      "evidence": "Claude Code environment settings are outside the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "TLK-01": {
+      "result": "unknown",
+      "evidence": "Agent messages to Michael are outside the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "TLK-02": {
+      "result": "unknown",
+      "evidence": "Agent messages to Michael are outside the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "TLK-03": {
+      "result": "unknown",
+      "evidence": "Agent messages to Michael are outside the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "TLK-04": {
+      "result": "unknown",
+      "evidence": "Agent messages to Michael are outside the repo.",
+      "checked_at": "2026-12-13"
+    },
+    "TLK-05": {
+      "result": "unknown",
+      "evidence": "No drafts in his name in this repo.",
+      "checked_at": "2026-12-13"
+    }
+  },
+  "waivers": {}
+}
