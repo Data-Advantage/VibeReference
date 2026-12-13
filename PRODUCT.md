@@ -34,6 +34,6 @@ Live at vibereference.com. Content site. SEO-first distribution. The strongest e
 - **Editorial model**: Cluster content by builder intent and workflow shape, not by vendor alphabet.
 - **Canonical page types**: Reuse a tight set of taxonomy explainers, product family pages, variant pages, comparison pages, and workflow/deployment guides.
 - **Agent coverage strategy**: Keep strong cloud-agent coverage, then fill the local/self-hosted gap before adding long-tail vendor pages.
-- **Stack**: Next.js, static. No Convex or Clerk.
+- **Stack**: Next.js, static export. No Convex or Clerk. Hosting is moving from Vercel to Cloudflare (separate task); the playbook default for content sites is Astro on Cloudflare (ENG-04).
 - **Tier 2 social**: SEO-first. Share via DA hub.
-- **Ecosystem play**: VibeReference (choose workflow and tools) → VibeWeek (build with them) → LaunchWeek (launch the product).
+- **Ecosystem play**: VibeReference (choose the workflow and tools) → VibeWeek (build your product in 5 days) → LaunchWeek (launch it and keep it running). Copy follows `docs/icp.md` and `docs/brandscript.md` (2026-12-13).
