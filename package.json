@@ -8,10 +8,11 @@
     "start": "next start",
     "lint": "eslint .",
     "validate:content": "node scripts/validate-content.mjs",
-    "validate:content:update": "node scripts/validate-content.mjs --update-baseline"
+    "validate:content:update": "node scripts/validate-content.mjs --update-baseline",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
   },
   "dependencies": {
-    "@vercel/analytics": "^2.0.1",
     "gray-matter": "^4.0.3",
     "next": "16.2.6",
     "react": "19.2.6",
@@ -30,11 +31,12 @@
     "eslint-config-next": "16.2.6",
     "postcss": "^8.5.12",
     "tailwindcss": "^4.2.4",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "wrangler": "^4.173.1"
   },
   "overrides": {
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
-    "postcss": "$postcss"
+    "postcss": "^8.5.12"
   }
 }

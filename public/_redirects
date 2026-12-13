@@ -1,0 +1,7 @@
+/ai-models/anthropic-developer /ai-models/claude 308
+/ai-models/openai-developer /ai-models/openai-gpt 308
+/ai-models/chatgpt /ai-models/openai-gpt 308
+/ai-models/openai-o /ai-models/openai-gpt 308
+/ai-models/cohere /ai-models 308
+/ai-models/perplexity /ai-models 308
+/ai-models/cerebras /ai-models 308
