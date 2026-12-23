@@ -11,5 +11,13 @@
     "not_found_handling": "404-page"
   },
   "workers_dev": true,
+  // Deploying this replaces the apex A and www CNAME records in Cloudflare DNS.
+  "routes": [
+    { "pattern": "www.vibereference.com", "custom_domain": true },
+    { "pattern": "vibereference.com", "custom_domain": true }
+  ],
+  // Without this, local preview takes the first route as its host and
+  // redirects to the public site.
+  "dev": { "host": "localhost" },
   "observability": { "enabled": true }
 }
