@@ -17,6 +17,7 @@ If you're building telehealth, online tutoring, customer support video, virtual 
 | Vonage Video API | Formerly OpenTok / TokBox | Free trial | $0.004/min+ | Medium | Long-standing alt |
 | AWS Chime SDK | AWS-native | Pay-per-use | $0.0017/min+ | Medium | AWS-locked |
 | Stream Video | Stream.io's video product | Free trial | $0.004/min+ | High | Existing Stream chat users |
+| Sendbird Calls | Chat-paired 1:1 & group calls | Up to 20K P2P voice mins | $0.0010/min voice · $0.0014/min P2P video ($0.0035 relayed) | Medium | Chat + calling in one vendor; ringing 1:1 calls |
 | Whereby Embedded | Simple iframe-based | Free trial | $9.99/host/mo | High | Quick embed; small-group |
 | Jitsi Meet | OSS self-hostable | Free OSS | $0 + hosting | Very high | OSS purists |
 | MediaSoup | Low-level WebRTC OSS | Free OSS | $0 + ops | Medium | Custom infra builders |
@@ -37,6 +38,7 @@ Right tools:
 - **LiveKit** — OSS + cloud; AI-native
 - **Twilio Video** — established; Twilio ecosystem
 - **Whereby Embedded** — quick embed if you want simple
+- **Sendbird Calls** — 1:1 voice/video with built-in ringing and shared user IDs for apps using Sendbird Chat
 
 ### Interactive large rooms (the 20% case)
 Online classes, virtual events, live shopping, town halls. 20-100+ participants; some interactive.
@@ -177,6 +179,15 @@ Pricing in 2026: bundled with Stream Chat tiers; free trial.
 Features: video / voice / chat in unified SDK; React / iOS / Android.
 
 Pick if: existing Stream Chat customer or want chat + video unified. Don't pick if: starting fresh — Daily / LiveKit have stronger video DNA.
+
+### Sendbird Calls
+Sendbird's voice and video calling SDKs (iOS, Android, JavaScript, React Native, Unity), built to pair with Sendbird Chat under a single application and shared user IDs.
+
+Pricing in 2026: free trial up to 20,000 participant-minutes (P2P voice); voice $0.0010/min P2P ($0.0015 server-relayed); video $0.0014/min P2P ($0.0035 server-relayed); cloud recording $0.0014/min voice and $0.0059/min video.
+
+Features: 1:1 direct voice and video calls with incoming-call ringing and mobile push notifications; group calls (up to 1,000 audio / 10 video participants); call event logs inside Sendbird Chat channels; cloud and on-device recording; call quality metrics and call logs in the dashboard; 6 AWS regions; SOC 2, ISO 27001, HIPAA/HITECH, and GDPR.
+
+Pick if: you want 1:1 chat and voice/video calling from one vendor with shared user IDs and built-in ringing, or already use Sendbird Chat. Don't pick if: you need large interactive video rooms (group video caps at 10 participants) or open-source self-hosting — Daily or LiveKit fit better there.
 
 ### Whereby Embedded
 Norwegian; iframe-first embedded video. Simpler than full SDK.
