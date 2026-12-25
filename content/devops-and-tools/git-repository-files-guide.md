@@ -25,7 +25,7 @@ Here is every category at a glance. Scroll down for the reasoning behind each de
 |---|---|---|
 | `package-lock.json` / `yarn.lock` / `pnpm-lock.yaml` | **Commit** | Reproducible installs across machines and CI |
 | `Gemfile.lock` / `poetry.lock` / `go.sum` | **Commit** | Same principle, different ecosystems |
-| `Cargo.lock` (Rust) | **Depends** | Commit for apps, ignore for libraries |
+| `Cargo.lock` (Rust) | **Commit** | Apps always; recommended for libraries since 2023 |
 | `.env` / `.env.local` / `.env.production` | **Ignore** | Contains real secrets — never commit |
 | `.env.example` / `.env.sample` | **Commit** | Template showing structure, no real values |
 | `node_modules/` | **Ignore** | Massive, reproducible from lockfile |
@@ -72,9 +72,9 @@ The reasoning applies across every language ecosystem:
 | Bundler (Ruby) | `Gemfile.lock` | Yes |
 | Poetry (Python) | `poetry.lock` | Yes |
 | Go Modules | `go.sum` | Yes |
-| Cargo (Rust) | `Cargo.lock` | Yes for apps, no for libraries |
+| Cargo (Rust) | `Cargo.lock` | Yes for apps, recommended for libraries |
 
-**The one exception:** Rust libraries. `Cargo.lock` is ignored when someone depends on your library — they generate their own lock file. So Rust library authors typically gitignore it. This is Rust-specific; in most ecosystems, always commit.
+**A changed rule:** Rust libraries. The old advice was to gitignore `Cargo.lock` in library crates, because it is ignored when someone depends on your library. The Cargo team changed that guidance in 2023, and committing it is now a reasonable default for libraries too. See [Should You Commit Cargo.lock?](/devops-and-tools/should-you-commit-cargo-lock) for the cases where you might still opt out.
 
 **Handling merge conflicts:** Lock file conflicts look scary but are almost always safe to resolve by running the package manager again. pnpm handles this automatically — run `pnpm install` after a conflicted merge and it regenerates cleanly.
 
@@ -378,13 +378,14 @@ Run it through the four-question framework at the top of this guide. If it is ge
 **What about large files like images, fonts, or videos?**
 Git is designed for text. For large binary files, use [Git LFS](https://git-lfs.github.com/) (Large File Storage). It replaces large files in your repo with lightweight pointers while storing the actual data on a separate server.
 
-## Keep reading
+## Every guide by file type
 
-This guide gives you the overview. For deep dives into specific file types:
+This guide gives you the overview. Each page below answers the question for one file or folder.
 
 ### AI coding tool configs
 - [AI Coding Tool Config Files: What to Commit and What to Ignore](/devops-and-tools/ai-coding-tool-configs-git-guide)
 - [Should You Commit CLAUDE.md?](/devops-and-tools/should-you-commit-claude-md)
+- [Should You Commit AGENTS.md?](/devops-and-tools/should-you-commit-agents-md)
 - [Should You Commit .cursorrules and .cursor/?](/devops-and-tools/should-you-commit-cursor-config)
 - [Should You Commit copilot-instructions.md?](/devops-and-tools/should-you-commit-copilot-instructions)
 
@@ -393,19 +394,40 @@ This guide gives you the overview. For deep dives into specific file types:
 - [Should You Commit package-lock.json?](/devops-and-tools/should-you-commit-package-lock-json)
 - [Should You Commit yarn.lock?](/devops-and-tools/should-you-commit-yarn-lock)
 - [Should You Commit pnpm-lock.yaml?](/devops-and-tools/should-you-commit-pnpm-lock-yaml)
+- [Should You Commit bun.lock?](/devops-and-tools/should-you-commit-bun-lock)
 - [Should You Commit Gemfile.lock?](/devops-and-tools/should-you-commit-gemfile-lock)
 - [Should You Commit go.sum?](/devops-and-tools/should-you-commit-go-sum)
 - [Should You Commit poetry.lock?](/devops-and-tools/should-you-commit-poetry-lock)
+- [Should You Commit uv.lock?](/devops-and-tools/should-you-commit-uv-lock)
+- [Should You Commit Pipfile.lock?](/devops-and-tools/should-you-commit-pipfile-lock)
+- [Should You Commit Cargo.lock?](/devops-and-tools/should-you-commit-cargo-lock)
+- [Should You Commit composer.lock?](/devops-and-tools/should-you-commit-composer-lock)
+- [Should You Commit .terraform.lock.hcl?](/devops-and-tools/should-you-commit-terraform-lock-hcl)
 
-### Config and dotfiles
+### Git and editor files
+- [Should You Commit .gitignore?](/devops-and-tools/should-you-commit-gitignore)
+- [Should You Commit .gitattributes?](/devops-and-tools/should-you-commit-gitattributes)
+- [Should You Commit the .vscode Directory?](/devops-and-tools/should-you-commit-vscode-directory)
+- [Should You Commit the .idea Directory?](/devops-and-tools/should-you-commit-idea-directory)
+- [Should You Commit .DS_Store?](/devops-and-tools/should-you-commit-ds-store)
+
+### Runtime versions
 - [Should You Commit .nvmrc and .node-version?](/devops-and-tools/should-you-commit-nvmrc)
+- [Should You Commit .python-version?](/devops-and-tools/should-you-commit-python-version)
+- [Should You Commit .tool-versions?](/devops-and-tools/should-you-commit-tool-versions)
+- [Should You Commit mise.toml?](/devops-and-tools/should-you-commit-mise-toml)
+
+### Project and formatting config
 - [Should You Commit .editorconfig?](/devops-and-tools/should-you-commit-editorconfig)
 - [Should You Commit .prettierrc?](/devops-and-tools/should-you-commit-prettierrc)
 - [Should You Commit tsconfig.json?](/devops-and-tools/should-you-commit-tsconfig-json)
+- [Should You Commit pyproject.toml?](/devops-and-tools/should-you-commit-pyproject-toml)
+- [Should You Commit .npmrc?](/devops-and-tools/should-you-commit-npmrc)
 
 ### DevOps and CI
 - [Should You Commit Your Dockerfile?](/devops-and-tools/should-you-commit-dockerfile)
 - [Should You Commit docker-compose.yml?](/devops-and-tools/should-you-commit-docker-compose)
+- [Should You Commit .dockerignore?](/devops-and-tools/should-you-commit-dockerignore)
 - [Should You Commit .github/workflows/?](/devops-and-tools/should-you-commit-github-workflows)
 - [Should You Commit Your Makefile?](/devops-and-tools/should-you-commit-makefile)
 - [Should You Commit Your Procfile?](/devops-and-tools/should-you-commit-procfile)
@@ -416,8 +438,14 @@ This guide gives you the overview. For deep dives into specific file types:
 - [Should You Commit the .next/ Directory?](/devops-and-tools/should-you-commit-next-directory)
 - [Should You Commit the coverage/ Directory?](/devops-and-tools/should-you-commit-coverage-directory)
 - [Should You Commit Minified JavaScript and CSS?](/devops-and-tools/should-you-commit-minified-files)
+- [Should You Commit `__pycache__`?](/devops-and-tools/should-you-commit-pycache)
+- [Should You Commit Your venv or .venv Folder?](/devops-and-tools/should-you-commit-venv)
+- [Should You Commit the .vercel Directory?](/devops-and-tools/should-you-commit-vercel-directory)
 
-### Environment and secrets
+### Environment, secrets and state
+- [Should You Commit Your .env File?](/devops-and-tools/should-you-commit-env-file)
+- [Should You Commit .env.example?](/devops-and-tools/should-you-commit-env-example)
+- [Should You Commit terraform.tfstate?](/devops-and-tools/should-you-commit-terraform-tfstate)
 - [.env Files: The Complete Guide to Environment Variables in Git](/devops-and-tools/env-files-git-guide)
 
 ### Package managers
