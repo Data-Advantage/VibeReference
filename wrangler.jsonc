@@ -11,10 +11,11 @@
     "not_found_handling": "404-page"
   },
   "workers_dev": true,
-  // Deploying this replaces the apex A and www CNAME records in Cloudflare DNS.
+  // Routes only receive traffic while the www and apex DNS records are proxied.
+  // Turning the proxy off on those records sends visitors back to Vercel.
   "routes": [
-    { "pattern": "www.vibereference.com", "custom_domain": true },
-    { "pattern": "vibereference.com", "custom_domain": true }
+    { "pattern": "www.vibereference.com/*", "zone_name": "vibereference.com" },
+    { "pattern": "vibereference.com/*", "zone_name": "vibereference.com" }
   ],
   // Without this, local preview takes the first route as its host and
   // redirects to the public site.
