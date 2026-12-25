@@ -70,7 +70,9 @@ After you enable both, open the repository's Security tab while signed in to a d
 
 ## When a report or an alert arrives
 
-First work out whose bug it is. The two cases need different responses, and small projects mostly see the first one.
+Treat an unexpected report as possibly real and possibly hostile. Check the claims yourself, and do not run the reporter's code on your own machine. Use a disposable [sandbox](/ai-development/code-execution-sandbox-providers) with no credentials in it.
+
+Then work out whose bug it is. The two cases need different responses, and small projects mostly see the first one.
 
 | Situation | What to do | Do you need a CVE? |
 |---|---|---|
@@ -82,12 +84,13 @@ First work out whose bug it is. The two cases need different responses, and smal
 
 For a flaw in your own code, the order matters. Publishing details before users can upgrade gives attackers a head start.
 
-1. **Acknowledge the report.** A short "thanks, looking into it" is enough.
+1. **Acknowledge the report early.** A short "thanks, looking into it" is enough. Once you have confirmed or ruled out the problem, say so. Ask the reporter to keep the details private until a fix is out, and ask how they want to be credited.
 2. **Open a draft security advisory.** It is private, and GitHub can give you a temporary private fork to work in.
-3. **Write the fix and a test there.** Avoid a public branch or commit message that describes the flaw.
+3. **Write the fix and a test there.** Public branches, pull requests and commit messages can all reveal a flaw. Treat a patch from the reporter as a hint, not the whole answer, and search the rest of your code for the same pattern.
 4. **Request a CVE from the draft if users need one.** GitHub is allowed to assign CVE numbers and [usually reviews requests within 72 hours](https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/repository-security-advisories). Requesting one does not make the advisory public.
-5. **Release the patched version.**
-6. **Publish the advisory.** State the affected versions, the patched version, and any workaround. Credit the reporter if they want it.
+5. **Release the patched version, with nothing else in it.** A small release is easier to check and safer for users to install quickly. Keep the time between making the fix public and releasing it short.
+6. **Publish the advisory.** State the affected versions, the patched version, and any workaround. Credit the reporter the way they asked.
+7. **Update what you run yourself.** Hosted services that use the same package need the fix too.
 
 After GitHub reviews a published advisory, it can send Dependabot alerts to projects that use the affected versions. That is the main practical reason to publish one: release notes reach the people who read them, and alerts reach the rest. If the problem is urgent, publish the advisory as soon as the fix is out and request the CVE afterward.
 
@@ -101,7 +104,9 @@ These terms show up together in every alert, and they are easy to mix up.
 | GHSA | GitHub's own ID for an advisory | Whether a CVE also exists |
 | CVSS | A severity score from 0 to 10 | Whether your code reaches the flaw |
 
-A high score in a build tool that never sees untrusted input can matter less to you than a medium score in the code that parses user uploads. Use the score to decide what to look at first, and the actual code path to decide how fast to move.
+A high score does not always mean stolen data. Under the [CVSS specification](https://www.first.org/cvss/v3-1/specification-document), a flaw that only lets a remote attacker take a service offline can still rate High.
+
+The reverse also happens. A high score in a build tool that never sees untrusted input can matter less to you than a medium score in the code that parses user uploads. Use the score to decide what to look at first, and the actual code path to decide how fast to move.
 
 Be careful with "zero vulnerabilities" too. `npm audit` checks the packages in your dependency tree. It does not check code you copied into the repository by hand, and it cannot know about flaws nobody has reported.
 
