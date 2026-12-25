@@ -75,6 +75,22 @@ Right tools:
 
 For most indie SaaS in 2026: **Snyk + GitHub Dependabot for SCA; GitGuardian for secrets; skip DAST until enterprise**. Add Semgrep when codebase grows past ~50K LOC.
 
+## If You Maintain an Open Source Package
+
+Consuming packages and publishing them are different jobs. Scanners cover the first. When other people install your code, you also need a way to receive a report, fix it quietly and warn users. The tools for that are free on GitHub for public repositories.
+
+| Job | Tool | Catch |
+|---|---|---|
+| Receive reports privately | [Private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configuring-private-vulnerability-reporting-for-a-repository) plus a `SECURITY.md` | You must turn it on, and check you are subscribed to security alerts |
+| Fix and disclose | [Repository security advisories](https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/repository-security-advisories) | Publish only once a patched release exists |
+| Get a CVE number | Request it from the draft advisory | GitHub usually reviews within 72 hours |
+| Publish without a stealable token | npm trusted publishing | Package must already exist |
+| Check what you ship | `npm audit` and `npm audit signatures` | Neither sees code you copied into your repository |
+
+That last catch is easy to miss. If you vendor a library by copying its files, no lockfile lists it, so `npm audit` reports a clean result whatever its advisories say. Record the upstream version and hash next to the copy, and check its advisories by hand when you update.
+
+A CVE is a public ID for a flaw, not a severity rating or a verdict on your project. Most advisories that reach a small project are about a dependency, and need an upgrade rather than a CVE of your own. [Should You Commit SECURITY.md?](./should-you-commit-security-md) covers how to tell the two apart.
+
 ## Provider Deep-Dives
 
 ### Snyk — Modern Indie Default
@@ -354,6 +370,7 @@ The hidden cost in AppSec tools isn''t the seat fee — it''s **alert fatigue.**
 - [Bot Detection Providers](bot-detection-providers.md) — runtime defense
 - [CI/CD Providers](cicd-providers.md) — where AppSec runs
 - [GitHub](github.md) — Dependabot + GHAS bundle
+- [Should You Commit SECURITY.md?](./should-you-commit-security-md) — how to receive and disclose vulnerability reports
 - [Error Monitoring Providers](error-monitoring-providers.md) — runtime errors complement
 - [Observability Providers](observability-providers.md) — runtime observability
 - [Authentication Providers](../auth-and-payments/authentication-providers.md) — auth security

@@ -90,6 +90,8 @@ Then test a real endpoint path (not just unit tests), because model SDK upgrades
 
 - Use exact or carefully bounded versions for critical AI SDKs
 - Avoid postinstall scripts that mutate generated code unpredictably
+- Expect npm 12 and later to block dependency install scripts. Run `npm approve-scripts --allow-scripts-pending` to see what is waiting, approve only what needs a build step, and commit the `package.json` change
+- Set `min-release-age=3` in your project [`.npmrc`](/devops-and-tools/should-you-commit-npmrc) so installs skip versions published in the last three days
 - Track token-cost-sensitive dependencies and remove unused ones quickly
 - Cache npm artifacts in CI to speed up frequent builds
 

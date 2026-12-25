@@ -72,12 +72,12 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
 
       - name: Install dependencies
@@ -98,7 +98,7 @@ That's it. Thirty-five lines. When you push this file to `.github/workflows/ci.y
 A few things to note in this example:
 
 - **`npm ci`** instead of `npm install` — this installs from your lock file exactly, which is faster and deterministic. This is why you [commit your lock files](/devops-and-tools/lock-files-commit-or-ignore).
-- **`cache: 'npm'`** — caches your `node_modules` between runs, significantly speeding up subsequent workflow executions.
+- **`cache: 'npm'`** — caches npm's download cache between runs, significantly speeding up subsequent workflow executions.
 - **Steps are sequential** — if linting fails, tests won't run. This fails fast and gives you clear feedback about what broke.
 
 ## Secrets in workflows: never hardcode them
@@ -123,27 +123,63 @@ GitHub redacts secret values from workflow logs automatically. They're encrypted
 Common secrets you'll configure:
 
 - **`VERCEL_TOKEN`** or **`NETLIFY_AUTH_TOKEN`** — deployment platform credentials
-- **`NPM_TOKEN`** — for publishing packages to npm
+- **`NPM_TOKEN`** — for installing private npm packages. For publishing, use trusted publishing instead (see below)
 - **`AWS_ACCESS_KEY_ID`** and **`AWS_SECRET_ACCESS_KEY`** — for AWS deployments
 - **`CODECOV_TOKEN`** — for uploading test coverage reports
 
 ## Workflow permissions and security
 
-By default, GitHub Actions workflows get a `GITHUB_TOKEN` with fairly broad permissions. For solo projects this is usually fine, but it's good practice to follow the principle of least privilege — only grant the permissions your workflow actually needs:
+Every workflow gets a `GITHUB_TOKEN`. Its default permissions depend on your repository and organization settings, so state them in the file instead of relying on the default. Start read-only at the top, then grant more to the single job that needs it:
 
 ```yaml
 permissions:
   contents: read
-  pull-requests: write
+
+jobs:
+  comment:
+    permissions:
+      pull-requests: write
 ```
 
 This is especially important if your repository is public. Public repos can receive pull requests from anyone, and workflows triggered by `pull_request` events from forks run with read-only permissions by default for security reasons. Don't override this unless you understand the implications.
 
 Other security practices worth following:
 
-- **Pin action versions to a commit SHA** instead of a tag for critical workflows: `uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11` instead of `uses: actions/checkout@v4`. Tags can be moved; commit SHAs cannot.
+- **Pin actions to a full commit SHA** in any workflow that publishes, deploys or reads secrets, and keep the version in a comment: `uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1`. Tags can be moved; commit SHAs cannot. The trade-off is upkeep: pinned actions get no fixes until you update them, and Dependabot does not raise vulnerability alerts for SHA-pinned actions. Add the `github-actions` ecosystem to `dependabot.yml` so it opens update pull requests.
+- **Treat `pull_request_target` as dangerous.** It runs with your secrets even when the pull request comes from a stranger's fork. Never use it to check out and run the fork's code. [`actions/checkout` v7 refuses the common unsafe patterns](https://github.blog/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout), but an older version pinned by SHA does not have that protection.
 - **Limit `workflow_dispatch` to specific branches** if you use manual triggers.
 - **Review third-party actions** before using them. Prefer actions published by GitHub (`actions/*`) or verified organizations.
+
+## Publishing a package: drop the npm token
+
+If your workflow publishes to npm, the safest token is none. With [trusted publishing](https://docs.npmjs.com/trusted-publishers), npm accepts a publish from one named workflow file in your repository, using a short-lived identity that GitHub issues for that run. There is no `NPM_TOKEN` to leak or rotate, and a public package published from a public repository gets a provenance record linking it to its source commit.
+
+| Approach | What an attacker can steal | Main limit |
+|---|---|---|
+| Long-lived token in secrets | A credential that works from anywhere until revoked | Needs rotation |
+| Trusted publishing | Nothing reusable after the run ends | GitHub-hosted runners only; the package must already exist |
+| Trusted publishing plus staged publishing | Same, and a person approves each release with 2FA | Adds a manual step |
+
+Give `id-token: write` only to the job that publishes, and build and test in a separate job. That way a compromised build dependency never runs next to the permission to release:
+
+```yaml
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    # check out, install, test, pack, upload the tarball
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    # download the tarball, then npm publish it
+```
+
+Trusted publishing needs npm 11.5.1 or later and Node 22.14 or later. The workflow filename you register on npmjs.com must match exactly.
 
 ## Other .github/ files worth committing
 
@@ -169,7 +205,13 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
 ```
+
+**`SECURITY.md`** — tells people how to report a vulnerability privately. It matters as soon as strangers depend on your code. See [Should You Commit SECURITY.md?](./should-you-commit-security-md).
 
 **`FUNDING.yml`** — displays a "Sponsor" button on your repository. If you're building open-source tools as a solo founder, this is how people find your funding links.
 
