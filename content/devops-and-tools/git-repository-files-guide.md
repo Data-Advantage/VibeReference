@@ -429,6 +429,7 @@ This guide gives you the overview. Each page below answers the question for one 
 - [Should You Commit docker-compose.yml?](/devops-and-tools/should-you-commit-docker-compose)
 - [Should You Commit .dockerignore?](/devops-and-tools/should-you-commit-dockerignore)
 - [Should You Commit .github/workflows/?](/devops-and-tools/should-you-commit-github-workflows)
+- [Should You Commit SECURITY.md?](/devops-and-tools/should-you-commit-security-md)
 - [Should You Commit Your Makefile?](/devops-and-tools/should-you-commit-makefile)
 - [Should You Commit Your Procfile?](/devops-and-tools/should-you-commit-procfile)
 
