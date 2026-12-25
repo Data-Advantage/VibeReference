@@ -151,7 +151,7 @@ Source: Search Console for vibereference.com, web search, 2026-03-05 to 2026-12-
 ### What holds us back: indexing
 
 - Google has indexed 280 pages. The sitemap has 518.
-- Search Console last read the sitemap on 2026-03-08, when it listed 201 pages.
+- Until 2026-12-25, Search Console had last read the sitemap on 2026-03-08, when it listed 201 pages.
 - Of 40 `ai-development` and `devops-and-tools` articles added since June 2, 38 are not indexed. That includes 18 commit pages and 20 articles in the coding-agent cluster, so that cluster is untested in search rather than proven weak.
 - 28 of our 47 commit pages are not indexed, including `.env`, `.gitignore`, `package-lock.json`, `node_modules` and `CLAUDE.md`.
 
@@ -159,7 +159,7 @@ The stale sitemap is a likely contributor, not a proven cause. Google had also c
 
 ### Current cycle, in order
 
-1. **Resubmit the sitemap** in Search Console and confirm that it reports about 518 pages.
+1. **Resubmit the sitemap.** Done 2026-12-25: Search Console read it the same day and found all 518 pages. Check the indexed count again in mid-January.
 2. **Link the whole commit cluster.** `git-repository-files-guide` links to only some of the 47 commit pages and is not indexed itself. Make it the hub for all 47, and link to it from every commit page.
 3. **Refresh the pages closest to more clicks:** `uv.lock`, `pnpm-lock.yaml`, `yarn.lock`, `tsconfig.json` and `dist` commit pages, which sit around positions 6 to 12. Answer the exact query wording early, including "should X be in .gitignore".
 4. **Write these next**, because Google already shows us for the question and no page is dedicated to it:
@@ -173,7 +173,7 @@ The stale sitemap is a likely contributor, not a proven cause. Google had also c
 
 5. **Then extend the same shape to AI tool files**, where the Cursor and Copilot pages already earn clicks. Candidates without search evidence yet: `.mcp.json`, `.claude/settings.json`, `GEMINI.md`.
 
-**Indexing gate.** Beyond the four topics above, hold new articles until 80% of the sitemap is indexed, or until eight weeks after the sitemap is resubmitted. If indexing has not moved by then, merge or remove weak pages before adding more.
+**Indexing gate.** Beyond the four topics above, hold new articles until 80% of the sitemap is indexed, or until 2027-02-19, eight weeks after the sitemap was resubmitted. If indexing has not moved by then, merge or remove weak pages before adding more.
 
 ## 11. Maintenance
 
