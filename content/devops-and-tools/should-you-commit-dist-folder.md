@@ -145,6 +145,8 @@ out/
 
 For a broader view of which framework-specific directories to ignore, see [Should You Commit the .next/ Directory?](/devops-and-tools/should-you-commit-next-directory) and [The Developer's Guide to What Belongs in Your Git Repository](/devops-and-tools/git-repository-files-guide).
 
+If you delete `dist/` and the next `tsc` run creates nothing, a leftover [`tsconfig.tsbuildinfo`](/devops-and-tools/should-you-commit-tsbuildinfo) is the likely cause.
+
 ## If you already committed dist/
 
 If `dist/` is already tracked in your repository, adding it to `.gitignore` alone won't remove it. Git continues tracking files it already knows about, even if they match a `.gitignore` pattern.

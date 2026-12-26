@@ -58,7 +58,7 @@ snapshots:
 - **`packages`** holds one entry per resolved package, with its integrity hash.
 - **`snapshots`** records which dependencies each package was installed with.
 
-Do not remove or empty the `resolution` field. When we emptied it for a registry package, pnpm 12 stopped with `ERR_PNPM_BROKEN_LOCKFILE`. If an entry is damaged, restore the file from Git and run `pnpm install`.
+Do not remove or empty the `resolution` field. If it is empty for a registry package, pnpm 12 stops with `ERR_PNPM_BROKEN_LOCKFILE`. If an entry is damaged, restore the file from Git and run `pnpm install`.
 
 The YAML format is more readable than npm's JSON lock file, which makes reviewing diffs during dependency updates easier. You can scan a `pnpm-lock.yaml` diff and quickly see which packages changed and what new transitive dependencies were pulled in.
 
@@ -133,7 +133,7 @@ The single lock file approach means that dependency updates in one package are v
 
 ### Should pnpm-workspace.yaml be committed?
 
-Yes. It tells pnpm which folders are packages, and it can also hold pnpm settings for the project. Without it, a fresh clone does not install as a workspace.
+Yes. It tells pnpm which folders are packages, and it holds pnpm settings for the project. Without it, a fresh clone can fail to install. See [Should You Commit pnpm-workspace.yaml?](/devops-and-tools/should-you-commit-pnpm-workspace-yaml) for what belongs in it.
 
 ## Should pnpm-lock.yaml be in .gitignore?
 
@@ -153,19 +153,7 @@ If you inherited a project where `pnpm-lock.yaml` is ignored, delete that line, 
 
 ## Should .pnpm-store be committed?
 
-No. `.pnpm-store` is pnpm's package cache. It can be large, and pnpm downloads anything that is missing.
-
-You normally never see it, because the store lives in your home directory. It shows up in or near a project in two common cases:
-
-- **Your CI config puts it there.** pnpm's GitLab and CircleCI examples set the store to `.pnpm-store` inside the project so the CI system can cache it. Cache it there, but keep it out of Git.
-- **Your project is on another disk.** The store has to be on the same disk as the project, so pnpm [creates one there](https://pnpm.io/settings/store).
-
-If it is already tracked, add it to `.gitignore` and stop tracking it:
-
-```bash
-git rm -r --cached .pnpm-store
-git commit -m "Stop tracking the pnpm store"
-```
+No. `.pnpm-store` is pnpm's package cache, and pnpm downloads anything that is missing. It usually shows up in a project because a CI config puts it there, or because the project is on a different disk from your home directory. [Should You Commit .pnpm-store?](/devops-and-tools/should-you-commit-pnpm-store) covers both cases and how to remove it from Git.
 
 ## The bottom line
 

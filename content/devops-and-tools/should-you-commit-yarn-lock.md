@@ -84,7 +84,7 @@ That is the Yarn Classic format. Modern Yarn writes the same facts as YAML, with
 
 ### Are the resolved hash and integrity field optional?
 
-In Yarn Classic, an install does not need either one. We removed the `#hash` at the end of the `resolved` URL, and then the `integrity` line, and `yarn install --frozen-lockfile` passed both times on version 1.22.22. Keep them anyway. The `integrity` hash is how Yarn notices that a downloaded package has changed. If entries are missing it, regenerate the lock file rather than typing one in.
+In Yarn Classic, an install does not need either one. On version 1.22.22, `yarn install --frozen-lockfile` still passes after you remove the `#hash` at the end of the `resolved` URL, and after you remove the `integrity` line too. Keep them anyway. The `integrity` hash is how Yarn notices that a downloaded package has changed. If entries are missing it, regenerate the lock file rather than typing one in.
 
 ### Reading yarn.lock in a diff
 

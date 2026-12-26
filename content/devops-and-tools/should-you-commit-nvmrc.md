@@ -32,9 +32,8 @@ This pins the project to the latest release in the Node.js 22.x LTS line (codena
 
 - **fnm** (Fast Node Manager) — a popular, faster alternative to nvm written in Rust
 - **nodenv** — another version manager modeled after rbenv
-- **Volta** — a JavaScript tool manager that also handles npm and yarn versions
-- **asdf** (via the Node.js plugin) — a universal version manager for multiple languages
-- **mise** (formerly rtx) — a polyglot runtime manager
+- **asdf** (via the Node.js plugin) — a universal version manager for multiple languages, once you set `legacy_version_file = yes`
+- **mise** (formerly rtx) — a polyglot runtime manager, once you enable version files for Node.js
 
 The file format is identical. A `.node-version` file contains a single version number:
 
@@ -48,13 +47,13 @@ Same content, different filename. The distinction is purely about which tools re
 
 Both files do the same thing: declare "this project expects Node.js version X." The only difference is tool compatibility. `.nvmrc` was first, because nvm was first. As alternative version managers appeared, many of them converged on `.node-version` as a shared standard, since it is tool-agnostic — the filename does not reference any specific manager.
 
-Some tools read both. fnm, for example, checks for `.node-version` first, then falls back to `.nvmrc`. Volta reads `.node-version` natively. The ecosystem is converging, but it has not fully converged yet.
+Some tools read both. fnm, for example, checks for `.nvmrc` first, then `.node-version`. Volta uses neither format and pins the version in `package.json` instead. [.nvmrc vs .node-version](/devops-and-tools/nvmrc-vs-node-version) lists which tools and hosts read each file.
 
 ## Which one should you use?
 
 If your team exclusively uses nvm, `.nvmrc` is the natural choice. nvm only reads `.nvmrc`, so that is the file that matters for your workflow.
 
-If your team uses a mix of version managers — or if you are a solo developer and want maximum compatibility — `.node-version` is the safer bet. It is recognized by more tools and has become the de facto cross-tool standard.
+If your team uses nodenv, use `.node-version`, because that is the name nodenv looks for. fnm, mise and asdf can read either file, so with a mix of tools the deciding question is whether anyone uses nvm. If someone does, use `.nvmrc`.
 
 Some projects commit both files with identical content. This is pragmatic, not redundant. It costs nothing (two tiny files, zero maintenance burden) and ensures that no contributor hits a version mismatch regardless of which tool they use. If you go this route, keep them in sync. A pre-commit hook or a simple CI check can verify that both files contain the same version.
 
@@ -63,7 +62,7 @@ Some projects commit both files with identical content. This is pragmatic, not r
 diff .nvmrc .node-version
 ```
 
-If you are starting a new project and have no legacy constraints, `.node-version` is the better default.
+If you are starting a new project and do not know what contributors will use, `.nvmrc` is the better default, because nvm users have no alternative.
 
 ## How CI uses them
 
@@ -73,8 +72,8 @@ Most CI platforms can read these files automatically, eliminating the need to ha
 
 ```yaml
 steps:
-  - uses: actions/checkout@v4
-  - uses: actions/setup-node@v4
+  - uses: actions/checkout@v7
+  - uses: actions/setup-node@v7
     with:
       node-version-file: '.nvmrc'
       cache: 'npm'
@@ -91,7 +90,7 @@ You can also point it at `.node-version`:
 
 This approach is better than hardcoding `node-version: 20` in your workflow file. When you update the Node.js version, you change it in one place — the version file in your repo root — and both local development and CI pick it up automatically. No need to remember to update your GitHub Actions workflow separately.
 
-**Vercel**, **Netlify**, and **Railway** all detect `.nvmrc` or `.node-version` and use the specified version for builds. This means committing the file is often the only configuration you need to control the Node.js version in production deployments.
+**Netlify**, **Render**, **Railway** and **Cloudflare** read `.nvmrc` or `.node-version` and use that version for builds. **Vercel** documents a different method: set `engines.node` in `package.json`, or choose a version in the project settings.
 
 ## Relationship to the engines field in package.json
 

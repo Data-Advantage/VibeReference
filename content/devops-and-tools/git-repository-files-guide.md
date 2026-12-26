@@ -394,6 +394,7 @@ This guide gives you the overview. Each page below answers the question for one 
 - [Should You Commit package-lock.json?](/devops-and-tools/should-you-commit-package-lock-json)
 - [Should You Commit yarn.lock?](/devops-and-tools/should-you-commit-yarn-lock)
 - [Should You Commit pnpm-lock.yaml?](/devops-and-tools/should-you-commit-pnpm-lock-yaml)
+- [Should You Commit pnpm-workspace.yaml?](/devops-and-tools/should-you-commit-pnpm-workspace-yaml)
 - [Should You Commit bun.lock?](/devops-and-tools/should-you-commit-bun-lock)
 - [Should You Commit Gemfile.lock?](/devops-and-tools/should-you-commit-gemfile-lock)
 - [Should You Commit go.sum?](/devops-and-tools/should-you-commit-go-sum)
@@ -413,6 +414,7 @@ This guide gives you the overview. Each page below answers the question for one 
 
 ### Runtime versions
 - [Should You Commit .nvmrc and .node-version?](/devops-and-tools/should-you-commit-nvmrc)
+- [.nvmrc vs .node-version](/devops-and-tools/nvmrc-vs-node-version)
 - [Should You Commit .python-version?](/devops-and-tools/should-you-commit-python-version)
 - [Should You Commit .tool-versions?](/devops-and-tools/should-you-commit-tool-versions)
 - [Should You Commit mise.toml?](/devops-and-tools/should-you-commit-mise-toml)
@@ -435,6 +437,8 @@ This guide gives you the overview. Each page below answers the question for one 
 
 ### Build artifacts and generated files
 - [Should You Commit node_modules?](/devops-and-tools/should-you-commit-node-modules)
+- [Should You Commit .pnpm-store?](/devops-and-tools/should-you-commit-pnpm-store)
+- [Should You Commit tsconfig.tsbuildinfo?](/devops-and-tools/should-you-commit-tsbuildinfo)
 - [Should You Commit the dist/ Folder?](/devops-and-tools/should-you-commit-dist-folder)
 - [Should You Commit the .next/ Directory?](/devops-and-tools/should-you-commit-next-directory)
 - [Should You Commit the coverage/ Directory?](/devops-and-tools/should-you-commit-coverage-directory)
