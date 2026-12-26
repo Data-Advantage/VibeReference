@@ -1,14 +1,25 @@
-# Should You Commit tsconfig.json?
+---
+title: "Should You Commit tsconfig.json and tsconfig.tsbuildinfo?"
+description: "Commit tsconfig.json and its variants. Ignore tsconfig.tsbuildinfo, which is a build cache, and next-env.d.ts, which Next.js generates. See the rules."
+---
 
-Yes. Always commit `tsconfig.json` to version control.
+# Should You Commit tsconfig.json and tsconfig.tsbuildinfo?
 
-`tsconfig.json` is the foundation of every TypeScript project. It tells the TypeScript compiler how to check your code, what JavaScript version to target, how to resolve imports, and dozens of other settings that affect every file in your codebase. If two developers have different `tsconfig.json` settings, they are effectively working on different projects. The file belongs in git.
+Commit `tsconfig.json`. Do not commit `tsconfig.tsbuildinfo`. The first is project configuration that everyone needs. The second is a build cache that TypeScript writes for itself.
 
-This article explains what is inside it, why it matters, and how to handle the related files that show up alongside it. For the broader picture of what belongs in your repository, see [The Developer's Guide to What Belongs in Your Git Repository](/devops-and-tools/git-repository-files-guide).
+| File | Commit it? | Why |
+|---|---|---|
+| `tsconfig.json` | **Yes** | Sets how your code is compiled and checked |
+| `tsconfig.app.json`, `tsconfig.node.json`, `tsconfig.build.json` | **Yes** | Part of the same configuration |
+| `jsconfig.json` | **Yes** | The JavaScript version of the same file |
+| `tsconfig.tsbuildinfo` | **No** | A build cache that is recreated on the next build |
+| `next-env.d.ts` | **No** | Next.js generates it and says to ignore it |
 
-## Yes, commit it
+For the broader picture of what belongs in your repository, see [The Developer's Guide to What Belongs in Your Git Repository](/devops-and-tools/git-repository-files-guide).
 
-The short version: `tsconfig.json` defines how TypeScript compiles and type-checks your code. Without it checked into version control, every developer on the project (and every CI run) could be using different compiler settings. One person might have strict mode on while another has it off. One machine might target ES2015 while another targets ES2022. Path aliases that work on your laptop would break on a teammate's machine.
+## Why commit tsconfig.json
+
+`tsconfig.json` defines how TypeScript compiles and type-checks your code. Without it checked into version control, every developer on the project (and every CI run) could be using different compiler settings. One person might have strict mode on while another has it off. One machine might target ES2015 while another targets ES2022. Path aliases that work on your laptop would break on a teammate's machine.
 
 This is not a preference file like your editor theme. It is a project configuration file that directly affects the compiled output and the errors TypeScript reports. It sits in the same category as `package.json` — it defines what your project is.
 
@@ -18,9 +29,9 @@ A `tsconfig.json` file has two main sections: `compilerOptions` and project-leve
 
 ### Compiler options
 
-**strict** — Enables a family of strict type-checking flags all at once. When `strict` is `true`, TypeScript enforces null checks, strict function types, and several other rules that catch bugs early. Most modern projects turn this on. If one developer has it on and another has it off, they will see completely different errors.
+**strict** — Enables a family of strict type-checking flags all at once. When `strict` is `true`, TypeScript enforces null checks, strict function types, and several other rules that catch bugs early. Most modern projects turn this on, and it is the default from TypeScript 6. If one developer has it on and another has it off, they will see completely different errors.
 
-**target** — The JavaScript version TypeScript compiles down to. Common values are `ES2017`, `ES2020`, `ES2022`, and `ESNext`. This affects which language features TypeScript leaves in the output versus what it polyfills or transforms. If your target does not match across the team, you could ship code that works on one machine but fails in production.
+**target** — The JavaScript version TypeScript compiles down to. Common values are `ES2017`, `ES2020`, `ES2022`, and `ESNext`. This affects which language features TypeScript leaves in the output and which it rewrites for older environments. If your target does not match across the team, you could ship code that works on one machine but fails in production.
 
 **module and moduleResolution** — These control how TypeScript handles imports and exports. `module` sets the output format (`commonjs`, `esnext`, `nodenext`), and `moduleResolution` tells TypeScript how to find the files behind your import statements. Getting these wrong is one of the most common causes of mysterious "Cannot find module" errors.
 
@@ -28,7 +39,9 @@ A `tsconfig.json` file has two main sections: `compilerOptions` and project-leve
 
 **paths** — Lets you define import aliases. Instead of writing `../../../components/Button`, you write `@/components/Button`. The `paths` setting maps `@/*` to the right directory. If this mapping is not in version control, the aliases break for anyone who clones the repo.
 
-**baseUrl** — Often used alongside `paths`, this sets the root directory for non-relative imports. Typically set to `"."` so that path aliases resolve from the project root.
+**baseUrl** — An older setting that was often used alongside `paths`. TypeScript 7 removed it and stops with error `TS5102` if it is still there. Delete it and write `paths` entries relative to the config file, such as `"@/*": ["./src/*"]`.
+
+**rootDir** — The folder your source files live in. From TypeScript 6 it defaults to the folder holding `tsconfig.json`. If you compile `src` into `dist`, set `"rootDir": "./src"`, or the build fails with error `TS5011`.
 
 **outDir** — Where compiled JavaScript files go. Common values are `dist` or `build`. This directory is what you deploy, and it should be in your `.gitignore` — but the setting that points to it should not.
 
@@ -94,32 +107,48 @@ Modern projects often have more than one TypeScript configuration file. This is 
 
 **tsconfig.json** — The root configuration. Usually the one your editor reads.
 
-**tsconfig.app.json** — Used in some frameworks (like Vite-based projects) to configure the application code separately from other parts of the project. It typically extends the root `tsconfig.json` and narrows the `include` to just the `src` directory.
+**tsconfig.app.json** — Used by Vite projects for the code that runs in the browser.
 
-**tsconfig.node.json** — Configures TypeScript for Node.js-specific files like `vite.config.ts` or build scripts. These files often need different module resolution settings than the browser-facing application code.
+**tsconfig.node.json** — Used by Vite projects for files that run in Node.js, like `vite.config.ts`. These often need different settings from the browser code.
 
-These files use the `extends` keyword to inherit from the root config and override only what they need. They are all intentional project configuration, and they all belong in version control.
+In a Vite project, the root file mostly points at the other two:
 
 ```json
 {
-  "extends": "./tsconfig.json",
-  "compilerOptions": {
-    "module": "nodenext",
-    "moduleResolution": "nodenext"
-  },
-  "include": ["vite.config.ts"]
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
 }
 ```
 
+Other projects do it the other way round. A `tsconfig.build.json` uses `extends` to inherit from the root file and overrides only what it needs. Either way, they are all project configuration, and they all belong in version control.
+
 If you delete or ignore any of these, the build breaks.
 
-## tsconfig.tsbuildinfo: the one file you ignore
+## Should tsconfig.tsbuildinfo be committed?
 
-There is one TypeScript-generated file that does not belong in version control: `tsconfig.tsbuildinfo`.
+No. Add `*.tsbuildinfo` to your `.gitignore`.
 
-This file is created when you enable `incremental` compilation in your `tsconfig.json` (Next.js does this by default). It stores information about the last build so TypeScript can skip recompiling files that have not changed. It is a cache file, not a configuration file. It is specific to your machine and your current build state.
+TypeScript writes this file when `incremental` or `composite` is on in your `tsconfig.json`. New Next.js projects turn `incremental` on. The file stores what TypeScript learned in the last build, so the next one can skip files that have not changed. It is a cache, not configuration. It changes as your code changes, so committing it adds noise and merge conflicts.
 
-The file is often large, changes on every build, and provides no value to other developers or CI pipelines. It should always be ignored.
+Deleting it is safe. The next build is slower once, and then the file is back. If you want faster type checks in CI, save it with your CI system's cache instead of Git.
+
+If it is already tracked:
+
+```bash
+git rm --cached tsconfig.tsbuildinfo
+echo "*.tsbuildinfo" >> .gitignore
+git add .gitignore
+git commit -m "Stop tracking the TypeScript build cache"
+```
+
+## Should next-env.d.ts be committed?
+
+No. The [Next.js documentation](https://nextjs.org/docs/app/api-reference/config/typescript) says to add it to `.gitignore`, and to remove it from Git if your project already tracks it. Older projects often still have it committed. `next dev`, `next build` and `next typegen` all recreate it. Keep it in the `include` list of your `tsconfig.json`.
+
+If CI runs `tsc` before `next build`, run `next typegen` first so the file exists.
 
 ## .gitignore setup
 
@@ -128,6 +157,9 @@ Here is what your `.gitignore` should look like for TypeScript configuration fil
 ```gitignore
 # TypeScript build cache — auto-generated, ignore it
 *.tsbuildinfo
+
+# Next.js generated types — only for Next.js projects
+next-env.d.ts
 
 # Do NOT ignore these — they are project configuration
 # tsconfig.json
@@ -139,6 +171,6 @@ The rule is simple: if a file's name starts with `tsconfig` and ends with `.json
 
 ## The bottom line
 
-`tsconfig.json` is not optional configuration. It is the contract that defines how TypeScript understands your project. Every compiler option, every path alias, every strict mode flag needs to be shared across your team, your CI pipeline, and every machine that touches the code. Commit it, commit its variants, and ignore only the build cache.
+`tsconfig.json` is not optional configuration. It is the contract that defines how TypeScript understands your project. Every compiler option, every path alias, every strict mode flag needs to be shared across your team, your CI pipeline, and every machine that touches the code. Commit it, commit its variants, and ignore the files your tools generate, such as `tsconfig.tsbuildinfo` and `next-env.d.ts`.
 
 For more on which configuration files belong in your repository, see [Should You Commit .prettierrc?](/devops-and-tools/should-you-commit-prettierrc) and [The Developer's Guide to What Belongs in Your Git Repository](/devops-and-tools/git-repository-files-guide).

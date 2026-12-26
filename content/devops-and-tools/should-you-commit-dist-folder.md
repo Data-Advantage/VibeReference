@@ -1,23 +1,33 @@
-# Should You Commit the dist/ Folder to Git?
+---
+title: "What Is the dist Folder, and Should You Commit It to Git?"
+description: "The dist folder holds the compiled files your build tool creates from your source. Add it to .gitignore, unless the repository is a JavaScript GitHub Action."
+---
 
-No. Add `dist/` to your `.gitignore` and let your build pipeline generate it fresh every time.
+# What Is the dist Folder, and Should You Commit It to Git?
 
-The `dist/` directory — short for "distributable" — is build output. It contains compiled, bundled, minified, and optimized files that your toolchain generates from your source code. You didn't write those files. Your bundler did. They're reproducible artifacts, and they don't belong in version control.
+The `dist` folder holds the finished version of your project that a build tool creates from your source code. The name is short for "distribution". Do not commit it. Add `dist/` to your `.gitignore` and let your build create it again.
 
-The same rule applies to `build/`, `out/`, `.output/`, and every other directory your framework uses to store compiled output. If a tool generates it from your source code, Git shouldn't track it.
+| Folder | What it holds | Commit it? |
+|---|---|---|
+| `src/` | The code you write | **Yes** |
+| `dist/` | Compiled files, ready to ship | **No** |
+| `build/`, `out/`, `.output/` | The same thing under another name | **No** |
+| `dist/` in a GitHub Action | The bundled code GitHub runs | **Yes**, see "When should you commit dist?" below |
+
+`dist` and `build` mean the same thing in most projects. Which name you get depends on the tool.
 
 ## What dist/ actually contains
 
 When you run `npm run build` or your framework's build command, the output typically lands in `dist/` (or an equivalent directory). Here's what's inside:
 
-- **Compiled JavaScript** — TypeScript transpiled to JavaScript, JSX converted to `React.createElement` calls, modern syntax downleveled for browser compatibility
+- **Compiled JavaScript** — TypeScript transpiled to JavaScript, JSX converted to function calls, modern syntax downleveled for browser compatibility
 - **Bundled files** — hundreds of source modules combined into a few optimized chunks with hashed filenames like `index-3a8f2c.js`
 - **Minified code** — whitespace stripped, variable names shortened, dead code eliminated. Completely unreadable by humans
 - **Processed CSS** — Tailwind utilities purged and compiled, Sass/Less converted to CSS, vendor prefixes added, everything minified
 - **Optimized assets** — images compressed, SVGs inlined, fonts subset, static files copied with content hashes for cache busting
 - **Source maps** — `.map` files that connect minified output back to original source for debugging
 
-None of this is authored code. Every file in `dist/` is a deterministic transformation of your source files, your configuration, and your dependencies. Given the same inputs, the build produces the same outputs.
+None of this is authored code. Every file in `dist/` comes from your source files, your configuration, and your dependencies, so you can always build it again.
 
 ## Why committing build output causes problems
 
@@ -59,9 +69,17 @@ The build step takes seconds to minutes depending on your project size. That's a
 
 If you're deploying manually by copying files to a server, you still shouldn't commit `dist/`. Build locally, deploy the output, but keep it out of Git. Better yet, set up a basic CI pipeline so you stop deploying manually.
 
-## The npm package exception
+## When should you commit dist?
 
-There's one scenario where `dist/` matters for distribution: publishing npm packages.
+### GitHub Actions: yes
+
+A JavaScript GitHub Action is the common exception. GitHub runs the action straight from its repository and does not build it first. The [GitHub documentation](https://docs.github.com/en/actions/tutorials/create-actions/create-a-javascript-action) has you bundle your code and its dependencies into `dist/index.js` and commit that file.
+
+If you do this, add a CI check that rebuilds `dist/` and fails when the result differs from what is committed. That prevents the stale file problem described above.
+
+### npm packages: no, publish it instead
+
+Published npm packages need `dist/`, but Git still does not.
 
 When you publish an npm package, the published tarball needs to include the compiled output because your consumers install the package and import from it directly. They shouldn't need to build your package themselves.
 
@@ -103,9 +121,9 @@ Different frameworks use different output directories. Here are the common ones:
 
 All of these should be in your `.gitignore`.
 
-## .gitignore setup
+## Should dist be in .gitignore?
 
-Add these lines to your `.gitignore` to cover the most common build output directories:
+Yes, in almost every project. Add these lines to your `.gitignore` to cover the most common build output directories:
 
 ```gitignore
 # Build output
@@ -160,11 +178,11 @@ git commit -m "Remove dist/ from version control"
 git status
 ```
 
-You should see `dist/` listed under "Untracked files" or not shown at all (because `.gitignore` is now hiding it). It should not appear under "Changes to be committed" or "Changes not staged for commit."
+`dist/` should not be listed at all, because `.gitignore` now hides it.
 
 This same process works for `build/`, `out/`, or any other build output directory you need to untrack. If you've done something similar with `node_modules/`, the steps are identical — see [Should You Commit node_modules?](/devops-and-tools/should-you-commit-node-modules) for the full walkthrough.
 
-Note that the old `dist/` files remain in your Git history. For most projects, that's fine. If the committed build output was truly massive and you need to reclaim space, you'd need to rewrite history with `git filter-branch` or BFG Repo-Cleaner — but that's a heavy operation you usually don't need.
+Note that the old `dist/` files remain in your Git history. For most projects, that's fine. If the committed build output was truly massive and you need to reclaim space, you'd need to rewrite history with `git filter-repo` or BFG Repo-Cleaner — but that's a heavy operation you usually don't need.
 
 ## The short version
 

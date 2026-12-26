@@ -1,10 +1,25 @@
-# Should You Commit uv.lock?
+---
+title: "Should You Commit uv.lock, or Add It to .gitignore?"
+description: "Yes, commit uv.lock to Git and keep it out of .gitignore, for apps and libraries. See what it does, and the CI and pre-commit setup that keeps it current."
+---
 
-Yes. If your project uses `uv`, commit `uv.lock`. For applications it is non-negotiable. For libraries it is still the recommended default, even though downstream consumers never see it.
+# Should You Commit uv.lock, or Add It to .gitignore?
 
-`uv` is Astral's Rust-built Python package and project manager. By 2026 it has displaced `pip-tools`, `Pipenv`, and a large share of `Poetry` workflows for new Python projects — it resolves dependencies in seconds, manages virtual environments, runs scripts, and pins Python interpreter versions. The artifact it produces, `uv.lock`, is a universal lockfile that captures the full resolved dependency tree across platforms.
+Yes. Commit `uv.lock` to Git, and do not add it to `.gitignore`. That applies to applications and libraries. Astral's own documentation says the file [should be checked into version control](https://docs.astral.sh/uv/concepts/projects/layout/).
 
-If you've added `uv` to a project and you're staring at `git status` wondering whether `uv.lock` belongs in version control or `.gitignore`, this is the definitive answer.
+| File | Commit it? | Why |
+|---|---|---|
+| `uv.lock` | **Yes** | Gives every machine, CI job and deploy the same versions |
+| `pyproject.toml` | **Yes** | Declares what the project depends on |
+| `.python-version` | **Usually** | Pins the interpreter for the whole team |
+| `script.py.lock` | **Yes, if you create one** | Locks a single-file script |
+| `.venv/` | **No** | uv rebuilds it from the lockfile |
+
+## What does uv.lock do?
+
+`uv` is Astral's Python package and project manager. `pyproject.toml` lists the packages you asked for, usually as version ranges. `uv.lock` records the exact version of every package uv chose to satisfy those ranges, including the packages your dependencies pull in. When someone else runs `uv sync`, they get the same set.
+
+uv writes the file for you when you run `uv lock`, `uv sync`, `uv add` or `uv run`. Do not edit it by hand.
 
 ## What uv.lock actually contains
 
@@ -26,11 +41,11 @@ When you run `uv lock` (or any project command that needs an up-to-date lockfile
 
 - **Pinned versions for every package** in the dependency tree, including transitive dependencies. If `fastapi` pulls in `starlette`, which pulls in `anyio`, all three are locked.
 - **Content hashes** (typically SHA-256) for every wheel and source distribution. Hashes are verified at install time, which detects tampering with mirrored or cached artifacts.
-- **Source metadata** — the index URL, registry, Git revision, or local path each package came from. uv records exactly where the artifact was fetched, so the resolution can be reproduced byte-for-byte.
+- **Source metadata** — the index URL, registry, Git revision, or local path each package came from. uv records where each artifact comes from, so another machine fetches the same one.
 - **Per-environment markers.** uv's lockfile is *cross-platform*. A single `uv.lock` records which packages apply to which Python versions, operating systems, and CPU architectures. Resolving on macOS still produces a lockfile that installs correctly on Linux x86_64 and Linux aarch64 without re-resolving.
 - **Resolution metadata** — the `requires-python` range, dependency groups, optional extras, and a fork tree describing how conflicting constraints were resolved across environments.
 
-A typical `uv.lock` for a small FastAPI project is a few thousand lines of TOML. That is normal — it is the full dependency graph encoded for every supported platform, not just the packages you typed.
+Even a small project can produce a long `uv.lock`. That is normal, because it is the full dependency graph encoded for every supported platform, not just the packages you typed.
 
 ## Why commit it: reproducible installs
 
@@ -44,6 +59,14 @@ With `uv.lock` committed, every contributor running `uv sync` gets the exact sam
 
 uv's default behavior already respects `uv.lock` — but for CI and release workflows you should be explicit. Two flags control how strictly the lockfile is treated:
 
+| Command | If `uv.lock` is out of date |
+|---|---|
+| `uv sync` | Updates `uv.lock`, then installs |
+| `uv sync --locked` | Stops with an error |
+| `uv sync --frozen` | Installs the old lockfile without checking it |
+
+In more detail:
+
 - **`--locked`**: assert that the lockfile is already up to date with `pyproject.toml`. uv refuses to mutate the lockfile and errors out if `pyproject.toml` has drifted from it. This is the strict mode you want in CI.
 - **`--frozen`**: skip lockfile resolution entirely and install only what is already pinned in `uv.lock`. uv does not even check whether `pyproject.toml` has changed.
 
@@ -51,7 +74,7 @@ For most CI pipelines, `--locked` is the right choice — it both pins the insta
 
 ```yaml
 # GitHub Actions example
-- uses: astral-sh/setup-uv@v3
+- uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
 - name: Install dependencies
   run: uv sync --locked --no-dev
 - name: Run tests
@@ -64,7 +87,20 @@ You can also verify the lockfile in a standalone step:
 uv lock --check
 ```
 
-This is equivalent to `--locked` for the lock command: uv exits non-zero if the lockfile would need to be rewritten. Use it as a pre-commit hook or a dedicated CI step to fail fast on stale lockfiles.
+This is equivalent to `--locked` for the lock command: uv exits non-zero if the lockfile would need to be rewritten. Use it as a dedicated CI step to fail fast on stale lockfiles.
+
+### Keeping uv.lock current with pre-commit
+
+Astral publishes a [pre-commit hook](https://docs.astral.sh/uv/guides/integration/pre-commit/) that updates `uv.lock` whenever `pyproject.toml` changes:
+
+```yaml
+# .pre-commit-config.yaml
+repos:
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 0.14.0  # use the uv version your project uses
+    hooks:
+      - id: uv-lock
+```
 
 For deployments where you want the maximum guarantee that no resolution happens at all — for example, building a production Docker image where you've already verified the lockfile in a previous CI stage — use `--frozen`:
 
@@ -95,7 +131,7 @@ If your past Python workflow involved `pip freeze > requirements.txt`, `uv.lock`
 | **Source of truth** | Whatever happens to be installed right now | Resolution against `pyproject.toml` constraints |
 | **Integrity hashes** | Only when manually used with `--require-hashes` | Always included |
 | **Platforms** | Single environment (what you froze on) | All supported platforms resolved together |
-| **Drift detection** | None — can silently get out of sync | Hash of `pyproject.toml` plus `uv lock --check` |
+| **Drift detection** | None — can silently get out of sync | `uv lock --check` compares it with `pyproject.toml` |
 | **Dependency groups** | Manual splitting into multiple files | Native dev / extras / groups support |
 | **Editable installs** | Lost in `pip freeze` output | Recorded faithfully |
 
@@ -107,16 +143,13 @@ uv export --format requirements.txt --output-file requirements.txt
 
 The exported file is a derived artifact. The source of truth remains `uv.lock`, which you regenerate via `uv lock` and verify via `uv lock --check`.
 
-## .gitignore: keep uv.lock out of the ignore list
+## Should uv.lock be in .gitignore?
 
-A reasonable `.gitignore` for a uv-managed Python project looks something like this:
+No. If `uv.lock` is ignored, nobody else gets your resolved versions and `uv sync --locked` has nothing to check in CI. A reasonable `.gitignore` for a uv-managed Python project looks something like this:
 
 ```gitignore
 # Virtual environments
 .venv/
-
-# uv cache
-.uv/
 
 # Python build artifacts
 __pycache__/
@@ -131,10 +164,19 @@ dist/
 
 Two specific files to be deliberate about:
 
-- **`uv.lock`** — commit it. Never `.gitignore` it.
+- **`uv.lock`** — commit it. If a template put it in your `.gitignore`, delete that line.
 - **`.python-version`** — usually commit it. uv reads this file (and `pyproject.toml`'s `requires-python`) to install the right interpreter via `uv python install`. Committing pins the interpreter for the whole team.
 
-If you find `uv.lock` already in `.gitignore` — probably copied from an older `pip-tools`-era template — remove it, commit the existing `uv.lock`, and add `uv lock --check` to CI to keep it honest going forward.
+To fix a project where it was ignored:
+
+```bash
+# After deleting the uv.lock line from .gitignore
+uv lock
+git add .gitignore uv.lock
+git commit -m "Track uv.lock"
+```
+
+Then add `uv lock --check` to CI to keep it honest going forward.
 
 ## Migrating from poetry.lock, Pipfile.lock, or pip-tools
 
@@ -162,7 +204,15 @@ By default `uv sync` will re-resolve if `pyproject.toml` has changed since the l
 
 **Should you commit `uv.lock` for ephemeral scripts?**
 
-For single-file scripts using `uv run` with PEP 723 inline metadata, there is no `uv.lock` to commit — the script's dependencies are embedded in the file itself. For project-style scripts living in a real `pyproject.toml`, the same answer applies as for applications: commit it.
+A single-file script with inline metadata has no `uv.lock`. Its dependencies are listed in the script. If you want exact versions, run `uv lock --script script.py`. That writes `script.py.lock` next to the script, and you should commit it. For project-style scripts living in a real `pyproject.toml`, the same answer applies as for applications: commit it.
+
+**What is the difference between `uv lock` and `uv sync`?**
+
+`uv lock` resolves versions and writes `uv.lock`. `uv sync` does that too when needed, then installs the result into `.venv`.
+
+**Does uv.lock update itself when new versions come out?**
+
+No. uv keeps the locked versions until you ask for newer ones. Run `uv lock --upgrade` for everything, or `uv lock --upgrade-package requests` for one package, then commit the change.
 
 **What about monorepos and uv workspaces?**
 
