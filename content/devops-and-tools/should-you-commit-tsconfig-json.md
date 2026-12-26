@@ -131,18 +131,9 @@ If you delete or ignore any of these, the build breaks.
 
 No. Add `*.tsbuildinfo` to your `.gitignore`.
 
-TypeScript writes this file when `incremental` or `composite` is on in your `tsconfig.json`. New Next.js projects turn `incremental` on. The file stores what TypeScript learned in the last build, so the next one can skip files that have not changed. It is a cache, not configuration. It changes as your code changes, so committing it adds noise and merge conflicts.
+TypeScript writes this file when `incremental` or `composite` is on in your `tsconfig.json`. New Next.js projects turn `incremental` on. It is a cache of the last build, not configuration, so it is safe to delete and TypeScript creates it again.
 
-Deleting it is safe. The next build is slower once, and then the file is back. If you want faster type checks in CI, save it with your CI system's cache instead of Git.
-
-If it is already tracked:
-
-```bash
-git rm --cached tsconfig.tsbuildinfo
-echo "*.tsbuildinfo" >> .gitignore
-git add .gitignore
-git commit -m "Stop tracking the TypeScript build cache"
-```
+See [Should You Commit tsconfig.tsbuildinfo?](/devops-and-tools/should-you-commit-tsbuildinfo) for how to stop tracking it, and for how a leftover copy can make `tsc` build nothing.
 
 ## Should next-env.d.ts be committed?
 
