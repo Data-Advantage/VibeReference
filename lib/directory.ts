@@ -122,6 +122,8 @@ export interface Topic {
   /** Filesystem source: { dir, file } */
   source: { dir: string; file: string };
   author?: { name: string; url?: string };
+  /** Frontmatter lastReviewed (YYYY-MM-DD), used as dateModified in structured data. */
+  lastReviewed?: string;
 }
 
 /* ------------------------------------------------------------------ */
@@ -214,6 +216,12 @@ export function getAllTopics(): Topic[] {
           ? { name: data.author }
           : { name: data.author.name, url: data.author.url }
         : undefined;
+      const lastReviewed =
+        typeof data.lastReviewed === "string"
+          ? data.lastReviewed
+          : data.lastReviewed instanceof Date
+            ? data.lastReviewed.toISOString().slice(0, 10)
+            : undefined;
       topics.push({
         slug,
         title,
@@ -221,6 +229,7 @@ export function getAllTopics(): Topic[] {
         category: cat.slug,
         source: { dir: `content/${cat.slug}`, file },
         author,
+        lastReviewed,
       });
     }
   }

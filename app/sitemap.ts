@@ -28,5 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...categoryUrls,
     ...topicUrls,
+    { url: `${BASE_URL}/policy`, changeFrequency: "yearly", priority: 0.2 },
+    { url: `${BASE_URL}/terms`, changeFrequency: "yearly", priority: 0.2 },
   ];
 }

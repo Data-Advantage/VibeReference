@@ -1,11 +1,44 @@
+import Link from "next/link";
 import { getCategoryWithCount, getAllTopics, CATEGORIES } from "@/lib/directory";
 import CategoryCard from "@/components/CategoryCard";
 import SearchBar from "@/components/SearchBar";
+import { CLUSTER, DATA_ADVANTAGE_STACK } from "@/lib/site";
+
+/*
+ * Home page copy follows docs/brandscript.md (StoryBrand order):
+ * want -> problem -> guide -> plan -> stack -> stakes/success -> browse -> next step.
+ * Counts are computed from content/ at build time. Never type a count in.
+ */
+
+const PLAN = [
+  {
+    step: "1",
+    title: "Choose your workflow",
+    body: "CLI, IDE, cloud, self-hosted or app builder. Each one fits a different way of working. Start here before you look at vendors.",
+    href: "/ai-development/ai-coding-agent-taxonomy",
+    linkLabel: "Read the AI coding agent taxonomy",
+  },
+  {
+    step: "2",
+    title: "Compare the tools in your lane",
+    body: "Side-by-side pages that name each tool's trade-offs, so you can see the catch before you sign up.",
+    href: "/ai-development/claude-code-vs-cursor",
+    linkLabel: "Example: Claude Code vs Cursor",
+  },
+  {
+    step: "3",
+    title: "Complete your stack",
+    body: "Pick hosting, data, sign-in and billing once. Use the stack Data Advantage builds on as a starting point, or compare the options.",
+    href: "/guides/choosing-your-tech-stack",
+    linkLabel: "Choosing your tech stack",
+  },
+];
 
 export default function HomePage() {
   const categories = getCategoryWithCount();
   const topics = getAllTopics();
   const totalCount = topics.length;
+  const categoryCount = categories.length;
 
   const searchItems = topics.map((t) => ({
     slug: t.slug,
@@ -16,31 +49,31 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* Hero */}
+      {/* Hero: what the builder wants, the problem, one main button */}
       <section className="bg-white border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16 sm:py-20">
-          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4">
-            Curated AI Development Resources
+          <p className="text-sm font-semibold text-blue-700 mb-3">
+            For solo founders who build with AI
+          </p>
+          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 mb-4 max-w-3xl">
+            Choose the right way to build with AI, then the right tools.
           </h1>
-          <p className="text-lg text-gray-500 max-w-2xl mb-4">
-            AI dev tools, frameworks, and techniques change weekly — impossible to track.
-            VibeReference curates what actually matters so you can build with confidence.
+          <p className="text-lg text-gray-600 max-w-2xl mb-8">
+            Every AI coding tool says it does everything. VibeReference sorts them by how you
+            actually work and shows the trade-offs, so you can pick once and get back to building.
           </p>
-          <p className="text-sm text-gray-400 mb-8">
-            {totalCount}+ articles across AI models, tools, frameworks, and techniques.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-3 mb-8">
-            <a
-              href="#categories"
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-8">
+            <Link
+              href="/ai-development/ai-coding-agent-taxonomy"
               className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-lg transition-colors text-center"
             >
-              Browse Articles
-            </a>
+              Choose your workflow
+            </Link>
             <a
-              href="#all-topics"
-              className="inline-block bg-white hover:bg-gray-50 text-gray-700 font-semibold px-6 py-3 rounded-lg border border-gray-200 transition-colors text-center"
+              href="#categories"
+              className="text-sm font-medium text-gray-600 hover:text-blue-600 transition-colors text-center"
             >
-              See All Topics
+              Or browse all {totalCount} articles
             </a>
           </div>
           <SearchBar items={searchItems} />
@@ -50,42 +83,128 @@ export default function HomePage() {
       {/* Problem */}
       <section className="bg-gray-50 border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
-          <div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">
-              You want to build with AI — but which tools actually matter?
-            </h2>
-            <p className="text-gray-500 mb-4">
-              You hop between outdated tutorials and never build confidence in any one approach.
-              New frameworks launch every week. Blog posts contradict each other. The landscape is chaos.
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">
+            Too many tools, and every one claims to do it all
+          </h2>
+          <div className="max-w-3xl space-y-3 text-gray-600">
+            <p>
+              New coding agents and app builders ship every week. Vendor pages all promise the
+              same thing. Listicles rank tools without saying who each one is for.
             </p>
-            <blockquote className="border-l-4 border-blue-300 pl-4 text-gray-500 italic">
-              &quot;Learning AI development should be curated, not chaotic.&quot;
-            </blockquote>
+            <p>
+              So every choice feels like a bet. Picking your tools shouldn&apos;t take longer
+              than building your first version.
+            </p>
           </div>
+        </div>
+      </section>
+
+      {/* Guide: empathy + authority (true and checkable only) */}
+      <section className="bg-white border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">
+            A reference, sorted by the decisions you actually make
+          </h2>
+          <ul className="max-w-3xl space-y-2 text-gray-600 list-disc pl-5">
+            <li>
+              {totalCount} articles in {categoryCount} sections, grouped by builder decision
+              instead of by vendor.
+            </li>
+            <li>
+              Written as a reference, not a sales page: new articles must include a comparison
+              table, decision matrix or trade-off list.
+            </li>
+            <li>
+              Published by{" "}
+              <a
+                href="https://www.buildadataadvantage.com"
+                className="text-blue-700 hover:text-blue-800 underline"
+              >
+                Data Advantage
+              </a>
+              , which builds and runs its own products and says openly which stack it uses.
+            </li>
+            <li>Free to read. No sign-up.</li>
+          </ul>
         </div>
       </section>
 
       {/* Plan */}
       <section className="bg-white border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
-          <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-8">
-            How It Works
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
-            <div>
-              <div className="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold mb-3">1</div>
-              <h3 className="font-semibold text-gray-900 mb-1">Browse by category</h3>
-              <p className="text-sm text-gray-500">Find topics organized by what you need — models, tools, frameworks, or techniques.</p>
+          <h2 className="text-2xl font-bold text-gray-900 mb-8">How to use VibeReference</h2>
+          <ol className="grid grid-cols-1 sm:grid-cols-3 gap-8 list-none m-0 p-0">
+            {PLAN.map((item) => (
+              <li key={item.step}>
+                <div
+                  aria-hidden="true"
+                  className="w-10 h-10 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold mb-3"
+                >
+                  {item.step}
+                </div>
+                <h3 className="font-semibold text-gray-900 mb-1">{item.title}</h3>
+                <p className="text-sm text-gray-600 mb-2">{item.body}</p>
+                <Link
+                  href={item.href}
+                  className="text-sm font-medium text-blue-700 hover:text-blue-800 underline"
+                >
+                  {item.linkLabel}
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* The stack Data Advantage uses */}
+      <section className="bg-gray-50 border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">The stack Data Advantage uses</h2>
+          <p className="text-gray-600 max-w-3xl mb-6">
+            One tested starting point, not the only right answer. This is what Data Advantage
+            builds its own products on today. The linked pages compare each choice with the
+            alternatives.
+          </p>
+          <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {DATA_ADVANTAGE_STACK.map((item) => (
+              <div key={item.layer} className="bg-white border border-gray-200 rounded-lg p-4">
+                <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1">
+                  {item.layer}
+                </dt>
+                <dd className="m-0">
+                  <Link
+                    href={item.href}
+                    className="font-semibold text-gray-900 hover:text-blue-600 transition-colors"
+                  >
+                    {item.choice}
+                  </Link>
+                  <p className="text-sm text-gray-600 mt-1">{item.detail}</p>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      {/* Stakes and success */}
+      <section className="bg-white border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <div className="border border-gray-200 rounded-lg p-6">
+              <h2 className="font-semibold text-gray-900 mb-3">If you keep comparing</h2>
+              <p className="text-sm text-gray-600">
+                Weeks go into reading launch threads. You pick a tool because it was loud, find out
+                it doesn&apos;t fit how you work, and rebuild. The product ships late, or not at all.
+              </p>
             </div>
-            <div>
-              <div className="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold mb-3">2</div>
-              <h3 className="font-semibold text-gray-900 mb-1">Read expert-written articles</h3>
-              <p className="text-sm text-gray-500">Each article is researched, structured, and written to help you understand and apply the concept.</p>
-            </div>
-            <div>
-              <div className="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold mb-3">3</div>
-              <h3 className="font-semibold text-gray-900 mb-1">Apply what you learn</h3>
-              <p className="text-sm text-gray-500">Take what you learned and use it in your next project. No fluff — just practical knowledge.</p>
+            <div className="border border-blue-200 bg-blue-50 rounded-lg p-6">
+              <h2 className="font-semibold text-blue-900 mb-3">
+                When you choose with the trade-offs in view
+              </h2>
+              <p className="text-sm text-blue-900">
+                You know which kind of tool fits you, you pick a stack once, and your time goes
+                into the product. Then you build it and launch it.
+              </p>
             </div>
           </div>
         </div>
@@ -94,9 +213,7 @@ export default function HomePage() {
       {/* Categories grid */}
       <section id="categories" className="px-6 lg:px-8 py-12">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-6">
-            Browse by Category
-          </h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">Browse by section</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {categories.map((cat) => (
               <CategoryCard
@@ -111,38 +228,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Failure vs Success */}
-      <section className="bg-gray-50 border-y border-gray-200">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
-            <div className="bg-white border border-red-100 rounded-lg p-6">
-              <h3 className="font-semibold text-red-600 mb-3">Without a curated guide</h3>
-              <ul className="space-y-2 text-sm text-gray-500">
-                <li>Hop between outdated tutorials</li>
-                <li>Never build confidence in any approach</li>
-                <li>Waste time on tools that don&apos;t matter</li>
-                <li>Fall behind as the landscape shifts</li>
-              </ul>
-            </div>
-            <div className="bg-white border border-blue-100 rounded-lg p-6">
-              <h3 className="font-semibold text-blue-600 mb-3">With VibeReference</h3>
-              <ul className="space-y-2 text-sm text-gray-500">
-                <li>Know which tools matter right now</li>
-                <li>Understand how they work and when to use them</li>
-                <li>Build with confidence, not guesswork</li>
-                <li>Stay current without the noise</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* All topics by category */}
       <section id="all-topics" className="px-6 lg:px-8 py-8 pb-16">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-8">
-            All Topics
-          </h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-8">All {totalCount} articles</h2>
           {categories.map((cat) => {
             const catTopics = topics
               .filter((t) => t.category === cat.slug)
@@ -150,22 +239,22 @@ export default function HomePage() {
             return (
               <div key={cat.slug} className="mb-10">
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">
-                  <a href={`/${cat.slug}`} className="hover:text-blue-600 transition-colors">
+                  <Link href={`/${cat.slug}`} className="hover:text-blue-600 transition-colors">
                     {cat.label}
-                  </a>
-                  <span className="text-sm font-normal text-gray-400 ml-2">
+                  </Link>
+                  <span className="text-sm font-normal text-gray-500 ml-2">
                     {catTopics.length}
                   </span>
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {catTopics.map((t) => (
-                    <a
+                    <Link
                       key={t.slug}
                       href={`/${cat.slug}/${t.slug}`}
                       className="text-sm px-3 py-1.5 bg-white border border-gray-200 rounded-full hover:border-blue-300 hover:text-blue-600 transition-all text-gray-700"
                     >
                       {t.title}
-                    </a>
+                    </Link>
                   ))}
                 </div>
               </div>
@@ -174,27 +263,38 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="bg-blue-600 text-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12 text-center">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-3">
-            Learn what actually matters in AI development
+      {/* Next step in the builder path */}
+      <section className="bg-blue-700 text-white">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+          <h2 className="text-2xl sm:text-3xl font-bold mb-3 text-center">
+            Chosen your tools? Build it, then launch it.
           </h2>
-          <p className="text-blue-100 mb-6 max-w-xl mx-auto">
-            {totalCount}+ curated articles. No noise. Just the tools and techniques you need.
+          <p className="text-blue-50 mb-8 max-w-2xl mx-auto text-center">
+            VibeReference is the first step of the Data Advantage builder path.
           </p>
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+          <ol className="grid grid-cols-1 sm:grid-cols-3 gap-4 list-none m-0 p-0">
+            {CLUSTER.map((site, i) => (
+              <li key={site.name} className="bg-white/10 rounded-lg p-5">
+                <p className="text-xs font-semibold uppercase tracking-wider text-blue-50 mb-1">
+                  Step {i + 1}
+                </p>
+                {site.current ? (
+                  <p className="font-semibold text-white">{site.name} (you are here)</p>
+                ) : (
+                  <a href={site.url} className="font-semibold text-white underline hover:no-underline">
+                    {site.name}
+                  </a>
+                )}
+                <p className="text-sm text-blue-50 mt-1">{site.job}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="text-center mt-8">
             <a
-              href="#categories"
-              className="inline-block bg-white text-blue-600 font-semibold px-6 py-3 rounded-lg hover:bg-blue-50 transition-colors"
+              href="https://www.vibeweek.ai"
+              className="inline-block bg-white text-blue-700 font-semibold px-6 py-3 rounded-lg hover:bg-blue-50 transition-colors"
             >
-              Browse Articles
-            </a>
-            <a
-              href="#all-topics"
-              className="inline-block border border-white text-white font-semibold px-6 py-3 rounded-lg hover:bg-white/10 transition-colors"
-            >
-              See All Topics
+              Build it with VibeWeek
             </a>
           </div>
         </div>

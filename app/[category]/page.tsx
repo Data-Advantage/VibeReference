@@ -52,7 +52,7 @@ export default async function CategoryPage({
       {/* Category header */}
       <section className="bg-white border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-10">
-          <div className="mb-4 flex items-center gap-2 text-sm text-gray-400">
+          <div className="mb-4 flex items-center gap-2 text-sm text-gray-500">
             <Link href="/" className="hover:text-gray-600 transition-colors">
               Home
             </Link>
@@ -65,7 +65,7 @@ export default async function CategoryPage({
           <p className="text-gray-500 text-lg max-w-2xl">
             {category.description}
           </p>
-          <p className="text-sm text-gray-400 mt-3">
+          <p className="text-sm text-gray-500 mt-3">
             {topics.length} {topics.length === 1 ? "topic" : "topics"}
           </p>
         </div>
@@ -74,7 +74,7 @@ export default async function CategoryPage({
       {/* Intro prose */}
       <section className="px-6 lg:px-8 pt-10">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-3">
+          <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-3">
             What this section covers
           </h2>
           <p className="text-gray-700 text-base leading-relaxed">
@@ -102,7 +102,7 @@ export default async function CategoryPage({
       {/* Other categories */}
       <section className="px-6 lg:px-8 py-8 pb-16">
         <div className="max-w-7xl mx-auto">
-        <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-4">
+        <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-4">
           Other Categories
         </h2>
         <div className="flex flex-wrap gap-2">
