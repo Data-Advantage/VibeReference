@@ -12,7 +12,8 @@
   },
   "workers_dev": true,
   // Routes only receive traffic while the www and apex DNS records are proxied.
-  // Turning the proxy off on those records sends visitors back to Vercel.
+  // Those records are placeholders with no server behind them, so turning the
+  // proxy off or deleting them takes the site down.
   "routes": [
     { "pattern": "www.vibereference.com/*", "zone_name": "vibereference.com" },
     { "pattern": "vibereference.com/*", "zone_name": "vibereference.com" }
