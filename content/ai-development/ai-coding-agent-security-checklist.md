@@ -103,7 +103,7 @@ For self-hosted agents, build network policy before scaling usage. Allow package
 
 ## 6. Treat Package Scripts as Code Execution
 
-An agent that runs `npm install`, `pnpm install`, `pip install`, `bundle install`, or a project test suite may execute package scripts. That is fine in a trusted repo with known dependencies. It is not fine in a random repo, fork, user-submitted project, or dependency-upgrade branch without isolation.
+An agent that runs `npm install`, `pip install`, `bundle install`, or a project test suite may execute code written by strangers. Current npm (12 and later) and pnpm block dependency install scripts until you approve them, which helps, but test suites, build steps and older npm versions still run whatever they are given. That is fine in a trusted repo with known dependencies. It is not fine in a random repo, fork, user-submitted project, or dependency-upgrade branch without isolation.
 
 Use a disposable workspace when:
 
@@ -113,6 +113,16 @@ Use a disposable workspace when:
 - The project has install scripts you have not reviewed.
 - The command needs browser automation against private systems.
 - The task starts servers that bind ports or call webhooks.
+
+Script approvals and release-age rules are security decisions, so do not let the agent make them alone. An agent that hits a blocked install script will often look for the quickest way past it. Require human review for any diff that touches these:
+
+| Change in the diff | Why it needs a person |
+|---|---|
+| New `allowScripts` entry in `package.json` or `allowBuilds` in `pnpm-workspace.yaml` | Lets a package run code on every developer machine and CI runner |
+| `dangerously-allow-all-scripts` or a lowered `min-release-age` | Turns the protection off for everything |
+| A new dependency | The agent may pick an unmaintained or lookalike package |
+| Edits under `.github/workflows/` | Workflows can read secrets and publish releases |
+| An ignored advisory ID in audit config | Hides a known vulnerability instead of fixing it |
 
 For higher-risk runs, compare [code execution sandbox providers](./code-execution-sandbox-providers). A worktree isolates Git state. A sandbox isolates process and filesystem state. They are not the same control.
 

@@ -1,10 +1,22 @@
-# Should You Commit yarn.lock?
+---
+title: "Should You Commit yarn.lock, or Add It to .gitignore?"
+description: "Yes, commit yarn.lock to Git for both apps and libraries, on Yarn Classic and modern Yarn. See the right .gitignore, CI flags and merge conflict fix for each."
+---
 
-**Yes. Always commit `yarn.lock` to version control.**
+# Should You Commit yarn.lock, or Add It to .gitignore?
 
-If you're here from a search engine and just need the answer, that's it. Commit it. The rest of this article explains why, covers the differences between Yarn Classic and Yarn Berry, and handles the practical questions you'll run into.
+Yes. Commit `yarn.lock` to Git, and do not add it to `.gitignore`. This applies to every Yarn version, and to libraries as well as apps. The official docs for [Yarn Classic](https://classic.yarnpkg.com/en/docs/yarn-lock) and [modern Yarn](https://yarnpkg.com/getting-started/qa) both say so.
 
-For the broader reasoning behind committing lock files across all package managers, see [Lock Files: Commit or Ignore?](/devops-and-tools/lock-files-commit-or-ignore).
+| File or folder | Commit it? |
+|---|---|
+| `yarn.lock` | **Yes** |
+| `.yarnrc.yml` | **Yes** |
+| `.yarn/patches`, `.yarn/plugins`, `.yarn/releases`, `.yarn/sdks` | **Yes, if you have them** |
+| `.yarn/cache` and `.pnp.*` | **Only with zero-installs** |
+| `.yarn/install-state.gz`, `.yarn/unplugged` | **No** |
+| `node_modules/` | **No** |
+
+For the broader reasoning across all package managers, see [Lock Files: Commit or Ignore?](/devops-and-tools/lock-files-commit-or-ignore).
 
 ## Why you commit yarn.lock
 
@@ -59,7 +71,24 @@ express@^4.18.2:
     ...
 ```
 
-This format is easier to read in diffs than npm's deeply nested JSON. You can scan a `yarn.lock` diff and quickly see which packages changed versions. You're not expected to edit this file by hand, but it's nice that you can actually read it when you need to.
+That is the Yarn Classic format. Modern Yarn writes the same facts as YAML, with a `resolution` and a `checksum` for each package:
+
+```yaml
+"ms@npm:^2.1.3":
+  version: 2.1.3
+  resolution: "ms@npm:2.1.3"
+  checksum: 10c0/d924b57e7312b3b6...
+  languageName: node
+  linkType: hard
+```
+
+### Are the resolved hash and integrity field optional?
+
+In Yarn Classic, an install does not need either one. We removed the `#hash` at the end of the `resolved` URL, and then the `integrity` line, and `yarn install --frozen-lockfile` passed both times on version 1.22.22. Keep them anyway. The `integrity` hash is how Yarn notices that a downloaded package has changed. If entries are missing it, regenerate the lock file rather than typing one in.
+
+### Reading yarn.lock in a diff
+
+Both formats are easier to read in diffs than npm's deeply nested JSON. You can scan a `yarn.lock` diff and quickly see which packages changed versions. You're not expected to edit this file by hand, but it's nice that you can actually read it when you need to.
 
 ## Yarn Classic vs Yarn Berry (v2+)
 
@@ -95,30 +124,28 @@ yarn install
 
 Berry also introduced **Plug'n'Play (PnP)** as the default install strategy, which eliminates `node_modules/` entirely. Dependencies are stored as compressed archives in `.yarn/cache/`. This creates additional files you need to think about for Git.
 
-## .gitignore for Yarn Berry
+## Should yarn.lock be in .gitignore?
 
-If you're using Yarn Berry, your `.gitignore` needs attention beyond just `yarn.lock`. The right configuration depends on whether you're using zero-installs.
+No, never. If you're using Yarn Berry, the rest of your `.gitignore` needs some attention. The right configuration depends on whether you're using zero-installs.
 
 ### Without zero-installs (most projects)
 
 ```gitignore
 # Yarn Berry
-.yarn/cache/
-.yarn/install-state.gz
 .pnp.*
-
-# Keep these tracked
-# .yarn/patches/
-# .yarn/plugins/
-# .yarn/releases/
-# .yarn/sdks/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
 ```
 
 This is the common setup. You commit `yarn.lock` and the Yarn configuration files, but not the cache or install state. CI runs `yarn install --immutable` to populate the cache from the lock file.
 
 ### With zero-installs
 
-Zero-installs means committing the `.yarn/cache/` directory so that `yarn install` doesn't need to download anything. In this case, you track `.yarn/cache/` but still ignore `.yarn/install-state.gz`. This makes `git clone` heavier but eliminates the install step entirely.
+Zero-installs means committing the `.yarn/cache/` directory so that `yarn install` doesn't need to download anything. In this case, add `!.yarn/cache` to the list above, remove the `.pnp.*` line, and set `enableGlobalCache: false` in `.yarnrc.yml`. Keep ignoring `.yarn/install-state.gz`. This makes `git clone` heavier but removes the download step.
 
 For most solo founders and small teams, skip zero-installs. The tradeoff isn't worth it until your dependency tree is stable and you're optimizing CI times at scale.
 
@@ -129,14 +156,14 @@ Use the strict install command in every CI pipeline:
 ```yaml
 # GitHub Actions example — Yarn Classic
 steps:
-  - uses: actions/checkout@v4
+  - uses: actions/checkout@v7
   - run: yarn install --frozen-lockfile
   - run: yarn build
   - run: yarn test
 
 # GitHub Actions example — Yarn Berry
 steps:
-  - uses: actions/checkout@v4
+  - uses: actions/checkout@v7
   - run: yarn install --immutable
   - run: yarn build
   - run: yarn test
@@ -148,7 +175,7 @@ Both flags do the same thing: install exactly what the lock file says, and fail 
 
 Merge conflicts in `yarn.lock` look intimidating because the file is large and auto-generated. Don't try to resolve them by hand.
 
-The fix is simple:
+If `package.json` also has a conflict, resolve that first. On modern Yarn, you can then run `yarn install` and it merges both sides of the lock file. On any version, this works:
 
 ```bash
 # Accept either side (doesn't matter which)
@@ -164,7 +191,7 @@ git add yarn.lock
 git merge --continue
 ```
 
-Yarn resolves everything cleanly from the merged `package.json`. The only time this gets tricky is when both branches added conflicting version ranges to `package.json` itself, and that's a `package.json` conflict to resolve first.
+Yarn resolves everything cleanly from the merged `package.json`.
 
 ## Don't mix lock files
 
@@ -183,7 +210,8 @@ If you're on Yarn, delete `package-lock.json` and add it to `.gitignore`. If you
 | CI pipeline (Berry) | `yarn install --immutable` |
 | Merge conflict in `yarn.lock` | `git checkout --theirs yarn.lock && yarn install` |
 | Both `yarn.lock` and `package-lock.json` exist | Delete one, pick a single package manager |
-| Yarn Berry `.gitignore` | Ignore `.yarn/cache/`, `.yarn/install-state.gz` |
+| Yarn Berry `.gitignore` | Ignore `.yarn/*` and `.pnp.*`, keep patches, plugins, releases and sdks |
+| Publishing a library | Commit `yarn.lock`. It does not affect people who install your package |
 
 ## Further reading
 

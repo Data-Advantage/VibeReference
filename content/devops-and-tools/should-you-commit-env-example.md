@@ -161,6 +161,7 @@ Do not commit real environment values. The safe pattern is `.env.example` in Git
 
 ## See Also
 
+- [The Developer's Guide to What Belongs in Your Git Repository](./git-repository-files-guide) — the verdict for every other file you might commit
 - [Should You Commit Your .env File to Git?](./should-you-commit-env-file) — the secret-handling rule that makes `.env.example` necessary
 - [Environment Variables and .env Files: What to Commit](./env-files-git-guide) — the broader environment-file guide
 - [Should You Commit .gitignore?](./should-you-commit-gitignore) — how to keep real environment files out of the repository

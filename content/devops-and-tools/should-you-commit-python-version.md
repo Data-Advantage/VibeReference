@@ -139,6 +139,7 @@ Only keep it ignored in repositories where every developer is expected to choose
 
 ## See Also
 
+- [The Developer's Guide to What Belongs in Your Git Repository](./git-repository-files-guide) - the verdict for every other file you might commit
 - [Should You Commit pyproject.toml?](./should-you-commit-pyproject-toml) - the shared Python project metadata file that should always be versioned.
 - [Should You Commit uv.lock?](./should-you-commit-uv-lock) - how uv projects should handle resolved dependencies.
 - [Should You Commit .venv?](./should-you-commit-venv) - why local Python environments stay out of Git.

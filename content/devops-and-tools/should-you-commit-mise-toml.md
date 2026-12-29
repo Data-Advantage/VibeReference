@@ -149,6 +149,7 @@ Merge conflicts are usually readable because TOML is short. Keep both unrelated 
 
 ## See Also
 
+- [The Developer's Guide to What Belongs in Your Git Repository](./git-repository-files-guide) - the verdict for every other file you might commit
 - [Should You Commit .tool-versions?](./should-you-commit-tool-versions) - the asdf-compatible runtime pinning guide.
 - [Should You Commit .nvmrc and .node-version?](./should-you-commit-nvmrc) - the Node-specific version-file guide.
 - [Should You Commit package-lock.json?](./should-you-commit-package-lock-json) - why reproducible Node installs belong in git.
