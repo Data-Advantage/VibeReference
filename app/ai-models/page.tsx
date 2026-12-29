@@ -66,7 +66,7 @@ export default function AiModelsPage() {
       {/* Hero */}
       <section className="bg-white border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
-          <div className="mb-4 flex items-center gap-2 text-sm text-gray-400">
+          <div className="mb-4 flex items-center gap-2 text-sm text-gray-500">
             <Link href="/" className="hover:text-gray-600 transition-colors">
               Home
             </Link>

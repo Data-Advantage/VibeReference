@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Terms of use" updated="December 13, 2026">
+    <LegalPage title="Terms of use" updated="December 29, 2026">
       <h2>Who runs this site</h2>
       <p>
         VibeReference is run by {OPERATOR.name} (we, us). By using the site, you agree to these

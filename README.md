@@ -29,7 +29,7 @@ One tested starting point, not the only right answer. Each layer is compared wit
 | Content and marketing sites | Astro |
 | AI coding agent | Claude Code |
 
-Note: this site itself is a Next.js static export. It now builds on Cloudflare Workers (`wrangler.jsonc`, `worker/`), and the live domain moves over from Vercel when DNS is switched.
+Note: this site itself is a Next.js static export. It is served by a Cloudflare Worker (`wrangler.jsonc`, `worker/`).
 
 ## Run it locally
 
@@ -55,7 +55,6 @@ Articles live in `content/<category>/<slug>.md`. To write one, start with [`ARTI
 | `content/` | The articles, one folder per section |
 | `app/`, `components/`, `lib/` | The Next.js site |
 | `docs/` | ICPs, brandscript, brand guide, older planning notes |
-| `excellence/` | The latest audit against the Data Advantage standard and the task list |
 | `skills/`, `.agents/`, `.claude/` | Agent skills for writing articles and front-end work |
 | `seo-plan.md`, `PRODUCT.md` | Content and product strategy |
 | `archive/`, `example/`, `handoffs/` | Older material kept for reference |
@@ -64,7 +63,7 @@ Articles live in `content/<category>/<slug>.md`. To write one, start with [`ARTI
 
 - **Build and launch guides:** VibeWeek (https://www.vibeweek.ai) and LaunchWeek (https://www.launchweek.ai), in their own repos.
 - **Model and provider details:** LLMReference (https://www.llmreference.com).
-- **Hosting, DNS and analytics settings:** the Cloudflare dashboard (Worker `vibereference`, zone vibereference.com) and, until cutover, the Vercel project (team dataadvantage). No secrets are kept in this repo.
+- **Hosting, DNS and analytics settings:** the Cloudflare dashboard (Worker `vibereference`, zone vibereference.com). No secrets are kept in this repo.
 - **The standard this repo is held to:** https://github.com/Data-Advantage/playbook.
 - **Agent instructions:** [`AGENTS.md`](AGENTS.md).
 

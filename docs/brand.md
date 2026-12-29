@@ -29,12 +29,12 @@ For small text on white, use blue-700 (`#1D4ED8`) or darker for links so contras
 
 - **Loaded:** Geist Sans and Geist Mono through `next/font/google` (self-hosted at build time, no request to Google from the visitor's browser).
 - **Actually applied:** `body` uses Tailwind's `font-sans`, and the theme does not map `--font-sans` to `--font-geist-sans`. So body text renders in the system sans-serif stack, not Geist. Code blocks use the default mono stack.
-- Open question for Michael: should Geist be applied (one line in `@theme`: `--font-sans: var(--font-geist-sans);`), or should the unused font loads be removed? Tracked in `excellence/tasks.md`.
+- Open question for Michael: should Geist be applied (one line in `@theme`: `--font-sans: var(--font-geist-sans);`), or should the unused font loads be removed?
 
 ## Logo and icons
 
 - Favicon: `app/icon.svg`, a blue-700 rounded square with a white bold "V".
-- Social image: `public/og-image.png`, 1200 x 630.
+- Social image: `public/og-image.png`, 1200 x 630, shows the name and tagline.
 - There is no separate wordmark file. The header shows the name in bold text.
 
 ## Known conflict

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function PolicyPage() {
   return (
-    <LegalPage title="Privacy policy" updated="December 13, 2026">
+    <LegalPage title="Privacy policy" updated="December 29, 2026">
       <h2>Who runs this site</h2>
       <p>
         VibeReference is run by {OPERATOR.name} (we, us). This page says what data we collect
@@ -28,9 +28,8 @@ export default function PolicyPage() {
 
       <h2>What we collect</h2>
       <p>
-        <strong>Page-view counts.</strong> We use cookie-free web analytics from our host
-        (Cloudflare Web Analytics, and Vercel Web Analytics on our older setup). It tells us which
-        page was viewed, which site sent you here, your country, and your device and browser type.
+        <strong>Page-view counts.</strong> We use Cloudflare Web Analytics to count page views.
+        It tells us which page was viewed, which site sent you here, your country, and your device and browser type.
         It does not use cookies. It does not tell us your name or email.
       </p>
       <p>
@@ -51,8 +50,8 @@ export default function PolicyPage() {
 
       <h2>Who we share it with</h2>
       <p>
-        Only the companies that run the site for us: our hosts, Cloudflare and Vercel (we are
-        moving from Vercel to Cloudflare). We don&apos;t sell or rent data to anyone.
+        Only Cloudflare, the company that runs the site for us. It hosts the pages and counts the
+        page views. We don&apos;t sell or rent data to anyone.
       </p>
 
       <h2>How long we keep it</h2>

@@ -58,7 +58,7 @@ Present this as "the stack Data Advantage uses", never as "the best" or "the fas
 | Content and marketing sites | Astro |
 | AI coding agent | Claude Code |
 
-Source: Data Advantage playbook, standards ENG-01, ENG-04 and ENG-11 (https://github.com/Data-Advantage/playbook). Note: VibeReference itself is a Next.js static export, mid-move from Vercel to Cloudflare Workers (2026-12-13).
+Source: Data Advantage playbook, standards ENG-01, ENG-04 and ENG-11 (https://github.com/Data-Advantage/playbook). Note: VibeReference itself is a Next.js static export, served by a Cloudflare Worker since 2026-12-25.
 
 ## Copy rules
 

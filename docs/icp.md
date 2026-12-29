@@ -1,8 +1,10 @@
 # Ideal customer profiles: VibeReference
 
-Date: 2026-12-13. Owner: Data Advantage. Read this and [`brandscript.md`](./brandscript.md) before writing any copy for the site (playbook SEO-13).
+Date: 2026-12-13, updated 2026-12-29. Owner: Data Advantage. Read this and [`brandscript.md`](./brandscript.md) before writing any copy for the site (playbook SEO-13).
 
-Sources: [`PRODUCT.md`](../PRODUCT.md) (target user, positioning), [`seo-plan.md`](../seo-plan.md) section 2 (the three target readers and the searches they run), and the article inventory under `content/`. No Search Console export was available for this pass, so the "their words" lines below come from the search intents the content already targets, not from measured queries. Replace them with real Search Console queries when that access is set up (see `excellence/tasks.md`, SEO-01).
+Sources: [`PRODUCT.md`](../PRODUCT.md) (target user, positioning), [`seo-plan.md`](../seo-plan.md) section 2 (the three target readers and the searches they run), and the article inventory under `content/`. The "their words" lines come from the search intents the content targets, not from measured queries.
+
+Updated 2026-12-29 with Search Console data (`seo-plan.md` section 10, 2026-03-05 to 2026-12-23): 51% of Google clicks go to "should you commit X" and config-file guides. Those visitors are builders in the middle of a project with one narrow question. They are closest to ICP 3, so answer the question first, then point them to the stack and workflow pages.
 
 VibeReference is step one of the Data Advantage builder path:
 

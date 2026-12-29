@@ -110,7 +110,7 @@ export default async function TopicPage({
       {/* Breadcrumb + header — matches site max-w-7xl */}
       <section className="bg-white border-b border-gray-200 px-6 lg:px-8">
         <div className="max-w-7xl mx-auto py-8">
-          <nav aria-label="Breadcrumb" className="mb-4 text-sm text-gray-400">
+          <nav aria-label="Breadcrumb" className="mb-4 text-sm text-gray-500">
             <ol className="flex items-center gap-2 list-none m-0 p-0">
               <li>
                 <Link href="/" className="hover:text-gray-600 transition-colors">
@@ -142,7 +142,7 @@ export default async function TopicPage({
             </p>
           )}
           {topic.author && (
-            <p className="text-sm text-gray-400 mt-3">
+            <p className="text-sm text-gray-500 mt-3">
               Written by{" "}
               {topic.author.url ? (
                 <a
@@ -199,7 +199,7 @@ export default async function TopicPage({
           <aside className="hidden lg:block">
             {related.length > 0 && (
               <div className="mb-8">
-                <h2 className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">
+                <h2 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">
                   Related Topics
                 </h2>
                 <div className="flex flex-col gap-2">
@@ -224,7 +224,7 @@ export default async function TopicPage({
             )}
 
             <div>
-              <h2 className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">
+              <h2 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">
                 Other Categories
               </h2>
               <div className="flex flex-wrap gap-1.5">
@@ -245,7 +245,7 @@ export default async function TopicPage({
         {/* Mobile: related topics below article */}
         {related.length > 0 && (
           <div className="lg:hidden mt-10 border-t border-gray-200 pt-8 pb-8">
-            <h2 className="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-4">
+            <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-4">
               Related Topics in {cat?.label}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
