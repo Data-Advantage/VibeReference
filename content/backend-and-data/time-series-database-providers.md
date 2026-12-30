@@ -272,6 +272,6 @@ The second mistake: **using a TSDB for transactional data**. ClickHouse / Influx
 - [Observability Providers](../devops-and-tools/observability-providers.md) — Datadog / New Relic / Honeycomb
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — PostHog / Mixpanel / Amplitude
 - [BI Analytics Tools](../devops-and-tools/bi-analytics-tools.md) — query layer over TSDBs
-- [VibeWeek: Database Indexing Strategy](https://vibeweek.dev/6-grow/database-indexing-strategy-chat) — indexing TSDB tables
-- [VibeWeek: Database Sharding & Partitioning](https://vibeweek.dev/6-grow/database-sharding-partitioning-chat) — partitioning time-series data
-- [VibeWeek: Customer Analytics Dashboards](https://vibeweek.dev/6-grow/customer-analytics-dashboards-chat) — TSDB feeds dashboards
+- [VibeWeek: Database Indexing Strategy](https://www.vibeweek.ai/grow/database-indexing-strategy-chat) — indexing TSDB tables
+- [VibeWeek: Database Sharding & Partitioning](https://www.vibeweek.ai/grow/database-sharding-partitioning-chat) — partitioning time-series data
+- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.ai/grow/customer-analytics-dashboards-chat) — TSDB feeds dashboards

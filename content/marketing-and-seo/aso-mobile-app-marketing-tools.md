@@ -387,8 +387,8 @@ The third mistake: **same listing across markets**. Localized keyword research +
 - [SEO Keyword Types](./seo-keyword-types.md) — adjacent keyword strategy
 - [Generative Engine Optimization](./generative-engine-optimization.md) — AEO companion
 - [How AI Answer Engines Work](./how-ai-answer-engines-work.md) — adjacent
-- [VibeReference: Notification Providers](https://vibereference.dev/backend-and-data/notification-providers) — push notifications
-- [VibeWeek: Mobile Push Notifications](https://vibeweek.dev/6-grow/mobile-push-notifications-chat) — push notification implementation
-- [LaunchWeek: Customer Discovery Interviews](https://launchweek.dev/1-position/customer-discovery-interviews) — early customer research
-- [LaunchWeek: International Expansion Playbook](https://launchweek.dev/3-distribute/international-expansion-playbook) — multi-market expansion
-- [LaunchWeek: Vertical SaaS Positioning](https://launchweek.dev/1-position/vertical-saas-positioning) — adjacent positioning
+- [VibeReference: Notification Providers](https://www.vibereference.com/backend-and-data/notification-providers) — push notifications
+- [VibeWeek: Mobile Push Notifications](https://www.vibeweek.ai/grow/mobile-push-notifications-chat) — push notification implementation
+- [LaunchWeek: Customer Discovery Interviews](https://www.launchweek.ai/position/customer-discovery-interviews) — early customer research
+- [LaunchWeek: International Expansion Playbook](https://www.launchweek.ai/distribute/international-expansion-playbook) — multi-market expansion
+- [LaunchWeek: Vertical SaaS Positioning](https://www.launchweek.ai/position/vertical-saas-positioning) — adjacent positioning

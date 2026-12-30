@@ -253,7 +253,7 @@ The second mistake: **using unified-API for the deep business logic of your TOP 
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — common destination
 - [Payment Providers](../auth-and-payments/payment-providers.md) — adjacent fintech
 - [Authentication](../auth-and-payments/authentication.md) — OAuth flows
-- [VibeWeek: Inbound Webhooks](https://vibeweek.dev/6-grow/inbound-webhooks-chat) — handle integration events
-- [VibeWeek: Outbound Webhooks](https://vibeweek.dev/6-grow/outbound-webhooks-chat) — companion direction
-- [VibeWeek: Public API](https://vibeweek.dev/6-grow/public-api-chat) — exposing your own API
-- [LaunchWeek: Partner Integration Program](https://vibeweek.dev/6-grow/partner-integration-program-chat) — marketplace strategy
+- [VibeWeek: Inbound Webhooks](https://www.vibeweek.ai/grow/inbound-webhooks-chat) — handle integration events
+- [VibeWeek: Outbound Webhooks](https://www.vibeweek.ai/grow/outbound-webhooks-chat) — companion direction
+- [VibeWeek: Public API](https://www.vibeweek.ai/grow/public-api-chat) — exposing your own API
+- [LaunchWeek: Partner Integration Program](https://www.vibeweek.ai/grow/partner-integration-program-chat) — marketplace strategy

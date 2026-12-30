@@ -289,5 +289,5 @@ Pick by answering:
 - [Claude API Integration](./claude-api-integration.md) / [OpenAI Responses](./openai-responses.md) — base API patterns
 - [Synthetic Data Generation Platforms](../backend-and-data/synthetic-data-generation-platforms.md) — augment training data
 - [AI Data Annotation & Labeling Platforms](./ai-data-annotation-labeling-platforms.md) — produce training labels
-- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.com/6-grow/llm-cost-optimization-chat) — fine-tuning is one of several cost levers
-- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.com/6-grow/llm-quality-monitoring-chat) — production monitoring of fine-tuned models
+- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — fine-tuning is one of several cost levers
+- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.ai/grow/llm-quality-monitoring-chat) — production monitoring of fine-tuned models

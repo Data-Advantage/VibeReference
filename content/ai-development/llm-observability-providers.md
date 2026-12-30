@@ -327,11 +327,11 @@ The hidden cost in LLM observability isn''t the seat fee — it''s **shipping AI
 - [AI Agent Frameworks](ai-agent-frameworks.md) — agents need observability more than chat
 - [AI Agents](ai-agents.md) — the workloads you''re observing
 - [AI Agent Evaluation](ai-agent-evaluation.md) — eval workflows
-- [LLM Cost Optimization](https://www.vibeweek.com/6-grow/llm-cost-optimization-chat) — observability is prerequisite
-- [LLM Quality Monitoring](https://www.vibeweek.com/6-grow/llm-quality-monitoring-chat) — companion product feature
+- [LLM Cost Optimization](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — observability is prerequisite
+- [LLM Quality Monitoring](https://www.vibeweek.ai/grow/llm-quality-monitoring-chat) — companion product feature
 - [Observability Providers](../devops-and-tools/observability-providers.md) — traditional APM
 - [Error Monitoring Providers](../devops-and-tools/error-monitoring-providers.md) — exceptions are different
-- [OpenAI / Anthropic / Google Gemini](claude.md) — provider-specific basics
+- [OpenAI / Anthropic / Google Gemini](/ai-models/claude) — provider-specific basics
 
 ---
 

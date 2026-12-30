@@ -493,9 +493,9 @@ The third mistake: confusing eval with observability. Eval = offline; tests run 
 - [AI SDK](./ai-sdk) — pairs for application-side AI
 - [AI SDK Core](./ai-sdk-core) — pairs
 - [AI Agent Memory Systems](./ai-agent-memory-systems) — adjacent
-- [LLM Cost Optimization (VibeWeek)](../../VibeWeek/6-grow/llm-cost-optimization-chat.md) — adjacent operational discipline
-- [LLM Quality Monitoring (VibeWeek)](../../VibeWeek/6-grow/llm-quality-monitoring-chat.md) — production-side discipline
-- [In-Product AI Agent Implementation (VibeWeek)](../../VibeWeek/6-grow/in-product-ai-agent-implementation-chat.md) — pairs (evals are critical for agents)
+- [LLM Cost Optimization (VibeWeek)](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — adjacent operational discipline
+- [LLM Quality Monitoring (VibeWeek)](https://www.vibeweek.ai/grow/llm-quality-monitoring-chat) — production-side discipline
+- [In-Product AI Agent Implementation (VibeWeek)](https://www.vibeweek.ai/grow/in-product-ai-agent-implementation-chat) — pairs (evals are critical for agents)
 - [Prompt Engineering](./prompt-engineering) — adjacent
 - [Claude Prompt Engineering](./claude-prompt-engineering) — Claude-specific
 - [Claude Code Hooks](./claude-code-hooks) — adjacent CI integration

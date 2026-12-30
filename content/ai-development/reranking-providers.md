@@ -304,7 +304,7 @@ Pick by answering:
 - [Document Parsing / OCR Services](../backend-and-data/document-parsing-ocr-services.md) — input layer for RAG
 - [Unstructured](./unstructured.md) — document chunking
 - [Tavily](./tavily.md) / [Exa](./exa.md) — web search retrieval (alternative input)
-- VibeWeek: [RAG Implementation](https://www.vibeweek.com/6-grow/rag-implementation-chat) — RAG end-to-end pattern
-- VibeWeek: [In-Product AI Search & Q&A](https://www.vibeweek.com/6-grow/in-product-ai-search-qa-chat) — product-side RAG pattern
-- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.com/6-grow/llm-quality-monitoring-chat) — measure rerank quality in production
-- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.com/6-grow/llm-cost-optimization-chat) — rerank cost is part of total
+- VibeWeek: [RAG Implementation](https://www.vibeweek.ai/grow/rag-implementation-chat) — RAG end-to-end pattern
+- VibeWeek: [In-Product AI Search & Q&A](https://www.vibeweek.ai/grow/in-product-ai-search-qa-chat) — product-side RAG pattern
+- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.ai/grow/llm-quality-monitoring-chat) — measure rerank quality in production
+- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — rerank cost is part of total

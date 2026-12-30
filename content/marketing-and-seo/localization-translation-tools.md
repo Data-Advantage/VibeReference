@@ -238,7 +238,7 @@ The second mistake: **shipping pure machine translation to non-English customers
 
 ## See Also
 
-- [Internationalization (VibeWeek)](https://vibeweek.dev/6-grow/internationalization-chat) — i18n implementation in code
+- [Internationalization (VibeWeek)](https://www.vibeweek.ai/grow/internationalization-chat) — i18n implementation in code
 - [SEO](./seo.md) — international SEO with hreflang
 - [Generative Engine Optimization](./generative-engine-optimization.md) — GEO across languages
 - [Schema Markup](./schema-markup.md) — structured data with locale

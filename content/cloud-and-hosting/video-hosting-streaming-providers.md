@@ -355,12 +355,12 @@ The hidden cost in video tools isn''t the storage fee — it''s **bandwidth (egr
 - [Vercel](vercel.md) — Vercel app hosting
 - [Vercel Blob](vercel-blob.md) — Vercel storage
 - [AWS](aws.md) — AWS for IVS / S3
-- [LaunchWeek: Demo Video](https://www.launchweek.com/2-content/demo-video) — making the marketing video
-- [LaunchWeek: Webinars](https://www.launchweek.com/2-content/webinars) — live video webinars
-- [LaunchWeek: YouTube Distribution](https://www.launchweek.com/3-distribute/youtube-distribution) — YouTube as a channel
-- [LaunchWeek: Press Kit / Media Kit](https://www.launchweek.com/5-launch/press-kit-media-kit) — video assets in press kit
-- [VibeWeek: Performance Optimization](https://www.vibeweek.com/6-grow/performance-optimization-chat) — video impact on Core Web Vitals
-- [VibeWeek: File Uploads](https://www.vibeweek.com/6-grow/file-uploads-chat) — customer-uploaded video
+- [LaunchWeek: Demo Video](https://www.launchweek.ai/content/demo-video) — making the marketing video
+- [LaunchWeek: Webinars](https://www.launchweek.ai/content/webinars) — live video webinars
+- [LaunchWeek: YouTube Distribution](https://www.launchweek.ai/distribute/youtube-distribution) — YouTube as a channel
+- [LaunchWeek: Press Kit / Media Kit](https://www.launchweek.ai/launch/press-kit-media-kit) — video assets in press kit
+- [VibeWeek: Performance Optimization](https://www.vibeweek.ai/grow/performance-optimization-chat) — video impact on Core Web Vitals
+- [VibeWeek: File Uploads](https://www.vibeweek.ai/grow/file-uploads-chat) — customer-uploaded video
 
 ---
 

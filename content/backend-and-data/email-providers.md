@@ -141,7 +141,7 @@ The right SaaS stack typically mixes Shape 1 (for pure transactional) with Shape
 - Built specifically for SaaS lifecycle (welcome → activation → conversion → win-back)
 - Easy event-triggered automations
 - AI-assisted email writing
-- Integrates well with PostHog (per [PostHog Setup](../../../VibeWeek/6-grow/posthog-setup-chat.md)) and Stripe
+- Integrates well with PostHog (per [PostHog Setup](https://www.vibeweek.ai/grow/posthog-setup-chat)) and Stripe
 - Modern UI; founder-friendly
 
 **Weaknesses**:

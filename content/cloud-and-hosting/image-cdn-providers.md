@@ -182,7 +182,7 @@ Weaknesses:
 - Pricing can scale faster than expected
 - Upload widget couples you to their UX
 
-Pick when: you want to ship file uploads + delivery in one tool and like their widget UX. See [file-uploads](../../../VibeWeek/6-grow/file-uploads-chat.md) for the build-it-yourself path.
+Pick when: you want to ship file uploads + delivery in one tool and like their widget UX. See [file-uploads](https://www.vibeweek.ai/grow/file-uploads-chat) for the build-it-yourself path.
 
 ### `next/image` Self-Served — OSS / Self-Hosted Next.js
 If you self-host Next.js (not Vercel), `next/image` does basic optimization on your own server using `sharp`. Free; uses your compute.
@@ -226,7 +226,7 @@ Don't pick when: customer-facing imagery, mobile users on slow connections, or a
 ## What Image CDNs Won't Do
 
 - **Replace `next/image` or equivalent components.** The CDN is the backend; the component is the frontend. Use both.
-- **Replace [file uploads](../../../VibeWeek/6-grow/file-uploads-chat.md).** CDN serves; you still need the upload pipeline to get content into storage. Some bundles cover both (Uploadcare, Cloudinary, Cloudflare Images).
+- **Replace [file uploads](https://www.vibeweek.ai/grow/file-uploads-chat).** CDN serves; you still need the upload pipeline to get content into storage. Some bundles cover both (Uploadcare, Cloudinary, Cloudflare Images).
 - **Solve "wrong source images."** Garbage in, garbage out. A 50KB JPEG made from a 4K source won't get sharper because it's served via Cloudinary.
 - **Be free of CORS / signed-URL complexity.** Private images still need signed URLs, regardless of CDN.
 - **Fix layout shift on their own.** Specify width / height in HTML; CDN can't help if your layout doesn't.
@@ -284,7 +284,7 @@ The hidden cost in image CDNs isn''t the per-transform fee — it''s **bandwidth
 
 ## See Also
 
-- [File Uploads (VibeWeek)](../../../VibeWeek/6-grow/file-uploads-chat.md) — getting images into storage
+- [File Uploads (VibeWeek)](https://www.vibeweek.ai/grow/file-uploads-chat) — getting images into storage
 - [File Storage Providers](file-storage-providers.md) — S3, R2, Vercel Blob, etc.
 - [Vercel Blob](vercel-blob.md) — Vercel''s storage product
 - [Cloudflare](cloudflare.md) — Cloudflare overview

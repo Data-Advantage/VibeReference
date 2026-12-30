@@ -211,7 +211,7 @@ Pick when: small ARR; few jurisdictions; cost-sensitive.
 
 ## What Tax Tools Won''t Do
 
-- **Replace registration.** Tools calculate; you (or your accountant) register in jurisdictions. Per [tax-vat-handling-chat](https://www.vibeweek.com/6-grow/tax-vat-handling-chat) — registration is your responsibility before collection.
+- **Replace registration.** Tools calculate; you (or your accountant) register in jurisdictions. Per [tax-vat-handling-chat](https://www.vibeweek.ai/grow/tax-vat-handling-chat) — registration is your responsibility before collection.
 - **Replace your accountant.** Tools handle mechanical work; complex cases (audits, exemptions) need human judgment.
 - **Replace nexus tracking.** Stripe Tax warns; you act. Don''t ignore warnings.
 - **Be perfectly accurate.** Each tool has edge cases; reconcile quarterly.
@@ -273,16 +273,16 @@ The hidden cost of weak tax handling: **back-taxes from a jurisdiction you didn'
 
 ## See Also
 
-- [Tax & VAT Handling (engineering side)](https://www.vibeweek.com/6-grow/tax-vat-handling-chat) — companion implementation guide
+- [Tax & VAT Handling (engineering side)](https://www.vibeweek.ai/grow/tax-vat-handling-chat) — companion implementation guide
 - [Payment Providers](payment-providers.md) — Stripe / Polar / Paddle / Lemon Squeezy
 - [Subscription Billing Providers](subscription-billing-providers.md) — billing engines that integrate
 - [Stripe](stripe.md) — Stripe deep-dive
 - [Stripe Customer Portal](stripe-customer-portal.md) — customer self-serve
 - [Stripe Usage-Based Billing](stripe-usage-based-billing.md) — usage billing
 - [Polar](polar.md) — modern indie payments + billing
-- [Refunds & Chargebacks](https://www.vibeweek.com/6-grow/refunds-chargebacks-chat) — companion topic
-- [Dunning & Failed Payments](https://www.vibeweek.com/6-grow/dunning-failed-payments-chat) — companion topic
-- [Trust Center & Security Page](https://www.launchweek.com/4-convert/trust-center-security-page) — procurement asks about tax compliance
+- [Refunds & Chargebacks](https://www.vibeweek.ai/grow/refunds-chargebacks-chat) — companion topic
+- [Dunning & Failed Payments](https://www.vibeweek.ai/grow/dunning-failed-payments-chat) — companion topic
+- [Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — procurement asks about tax compliance
 
 ---
 

@@ -253,7 +253,7 @@ Pick when: never (after MVP).
 
 ## What Migration Tools Won''t Do
 
-- **Make migrations safe.** Tool runs SQL; bad SQL is still bad SQL. Per [VibeWeek database-migrations-chat](https://www.vibeweek.com/6-grow/database-migrations-chat).
+- **Make migrations safe.** Tool runs SQL; bad SQL is still bad SQL. Per [VibeWeek database-migrations-chat](https://www.vibeweek.ai/grow/database-migrations-chat).
 - **Prevent data loss.** A `DROP COLUMN` deletes data; tool just runs it.
 - **Replace testing.** Test migrations on prod-like data before applying.
 - **Be free at all scales.** OSS tools free; cloud / enterprise tiers cost.
@@ -319,7 +319,7 @@ For most readers building a SaaS in 2026:
 - **Rails / Django / Laravel**: framework-bundled.
 - **Warehouse / analytics**: dbt.
 
-The hidden cost in migration tools isn''t the seat fee — it''s **migration discipline (or lack of).** Tools provide tracking; they don''t prevent foot-guns. Per [database-migrations-chat](https://www.vibeweek.com/6-grow/database-migrations-chat): the discipline of forward-compatible deploys; CONCURRENTLY for index creation (per [database-indexing-strategy-chat](https://www.vibeweek.com/6-grow/database-indexing-strategy-chat)); reversible operations; pre-deploy testing — matters more than the tool. A team with great discipline + manual SQL outperforms a team with Flyway + reckless migrations.
+The hidden cost in migration tools isn''t the seat fee — it''s **migration discipline (or lack of).** Tools provide tracking; they don''t prevent foot-guns. Per [database-migrations-chat](https://www.vibeweek.ai/grow/database-migrations-chat): the discipline of forward-compatible deploys; CONCURRENTLY for index creation (per [database-indexing-strategy-chat](https://www.vibeweek.ai/grow/database-indexing-strategy-chat)); reversible operations; pre-deploy testing — matters more than the tool. A team with great discipline + manual SQL outperforms a team with Flyway + reckless migrations.
 
 ## See Also
 
@@ -332,11 +332,11 @@ The hidden cost in migration tools isn''t the seat fee — it''s **migration dis
 - [Supabase](supabase.md) — Supabase ecosystem
 - [Convex](convex.md) — alternative model
 - [Data Warehouse Providers](data-warehouse-providers.md) — dbt context
-- [VibeWeek: Database Migrations](https://www.vibeweek.com/6-grow/database-migrations-chat) — implementation discipline
-- [VibeWeek: Database Indexing Strategy](https://www.vibeweek.com/6-grow/database-indexing-strategy-chat) — CREATE INDEX CONCURRENTLY
-- [VibeWeek: Database Sharding & Partitioning](https://www.vibeweek.com/6-grow/database-sharding-partitioning-chat) — adjacent
-- [VibeWeek: Database Connection Pooling](https://www.vibeweek.com/6-grow/database-connection-pooling-chat) — DATABASE_URL vs DIRECT_URL for migrations
-- [VibeWeek: Soft Delete vs Hard Delete](https://www.vibeweek.com/6-grow/soft-delete-vs-hard-delete-chat) — adjacent
+- [VibeWeek: Database Migrations](https://www.vibeweek.ai/grow/database-migrations-chat) — implementation discipline
+- [VibeWeek: Database Indexing Strategy](https://www.vibeweek.ai/grow/database-indexing-strategy-chat) — CREATE INDEX CONCURRENTLY
+- [VibeWeek: Database Sharding & Partitioning](https://www.vibeweek.ai/grow/database-sharding-partitioning-chat) — adjacent
+- [VibeWeek: Database Connection Pooling](https://www.vibeweek.ai/grow/database-connection-pooling-chat) — DATABASE_URL vs DIRECT_URL for migrations
+- [VibeWeek: Soft Delete vs Hard Delete](https://www.vibeweek.ai/grow/soft-delete-vs-hard-delete-chat) — adjacent
 
 ---
 

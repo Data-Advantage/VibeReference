@@ -221,5 +221,5 @@ The mistake to avoid: Statuspage Hobby at $29/mo *without* subscriber notificati
 - [Observability Providers](../devops-and-tools/observability-providers.md) — Datadog / New Relic
 - [Webhook Delivery Services](../backend-and-data/webhook-delivery-services.md) — wire incidents to your channels
 - [API Gateway Providers](../backend-and-data/api-gateway-providers.md) — gateways often expose health endpoints
-- [Trust Center & Security Page](https://launchweek.dev/5-launch/trust-center-security-page) — companion enterprise-trust artifact
-- [SLAs Implementation Guide](https://vibeweek.dev/6-grow/service-level-agreements-chat) — defining the uptime numbers your status page reports
+- [Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — companion enterprise-trust artifact
+- [SLAs Implementation Guide](https://www.vibeweek.ai/grow/service-level-agreements-chat) — defining the uptime numbers your status page reports

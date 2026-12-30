@@ -267,6 +267,6 @@ The second mistake: **paying ipinfo enterprise for high volume when MaxMind offl
 - [Vercel](../cloud-and-hosting/vercel.md) — Vercel provides geo headers
 - [Internationalization Tools (Localization)](../marketing-and-seo/localization-translation-tools.md) — geo defaults i18n
 - [Tax Compliance Tools](../auth-and-payments/tax-compliance-tools.md) — tax geo gates
-- [VibeWeek: Internationalization](https://vibeweek.dev/6-grow/internationalization-chat) — i18n implementation
-- [VibeWeek: Currency & FX Handling](https://vibeweek.dev/6-grow/currency-fx-handling-chat) — currency selection
-- [VibeWeek: CAPTCHA & Bot Protection](https://vibeweek.dev/6-grow/captcha-bot-protection-chat) — companion abuse layer
+- [VibeWeek: Internationalization](https://www.vibeweek.ai/grow/internationalization-chat) — i18n implementation
+- [VibeWeek: Currency & FX Handling](https://www.vibeweek.ai/grow/currency-fx-handling-chat) — currency selection
+- [VibeWeek: CAPTCHA & Bot Protection](https://www.vibeweek.ai/grow/captcha-bot-protection-chat) — companion abuse layer

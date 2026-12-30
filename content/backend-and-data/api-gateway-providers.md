@@ -264,7 +264,7 @@ Pick when: API surface is small (<20 endpoints), <50 external consumers, no deve
 
 ## What API Gateways Won't Do
 
-- **Replace authentication.** Gateways validate tokens; identity provider issues them. Per [authentication-providers](../auth-and-payments/authentication-providers.md).
+- **Replace authentication.** Gateways validate tokens; identity provider issues them. Per [authentication-providers](../auth-and-payments/auth-providers.md).
 - **Replace API design.** A gateway can't make a bad API good. Design first; deploy through gateway second.
 - **Replace observability.** Gateway gives surface metrics; full tracing needs APM (per [error-monitoring-providers](../devops-and-tools/error-monitoring-providers.md)).
 - **Replace rate-limit logic in application.** Some rate-limits are business logic (per-customer per-feature) — keep close to the data.
@@ -326,7 +326,6 @@ The hidden cost in API gateways isn't the seat fee — it's **adopting too early
 
 - [Database Providers](database-providers.md) — gateway backs onto DB
 - [Background Jobs Providers](background-jobs-providers.md) — async work after gateway
-- [Rate Limiting](rate-limiting.md) — gateway enforces it
 - [API Integration](api-integration.md) — consuming third-party APIs
 - [API](api.md) — API design fundamentals
 - [Webhook](webhook.md) — webhook ingestion patterns
@@ -335,11 +334,11 @@ The hidden cost in API gateways isn't the seat fee — it's **adopting too early
 - [AI Gateways](../cloud-and-hosting/ai-gateways.md) — AI-specific gateways (different problem)
 - [Error Monitoring Providers](../devops-and-tools/error-monitoring-providers.md) — gateway observability
 - [Bot Detection Providers](../devops-and-tools/bot-detection-providers.md) — WAF complement
-- [Authentication Providers](../auth-and-payments/authentication-providers.md) — identity layer
-- [VibeWeek: Public API](https://www.vibeweek.com/6-grow/public-api-chat) — productizing your API
-- [VibeWeek: Rate Limiting & Abuse](https://www.vibeweek.com/6-grow/rate-limiting-abuse-chat) — rate-limit implementation
-- [VibeWeek: API Versioning](https://www.vibeweek.com/6-grow/api-versioning-chat) — versioning strategy
-- [VibeWeek: API Keys](https://www.vibeweek.com/6-grow/api-keys-chat) — API key management
+- [Authentication Providers](../auth-and-payments/auth-providers.md) — identity layer
+- [VibeWeek: Public API](https://www.vibeweek.ai/grow/public-api-chat) — productizing your API
+- [VibeWeek: Rate Limiting & Abuse](https://www.vibeweek.ai/grow/rate-limiting-abuse-chat) — rate-limit implementation
+- [VibeWeek: API Versioning](https://www.vibeweek.ai/grow/api-versioning-chat) — versioning strategy
+- [VibeWeek: API Keys](https://www.vibeweek.ai/grow/api-keys-chat) — API key management
 
 ---
 

@@ -326,7 +326,7 @@ The third mistake: **buying a PSA at <$5M revenue**. PSA suites (BigTime, Replic
 - [Internal Tool Builders](./internal-tool-builders.md) — adjacent ops infrastructure
 - [Accounting & Bookkeeping Software](../auth-and-payments/accounting-bookkeeping-software.md) — invoice integration
 - [HR & Payroll Tools](../auth-and-payments/hr-payroll-tools.md) — payroll-time integration
-- [VibeWeek: Internal Admin Tools](https://vibeweek.dev/6-grow/internal-admin-tools-chat) — internal tooling
-- [VibeWeek: Customer Analytics Dashboards](https://vibeweek.dev/6-grow/customer-analytics-dashboards-chat) — customer-facing version
-- [LaunchWeek: Sales Compensation Plans](https://launchweek.dev/4-convert/sales-compensation-plans) — compensation context
-- [LaunchWeek: Founder Hiring Playbook](https://launchweek.dev/4-convert/founder-hiring-playbook) — adjacent hiring decisions
+- [VibeWeek: Internal Admin Tools](https://www.vibeweek.ai/grow/internal-admin-tools-chat) — internal tooling
+- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.ai/grow/customer-analytics-dashboards-chat) — customer-facing version
+- [LaunchWeek: Sales Compensation Plans](https://www.launchweek.ai/convert/sales-compensation-plans) — compensation context
+- [LaunchWeek: Founder Hiring Playbook](https://www.launchweek.ai/convert/founder-hiring-playbook) — adjacent hiring decisions

@@ -332,9 +332,9 @@ The hidden cost in CDN choice isn''t the per-GB rate — it''s **egress lock-in*
 - [API Gateway Providers](../backend-and-data/api-gateway-providers.md) — gateway layer
 - [Bot Detection Providers](../devops-and-tools/bot-detection-providers.md) — WAF / bot defense
 - [Error Monitoring Providers](../devops-and-tools/error-monitoring-providers.md) — observability
-- [VibeWeek: Performance Optimization](https://www.vibeweek.com/6-grow/performance-optimization-chat) — implementation tactics
-- [VibeWeek: Service Level Agreements](https://www.vibeweek.com/6-grow/service-level-agreements-chat) — SLA + uptime tied to CDN
-- [LaunchWeek: SEO Strategy](https://www.launchweek.com/2-content/seo-strategy) — TTFB / Core Web Vitals depend on CDN
+- [VibeWeek: Performance Optimization](https://www.vibeweek.ai/grow/performance-optimization-chat) — implementation tactics
+- [VibeWeek: Service Level Agreements](https://www.vibeweek.ai/grow/service-level-agreements-chat) — SLA + uptime tied to CDN
+- [LaunchWeek: SEO Strategy](https://www.launchweek.ai/content/seo-strategy) — TTFB / Core Web Vitals depend on CDN
 
 ---
 

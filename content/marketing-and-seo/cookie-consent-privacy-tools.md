@@ -53,7 +53,7 @@ You need a process for handling GDPR/CCPA data access / deletion / portability r
 Right tools:
 - **OneTrust / TrustArc** — enterprise
 - **Osano** — mid-market
-- **Custom (per [account-deletion-data-export](https://www.vibeweek.com/6-grow/account-deletion-data-export-chat))** — DIY
+- **Custom (per [account-deletion-data-export](https://www.vibeweek.ai/grow/account-deletion-data-export-chat))** — DIY
 
 ### Bot / scraper detection (privacy-adjacent) (the 5% case)
 You need to distinguish humans from bots without invasive tracking.
@@ -240,7 +240,7 @@ Pick when: pre-launch; basic needs; budget-zero.
 
 - **Replace your DPO / lawyer.** Tools generate boilerplate; specific situations need legal review (especially in EU, where DPO may be required).
 - **Make you compliant by checking a box.** Compliance is process + tooling + culture; not just a banner.
-- **Replace breach response.** When a breach happens, you have 72 hours (GDPR); have a separate runbook (per [incident-response-chat](https://www.vibeweek.com/6-grow/incident-response-chat)).
+- **Replace breach response.** When a breach happens, you have 72 hours (GDPR); have a separate runbook (per [incident-response-chat](https://www.vibeweek.ai/grow/incident-response-chat)).
 - **Handle data subject requests automatically (mostly).** Most tools track DSRs; you fulfill them.
 - **Block your developers from using analytics.** Tools manage consent; if developers add Mixpanel before consent, that''s a code-discipline problem.
 - **Cover all jurisdictions equally.** Each tool has strengths (EU vs US vs Brazil); pick by your customer geography.
@@ -314,11 +314,11 @@ The hidden cost in privacy tools isn''t the seat fee — it''s **the implementat
 - [Auth Providers](../auth-and-payments/auth-providers.md) — privacy-related auth
 - [Identity Verification & KYC Tools](../auth-and-payments/identity-verification-kyc-tools.md) — KYC privacy
 - [Tax Compliance Tools](../auth-and-payments/tax-compliance-tools.md) — adjacent compliance
-- [VibeWeek: Cookie Consent](https://www.vibeweek.com/6-grow/cookie-consent-chat) — implementation guide
-- [VibeWeek: Account Deletion & Data Export](https://www.vibeweek.com/6-grow/account-deletion-data-export-chat) — DSR fulfillment
-- [VibeWeek: Audit Logs](https://www.vibeweek.com/6-grow/audit-logs-chat) — privacy audit trail
-- [VibeWeek: Data Trust](https://www.vibeweek.com/6-grow/data-trust-chat) — broader data trust
-- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.com/4-convert/trust-center-security-page) — privacy in trust center
+- [VibeWeek: Cookie Consent](https://www.vibeweek.ai/grow/cookie-consent-chat) — implementation guide
+- [VibeWeek: Account Deletion & Data Export](https://www.vibeweek.ai/grow/account-deletion-data-export-chat) — DSR fulfillment
+- [VibeWeek: Audit Logs](https://www.vibeweek.ai/grow/audit-logs-chat) — privacy audit trail
+- [VibeWeek: Data Trust](https://www.vibeweek.ai/grow/data-trust-chat) — broader data trust
+- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — privacy in trust center
 
 ---
 

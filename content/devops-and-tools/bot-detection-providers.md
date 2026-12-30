@@ -41,7 +41,7 @@ You're getting credential-stuffing attacks; brute-force login attempts; suspicio
 Right tools:
 - **Castle** — purpose-built for ATO
 - **Cloudflare Bot Management** — ATO bundled
-- Plus per-account [rate limiting](../../../VibeWeek/6-grow/rate-limiting-abuse-chat.md) and [2FA](../../../VibeWeek/6-grow/two-factor-auth-chat.md)
+- Plus per-account [rate limiting](https://www.vibeweek.ai/grow/rate-limiting-abuse-chat) and [2FA](https://www.vibeweek.ai/grow/two-factor-auth-chat)
 
 ### Scraping protection (when bots scrape public data)
 Your public pages are being scraped at scale; competitors / aggregators harvest your content.
@@ -229,7 +229,7 @@ Pick when: you want cheap baseline defense AND a real tool. Don''t rely on alone
 
 ## What Bot Detection Won''t Do
 
-- **Replace [rate limiting](../../../VibeWeek/6-grow/rate-limiting-abuse-chat.md).** Bot detection identifies; rate limiting throttles. Use both.
+- **Replace [rate limiting](https://www.vibeweek.ai/grow/rate-limiting-abuse-chat).** Bot detection identifies; rate limiting throttles. Use both.
 - **Replace [secret management](secret-management-providers.md).** API keys leaked publicly need rotation, not bot detection.
 - **Replace [authentication](../auth-and-payments/authentication.md).** Bots bypass weak auth; strong auth + bot detection together.
 - **Be 100% accurate.** False positives on legit users; false negatives on sophisticated bots.
@@ -295,15 +295,15 @@ The hidden cost in bot detection isn''t the seat fee — it''s **what one fraud 
 
 ## See Also
 
-- [Rate Limiting & Abuse Prevention](../../../VibeWeek/6-grow/rate-limiting-abuse-chat.md) — companion product feature
-- [Two-Factor Auth](../../../VibeWeek/6-grow/two-factor-auth-chat.md) — defense against ATO
+- [Rate Limiting & Abuse Prevention](https://www.vibeweek.ai/grow/rate-limiting-abuse-chat) — companion product feature
+- [Two-Factor Auth](https://www.vibeweek.ai/grow/two-factor-auth-chat) — defense against ATO
 - [Authentication](../auth-and-payments/authentication.md) — strong auth complements bot detection
 - [Secret Management](secret-management-providers.md) — protect API keys from bot exfiltration
 - [Vercel Firewall](../cloud-and-hosting/vercel-firewall.md) — Vercel''s WAF / firewall product
 - [Cloudflare](../cloud-and-hosting/cloudflare.md) — Cloudflare deep-dive
 - [Stripe](../auth-and-payments/stripe.md) — Stripe Radar for payment fraud
-- [Email Deliverability](../../../VibeWeek/6-grow/email-deliverability-chat.md) — bot signups damage this
-- [Audit Logs](../../../VibeWeek/6-grow/audit-logs-chat.md) — log bot-detection events
+- [Email Deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) — bot signups damage this
+- [Audit Logs](https://www.vibeweek.ai/grow/audit-logs-chat) — log bot-detection events
 
 ---
 

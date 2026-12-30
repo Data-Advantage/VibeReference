@@ -301,7 +301,7 @@ Don't use when: pipeline is multi-stage, you have multiple people logging activi
 
 ## Decision Framework: Three Questions
 
-1. **What's your motion (per [self-serve vs sales-led](https://www.launchweek.com/4-convert/self-serve-vs-sales-led))?** → PLG: HubSpot. Sales-led: Pipedrive / Attio / Close. Hybrid: HubSpot or Attio.
+1. **What's your motion (per [self-serve vs sales-led](https://www.launchweek.ai/convert/self-serve-vs-sales-led))?** → PLG: HubSpot. Sales-led: Pipedrive / Attio / Close. Hybrid: HubSpot or Attio.
 2. **How customizable does your data model need to be?** → Standard: Pipedrive or HubSpot. Custom: Attio or Folk.
 3. **Are you going to enterprise within 18 months?** → Yes: Salesforce Starter or HubSpot Pro. No: any indie-friendly option.
 
@@ -323,11 +323,11 @@ The hidden cost in a CRM isn't the seat fee — it's **bad data**. A team that d
 
 ## See Also
 
-- [Self-Serve vs Sales-Led](https://www.launchweek.com/4-convert/self-serve-vs-sales-led) — your motion drives CRM choice
+- [Self-Serve vs Sales-Led](https://www.launchweek.ai/convert/self-serve-vs-sales-led) — your motion drives CRM choice
 - [HubSpot](hubspot.md) — deep-dive on the most-marketed option
-- [Lead Magnets](https://www.launchweek.com/2-content/lead-magnets) — magnets feed leads into the CRM
-- [Sales Demo Calls](https://www.launchweek.com/4-convert/sales-demo-calls) — the calls logged in the CRM
-- [Sales Playbook](https://www.launchweek.com/4-convert/sales-playbook) — the playbook the CRM enforces
+- [Lead Magnets](https://www.launchweek.ai/content/lead-magnets) — magnets feed leads into the CRM
+- [Sales Demo Calls](https://www.launchweek.ai/convert/sales-demo-calls) — the calls logged in the CRM
+- [Sales Playbook](https://www.launchweek.ai/convert/sales-playbook) — the playbook the CRM enforces
 - [Customer Support Tools](../product-and-design/customer-support-tools.md) — separate from CRM in 2026
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — product usage data; complementary
 - [Email Providers](../backend-and-data/email-providers.md) — transactional email; the CRM does marketing email

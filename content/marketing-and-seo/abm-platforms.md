@@ -389,9 +389,9 @@ The third mistake: **picking enterprise ABM (6sense / Demandbase) at mid-market 
 - [Landing Pages](./landing-pages.md) — personalized landing pages
 - [Live Chat & Chat Widget Tools](../product-and-design/live-chat-widget-tools.md) — chat in ABM flow
 - [Survey & NPS Providers](../product-and-design/survey-nps-providers.md) — voice-of-customer
-- [LaunchWeek: Account-Based Marketing](https://launchweek.dev/3-distribute/account-based-marketing) — strategy
-- [LaunchWeek: Channel Selection](https://launchweek.dev/3-distribute/channel-selection) — channel choices
-- [LaunchWeek: Marketing Attribution & Multi-Touch](https://launchweek.dev/4-convert/marketing-attribution-multi-touch) — attribution challenge with ABM
-- [LaunchWeek: Cold Outreach](https://launchweek.dev/3-distribute/cold-outreach) — outbound mechanics
-- [LaunchWeek: Sales Discovery Call Playbook](https://launchweek.dev/4-convert/sales-discovery-call-playbook) — sales side of ABM
-- [VibeWeek: Customer Analytics Dashboards](https://vibeweek.dev/6-grow/customer-analytics-dashboards-chat) — engagement metrics
+- [LaunchWeek: Account-Based Marketing](https://www.launchweek.ai/distribute/account-based-marketing) — strategy
+- [LaunchWeek: Channel Selection](https://www.launchweek.ai/distribute/channel-selection) — channel choices
+- [LaunchWeek: Marketing Attribution & Multi-Touch](https://www.launchweek.ai/convert/marketing-attribution-multi-touch) — attribution challenge with ABM
+- [LaunchWeek: Cold Outreach](https://www.launchweek.ai/distribute/cold-outreach) — outbound mechanics
+- [LaunchWeek: Sales Discovery Call Playbook](https://www.launchweek.ai/convert/sales-discovery-call-playbook) — sales side of ABM
+- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.ai/grow/customer-analytics-dashboards-chat) — engagement metrics

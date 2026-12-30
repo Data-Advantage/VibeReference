@@ -379,11 +379,11 @@ The hidden cost in PDF tools isn''t the API fee — it''s **font / image / layou
 - [Vercel Functions](../cloud-and-hosting/vercel-functions.md) — serverless PDF gen
 - [Background Jobs Providers](background-jobs-providers.md) — async PDF generation
 - [Customer Support Tools](../product-and-design/customer-support-tools.md) — PDF attachments
-- [VibeWeek: Tax & VAT Handling](https://www.vibeweek.com/6-grow/tax-vat-handling-chat) — invoice PDF compliance
-- [VibeWeek: Account Deletion & Data Export](https://www.vibeweek.com/6-grow/account-deletion-data-export-chat) — export-as-PDF
-- [VibeWeek: Bulk Operations](https://www.vibeweek.com/6-grow/bulk-operations-chat) — batch PDF generation
-- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.com/4-convert/trust-center-security-page) — DPA / contract PDFs
-- [LaunchWeek: Annual Contract Negotiation](https://www.launchweek.com/4-convert/annual-contract-negotiation) — contract PDFs
+- [VibeWeek: Tax & VAT Handling](https://www.vibeweek.ai/grow/tax-vat-handling-chat) — invoice PDF compliance
+- [VibeWeek: Account Deletion & Data Export](https://www.vibeweek.ai/grow/account-deletion-data-export-chat) — export-as-PDF
+- [VibeWeek: Bulk Operations](https://www.vibeweek.ai/grow/bulk-operations-chat) — batch PDF generation
+- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — DPA / contract PDFs
+- [LaunchWeek: Annual Contract Negotiation](https://www.launchweek.ai/convert/annual-contract-negotiation) — contract PDFs
 
 ---
 

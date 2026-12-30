@@ -80,7 +80,7 @@ Agentic systems execute attacker-influenced tool calls (delete data, send email,
 Attacker submits crafted inputs that maximize token usage, recurses your agent loops, or floods your endpoint to drain budget.
 - Affects: any LLM endpoint exposed to untrusted users
 - Consequence: bill explosion; outage
-- Defenses: rate limits, per-user token budgets, max-output caps, agent-step caps, budget alerts (see [LLM Cost Optimization](https://www.vibeweek.com/6-grow/llm-cost-optimization-chat))
+- Defenses: rate limits, per-user token budgets, max-output caps, agent-step caps, budget alerts (see [LLM Cost Optimization](https://www.vibeweek.ai/grow/llm-cost-optimization-chat))
 
 ### Which threats apply to you
 - Public consumer chatbot: 1, 3, 5, 7 (and 4 if multi-tenant)
@@ -184,7 +184,7 @@ Pick guardrails based on which threats actually apply, not on vendor breadth. A 
 - Lakera + Patronus or Robust Intelligence as layered defense
 - Continuous red-team: Mindgard or in-house with PyRIT
 - Logging: every input/output passes through audit, retention per regulation
-- Tenant isolation, encryption at rest, BYOK (see [Customer-Managed Encryption Keys](https://www.vibeweek.com/6-grow/customer-managed-encryption-keys-byok-chat))
+- Tenant isolation, encryption at rest, BYOK (see [Customer-Managed Encryption Keys](https://www.vibeweek.ai/grow/customer-managed-encryption-keys-byok-chat))
 
 ### Pattern 5: Internal copilot (employee-facing, accesses sensitive corp data)
 - Input: PII redaction (Lakera or LLM Guard)
@@ -245,8 +245,8 @@ Pick by answering, in order:
 - [AI Agent Evaluation](./ai-agent-evaluation.md) — agentic system eval patterns
 - [AI Gateways](../cloud-and-hosting/ai-gateways.md) — request-level routing, observability, model fallbacks
 - [Claude Prompt Engineering](./claude-prompt-engineering.md) — defensive system-prompt design
-- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.com/6-grow/llm-cost-optimization-chat) — cost / DoS containment
-- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.com/6-grow/llm-quality-monitoring-chat) — production quality tracking
-- VibeWeek: [In-Product AI Agent Implementation](https://www.vibeweek.com/6-grow/in-product-ai-agent-implementation-chat) — agent build pattern
-- VibeWeek: [AI Memory & Context Retention](https://www.vibeweek.com/6-grow/ai-memory-context-retention-chat) — memory layer that itself needs PII guards
-- LaunchWeek: [SOC 2 / Trust Center](https://www.launchweek.com/4-convert/trust-center-security-page) — public-facing security posture
+- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — cost / DoS containment
+- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.ai/grow/llm-quality-monitoring-chat) — production quality tracking
+- VibeWeek: [In-Product AI Agent Implementation](https://www.vibeweek.ai/grow/in-product-ai-agent-implementation-chat) — agent build pattern
+- VibeWeek: [AI Memory & Context Retention](https://www.vibeweek.ai/grow/ai-memory-context-retention-chat) — memory layer that itself needs PII guards
+- LaunchWeek: [SOC 2 / Trust Center](https://www.launchweek.ai/convert/trust-center-security-page) — public-facing security posture

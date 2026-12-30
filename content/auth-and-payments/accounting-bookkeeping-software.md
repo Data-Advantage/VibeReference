@@ -275,8 +275,8 @@ The second mistake: **DIY-ing books past $1M ARR**. Founder time at $1M+ ARR is 
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — opportunity → invoice flow
 - [Reverse ETL Providers](../backend-and-data/reverse-etl-providers.md) — sync accounting data from warehouse
 - [Unified API & Embedded Integration Providers](../backend-and-data/unified-api-integration-providers.md) — Codat for accounting integration
-- [VibeWeek: Currency & FX Handling](https://vibeweek.dev/6-grow/currency-fx-handling-chat) — multi-currency considerations
-- [VibeWeek: Tax & VAT Handling](https://vibeweek.dev/6-grow/tax-vat-handling-chat) — tax compliance
-- [VibeWeek: Refunds & Chargebacks](https://vibeweek.dev/6-grow/refunds-chargebacks-chat) — companion finance ops
-- [LaunchWeek: Investor Monthly Updates](https://launchweek.dev/5-launch/investor-monthly-updates) — financial reporting cadence
-- [LaunchWeek: Customer Success Metrics Framework](https://launchweek.dev/4-convert/customer-success-metrics-framework) — NRR / GRR feed accounting
+- [VibeWeek: Currency & FX Handling](https://www.vibeweek.ai/grow/currency-fx-handling-chat) — multi-currency considerations
+- [VibeWeek: Tax & VAT Handling](https://www.vibeweek.ai/grow/tax-vat-handling-chat) — tax compliance
+- [VibeWeek: Refunds & Chargebacks](https://www.vibeweek.ai/grow/refunds-chargebacks-chat) — companion finance ops
+- [LaunchWeek: Investor Monthly Updates](https://www.launchweek.ai/launch/investor-monthly-updates) — financial reporting cadence
+- [LaunchWeek: Customer Success Metrics Framework](https://www.launchweek.ai/convert/customer-success-metrics-framework) — NRR / GRR feed accounting

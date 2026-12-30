@@ -359,12 +359,12 @@ The third mistake: **not testing on your actual documents**. Sample 50 real docs
 - [Search Providers](./search-providers.md) — adjacent search infrastructure
 - [Notification Providers](./notification-providers.md) — adjacent infra
 - [API Integration](./api-integration.md) — generic integration patterns
-- [VibeReference: Anthropic Claude](https://vibereference.dev/ai-models/claude) — Claude vision
-- [VibeReference: OpenAI GPT](https://vibereference.dev/ai-models/openai-gpt) — GPT-4o vision
-- [VibeReference: AI Gateways](https://vibereference.dev/cloud-and-hosting/ai-gateways) — unified routing
-- [VibeReference: Vercel AI Gateway](https://vibereference.dev/cloud-and-hosting/vercel-ai-gateway) — Vercel-managed
-- [VibeWeek: RAG Implementation](https://vibeweek.dev/6-grow/rag-implementation-chat) — full RAG pipeline
-- [VibeWeek: AI Features Implementation](https://vibeweek.dev/6-grow/ai-features-implementation-chat) — AI feature patterns
-- [VibeWeek: File Uploads](https://vibeweek.dev/6-grow/file-uploads-chat) — upload pipeline upstream
-- [VibeWeek: Image Upload Processing Pipeline](https://vibeweek.dev/6-grow/image-upload-processing-pipeline-chat) — adjacent
-- [VibeWeek: Markdown Rendering & Sanitization](https://vibeweek.dev/6-grow/markdown-rendering-sanitization-chat) — render parsed output
+- [VibeReference: Anthropic Claude](https://www.vibereference.com/ai-models/claude) — Claude vision
+- [VibeReference: OpenAI GPT](https://www.vibereference.com/ai-models/openai-gpt) — GPT-4o vision
+- [VibeReference: AI Gateways](https://www.vibereference.com/cloud-and-hosting/ai-gateways) — unified routing
+- [VibeReference: Vercel AI Gateway](https://www.vibereference.com/cloud-and-hosting/vercel-ai-gateway) — Vercel-managed
+- [VibeWeek: RAG Implementation](https://www.vibeweek.ai/grow/rag-implementation-chat) — full RAG pipeline
+- [VibeWeek: AI Features Implementation](https://www.vibeweek.ai/grow/ai-features-implementation-chat) — AI feature patterns
+- [VibeWeek: File Uploads](https://www.vibeweek.ai/grow/file-uploads-chat) — upload pipeline upstream
+- [VibeWeek: Image Upload Processing Pipeline](https://www.vibeweek.ai/grow/image-upload-processing-pipeline-chat) — adjacent
+- [VibeWeek: Markdown Rendering & Sanitization](https://www.vibeweek.ai/grow/markdown-rendering-sanitization-chat) — render parsed output

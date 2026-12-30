@@ -344,8 +344,8 @@ The third mistake: **expecting weekly cadence**. Monthly is sustainable; weekly 
 - [Web Analytics Providers](./web-analytics-providers.md) — attribution
 - [Video Voice Conferencing APIs](../backend-and-data/video-voice-conferencing-apis.md) — embeddable video infra
 - [Video Hosting & Streaming Providers](../cloud-and-hosting/video-hosting-streaming-providers.md) — replay hosting
-- [Lead Magnets](https://launchweek.dev/2-content/lead-magnets) — webinar as lead magnet
-- [LaunchWeek: Customer Discovery Interviews](https://launchweek.dev/1-position/customer-discovery-interviews) — adjacent
-- [LaunchWeek: Webinars](https://launchweek.dev/2-content/webinars) — webinar strategy companion
-- [LaunchWeek: Conference & Event Marketing](https://launchweek.dev/3-distribute/conference-and-event-marketing) — in-person events
-- [LaunchWeek: Customer Advisory Board](https://launchweek.dev/4-convert/customer-advisory-board) — CAB convening
+- [Lead Magnets](https://www.launchweek.ai/content/lead-magnets) — webinar as lead magnet
+- [LaunchWeek: Customer Discovery Interviews](https://www.launchweek.ai/position/customer-discovery-interviews) — adjacent
+- [LaunchWeek: Webinars](https://www.launchweek.ai/content/webinars) — webinar strategy companion
+- [LaunchWeek: Conference & Event Marketing](https://www.launchweek.ai/distribute/conference-and-event-marketing) — in-person events
+- [LaunchWeek: Customer Advisory Board](https://www.launchweek.ai/convert/customer-advisory-board) — CAB convening

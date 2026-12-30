@@ -252,7 +252,7 @@ The second mistake: **going OSS to save money but losing more in ops time**. Too
 - [Reverse ETL Providers](../backend-and-data/reverse-etl-providers.md) — adjacent data flow
 - [Project Management Tools](./project-management-tools.md) — adjacent ops
 - [Background Jobs Providers](../backend-and-data/background-jobs-providers.md) — workflow companion
-- [LaunchWeek: Internal Tools Strategy](https://launchweek.dev/4-convert/internal-tools-strategy) — strategic decisions
-- [VibeWeek: Internal Admin Tools](https://vibeweek.dev/6-grow/internal-admin-tools-chat) — implementation companion
-- [VibeReference: Cloud and Hosting](https://vibereference.dev/cloud-and-hosting) — hosting OSS builders
+- [LaunchWeek: Internal Tools Strategy](https://www.launchweek.ai/convert/internal-tools-strategy) — strategic decisions
+- [VibeWeek: Internal Admin Tools](https://www.vibeweek.ai/grow/internal-admin-tools-chat) — implementation companion
+- [VibeReference: Cloud and Hosting](https://www.vibereference.com/cloud-and-hosting) — hosting OSS builders
 - [VibeReference: Webhook Delivery Services](../backend-and-data/webhook-delivery-services.md) — companion infra

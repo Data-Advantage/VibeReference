@@ -266,7 +266,7 @@ Pick when: one-off scrape; non-engineer.
 
 ## What Browser Automation Won''t Do
 
-- **Bypass legal restrictions.** Scraping ToS-violating content is your risk. Per [terms-of-service](https://www.launchweek.com/4-convert/trust-center-security-page).
+- **Bypass legal restrictions.** Scraping ToS-violating content is your risk. Per [terms-of-service](https://www.launchweek.ai/convert/trust-center-security-page).
 - **Replace your agent logic.** Browser is a tool; LLM does the thinking.
 - **Be free at scale.** Per-session pricing (Browserbase) or per-request (ScrapingBee) climbs.
 - **Solve every captcha.** Captchas keep getting harder; some unbeatable.
@@ -339,10 +339,10 @@ The hidden cost in browser automation isn''t the seat fee — it''s **the operat
 - [AI Memory Systems](../backend-and-data/ai-memory-systems-comparison.md) — adjacent
 - [Vector Database Providers](../backend-and-data/vector-database-providers.md) — RAG storage
 - [AI Gateways](../cloud-and-hosting/ai-gateways.md) — LLM gateway
-- [VibeWeek: AI Features Implementation](https://www.vibeweek.com/6-grow/ai-features-implementation-chat) — agent implementation
-- [VibeWeek: RAG Implementation](https://www.vibeweek.com/6-grow/rag-implementation-chat) — content extraction feeds RAG
+- [VibeWeek: AI Features Implementation](https://www.vibeweek.ai/grow/ai-features-implementation-chat) — agent implementation
+- [VibeWeek: RAG Implementation](https://www.vibeweek.ai/grow/rag-implementation-chat) — content extraction feeds RAG
 - [VibeWeek: Bot Detection Providers](../devops-and-tools/bot-detection-providers.md) — flip side: defending against scraping
-- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.com/4-convert/trust-center-security-page) — ToS implications
+- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — ToS implications
 
 ---
 

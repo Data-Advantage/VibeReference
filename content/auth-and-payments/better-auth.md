@@ -185,6 +185,6 @@ The honest summary: for **new Next.js apps in 2026**, Better Auth is the stronge
 - [Authentication](/auth-and-payments/authentication) — the underlying concepts Better Auth implements
 - [Clerk Billing](/auth-and-payments/clerk-billing) — the hosted alternative this replaces for many teams
 - [Supabase Auth](/auth-and-payments/supabase-auth) — when staying on Supabase makes more sense
-- [Passkeys](/auth-and-payments/passkeys) — what Better Auth's passkey plugin gives you
+- [Passkeys](https://www.better-auth.com/docs/plugins/passkey) — what Better Auth's passkey plugin gives you
 - [Polar](/auth-and-payments/polar) — billing layer that pairs naturally with Better Auth on indie SaaS stacks
 - [Stripe](/auth-and-payments/stripe) — when you'd run Better Auth + Stripe instead of Clerk

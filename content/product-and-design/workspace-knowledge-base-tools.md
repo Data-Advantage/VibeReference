@@ -328,10 +328,10 @@ The hidden cost in workspace tools isn''t the seat fee — it''s **the document 
 - [Docs Site Builders](../frontend/docs-site-builders.md) — engineering-doc tools
 - [Project Management Tools](../devops-and-tools/project-management-tools.md) — adjacent category
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — different data; different tool
-- [VibeWeek: Customer Support](https://www.vibeweek.com/6-grow/customer-support-chat) — uses help center
-- [VibeWeek: Internal Admin Tools](https://www.vibeweek.com/6-grow/internal-admin-tools-chat) — adjacent internal tooling
-- [VibeWeek: Onboarding Email Sequence](https://www.vibeweek.com/6-grow/onboarding-email-sequence-chat) — references KB articles
-- [LaunchWeek: Press Kit / Media Kit](https://www.launchweek.com/5-launch/press-kit-media-kit) — boilerplate often lives here
+- [VibeWeek: Customer Support](https://www.vibeweek.ai/grow/customer-support-chat) — uses help center
+- [VibeWeek: Internal Admin Tools](https://www.vibeweek.ai/grow/internal-admin-tools-chat) — adjacent internal tooling
+- [VibeWeek: Onboarding Email Sequence](https://www.vibeweek.ai/grow/onboarding-email-sequence-chat) — references KB articles
+- [LaunchWeek: Press Kit / Media Kit](https://www.launchweek.ai/launch/press-kit-media-kit) — boilerplate often lives here
 
 ---
 

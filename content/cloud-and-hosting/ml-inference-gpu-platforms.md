@@ -527,7 +527,7 @@ The third mistake: ignoring caching. Inference is expensive; caching is free. Ca
 - [AI Models](../ai-models/) — foundation models hosted by these platforms
 - [AI SDK](../ai-development/ai-sdk) — pairs for application-side AI
 - [LLM Observability Providers](../ai-development/llm-observability-providers) — pairs for monitoring
-- [LLM Cost Optimization (VibeWeek)](../../VibeWeek/6-grow/llm-cost-optimization-chat.md) — implementation discipline
+- [LLM Cost Optimization (VibeWeek)](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — implementation discipline
 - [Voice AI Providers](../ai-development/voice-ai-providers) — adjacent (specific to voice)
 - [Vector Database Providers](../backend-and-data/vector-database-providers) — adjacent (vector storage)
 - [Vector Databases](../backend-and-data/vector-databases) — adjacent

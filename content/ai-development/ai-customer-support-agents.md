@@ -327,7 +327,7 @@ The third mistake: **no human escalation path**. Customers stuck in AI loop is w
 - [LLM Observability Providers](./llm-observability-providers.md) — monitoring agents
 - [Voice AI Providers](./voice-ai-providers.md) — TTS / STT for voice agents
 - [Vector Databases](../backend-and-data/vector-databases.md) — RAG storage
-- [VibeWeek: AI Features Implementation](https://vibeweek.dev/6-grow/ai-features-implementation-chat) — building AI features
-- [VibeWeek: RAG Implementation](https://vibeweek.dev/6-grow/rag-implementation-chat) — RAG pipeline
-- [VibeWeek: Customer Support](https://vibeweek.dev/6-grow/customer-support-chat) — support strategy
-- [LaunchWeek: Documentation Strategy](https://launchweek.dev/2-content/documentation-strategy) — docs as AI agent foundation
+- [VibeWeek: AI Features Implementation](https://www.vibeweek.ai/grow/ai-features-implementation-chat) — building AI features
+- [VibeWeek: RAG Implementation](https://www.vibeweek.ai/grow/rag-implementation-chat) — RAG pipeline
+- [VibeWeek: Customer Support](https://www.vibeweek.ai/grow/customer-support-chat) — support strategy
+- [LaunchWeek: Documentation Strategy](https://www.launchweek.ai/content/documentation-strategy) — docs as AI agent foundation

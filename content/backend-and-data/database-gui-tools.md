@@ -358,6 +358,6 @@ The third mistake: **shared production credentials**. Per-user creds; audit log.
 - [API Documentation Tools](./api-documentation-tools.md) — adjacent docs
 - [BI & Analytics Tools](../devops-and-tools/bi-analytics-tools.md) — Looker / Mode / Metabase for visualization
 - [Spreadsheet-Database Tools](../devops-and-tools/spreadsheet-database-tools.md) — Airtable / Notion DBs (different)
-- [VibeWeek: Database Migrations](https://vibeweek.dev/6-grow/database-migrations-chat) — migration practice
-- [VibeWeek: Database Indexing Strategy](https://vibeweek.dev/6-grow/database-indexing-strategy-chat) — index design
-- [VibeWeek: Database Connection Pooling](https://vibeweek.dev/6-grow/database-connection-pooling-chat) — connection management
+- [VibeWeek: Database Migrations](https://www.vibeweek.ai/grow/database-migrations-chat) — migration practice
+- [VibeWeek: Database Indexing Strategy](https://www.vibeweek.ai/grow/database-indexing-strategy-chat) — index design
+- [VibeWeek: Database Connection Pooling](https://www.vibeweek.ai/grow/database-connection-pooling-chat) — connection management

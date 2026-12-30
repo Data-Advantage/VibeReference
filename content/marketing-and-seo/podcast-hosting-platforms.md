@@ -435,16 +435,16 @@ The third mistake: not building distribution beyond RSS. Hosting puts you on App
 
 ## See Also
 
-- [Founder Newsletter](../../LaunchWeek/content/2-content/founder-newsletter) — pairs well with podcast for funnel
-- [Founder Podcast Production](../../LaunchWeek/content/2-content/founder-podcast-production) — production playbook
+- [Founder Newsletter](https://www.launchweek.ai/content/founder-newsletter) — pairs well with podcast for funnel
+- [Founder Podcast Production](https://www.launchweek.ai/content/founder-podcast-production) — production playbook
 - [Webinar & Virtual Event Platforms](./webinar-virtual-event-platforms) — adjacent content/distribution channel
 - [Email Marketing Providers](./email-marketing-providers) — distribution channel for episodes
 - [Affiliate Marketing Tools](./affiliate-marketing-tools) — adjacent tool for promotion
 - [Community Platforms](./community-platforms) — pair podcasts with community
 - [Customer Education & LMS Platforms](../product-and-design/customer-education-lms-platforms) — adjacent if doing customer audio
-- [SEO Strategy](../../LaunchWeek/content/2-content/seo-strategy) — show notes drive long-tail SEO
-- [Founder Brand](../../LaunchWeek/content/3-distribute/founder-brand) — podcast as founder-brand channel
-- [Podcast Guesting](../../LaunchWeek/content/3-distribute/podcast-guesting) — sister discipline of hosting
-- [Thought Leadership Essays](../../LaunchWeek/content/2-content/thought-leadership-essays) — adjacent long-form
+- [SEO Strategy](https://www.launchweek.ai/content/seo-strategy) — show notes drive long-tail SEO
+- [Founder Brand](https://www.launchweek.ai/distribute/founder-brand) — podcast as founder-brand channel
+- [Podcast Guesting](https://www.launchweek.ai/distribute/podcast-guesting) — sister discipline of hosting
+- [Thought Leadership Essays](https://www.launchweek.ai/content/thought-leadership-essays) — adjacent long-form
 - [Mobile Attribution Platforms](./mobile-attribution-platforms) — sister marketing measurement piece
 - [App Store Optimization (ASO) Tools](./aso-mobile-app-marketing-tools) — sister mobile-marketing piece

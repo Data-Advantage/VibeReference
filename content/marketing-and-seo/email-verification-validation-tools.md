@@ -307,6 +307,6 @@ The second mistake: **email verification as a substitute for double opt-in**. Ve
 - [Bot Detection Providers](../devops-and-tools/bot-detection-providers.md) — companion abuse layer
 - [Identity Verification & KYC Tools](../auth-and-payments/identity-verification-kyc-tools.md) — adjacent compliance
 - [Authentication](../auth-and-payments/authentication.md) — companion auth flow
-- [VibeWeek: Password Reset & Magic Link](https://vibeweek.dev/6-grow/password-reset-magic-link-chat) — verification at sign-up
-- [VibeWeek: CAPTCHA & Bot Protection](https://vibeweek.dev/6-grow/captcha-bot-protection-chat) — companion abuse layer
-- [VibeWeek: Email Deliverability](https://vibeweek.dev/6-grow/email-deliverability-chat) — broader deliverability
+- [VibeWeek: Password Reset & Magic Link](https://www.vibeweek.ai/grow/password-reset-magic-link-chat) — verification at sign-up
+- [VibeWeek: CAPTCHA & Bot Protection](https://www.vibeweek.ai/grow/captcha-bot-protection-chat) — companion abuse layer
+- [VibeWeek: Email Deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) — broader deliverability

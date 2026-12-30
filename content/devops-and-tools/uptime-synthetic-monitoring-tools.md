@@ -340,9 +340,9 @@ The third mistake: **only monitoring uptime; not API contracts or browser flows*
 - [Scheduling Tools](./scheduling-tools.md) — cron / scheduled jobs
 - [Code Quality Platforms](./code-quality-platforms.md) — adjacent quality
 - [Web Vitals](./web-vitals.md) — Web Vitals metrics
-- [VibeWeek: Status Page](https://vibeweek.dev/6-grow/status-page-chat) — building a status page
-- [VibeWeek: Incident Response](https://vibeweek.dev/6-grow/incident-response-chat) — when alerts fire
-- [VibeWeek: Service Level Agreements](https://vibeweek.dev/6-grow/service-level-agreements-chat) — SLA mechanics
-- [VibeWeek: Logging Strategy & Structured Logs](https://vibeweek.dev/6-grow/logging-strategy-structured-logs-chat) — log strategy
-- [VibeWeek: Metrics & OpenTelemetry Instrumentation](https://vibeweek.dev/6-grow/metrics-opentelemetry-instrumentation-chat) — metrics emit
-- [VibeReference: Vercel Analytics](https://vibereference.dev/cloud-and-hosting/vercel-analytics) — Vercel-bundled
+- [VibeWeek: Status Page](https://www.vibeweek.ai/grow/status-page-chat) — building a status page
+- [VibeWeek: Incident Response](https://www.vibeweek.ai/grow/incident-response-chat) — when alerts fire
+- [VibeWeek: Service Level Agreements](https://www.vibeweek.ai/grow/service-level-agreements-chat) — SLA mechanics
+- [VibeWeek: Logging Strategy & Structured Logs](https://www.vibeweek.ai/grow/logging-strategy-structured-logs-chat) — log strategy
+- [VibeWeek: Metrics & OpenTelemetry Instrumentation](https://www.vibeweek.ai/grow/metrics-opentelemetry-instrumentation-chat) — metrics emit
+- [VibeReference: Vercel Analytics](https://www.vibereference.com/cloud-and-hosting/vercel-analytics) — Vercel-bundled

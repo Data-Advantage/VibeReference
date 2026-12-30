@@ -245,8 +245,8 @@ The second mistake: **using votes as primary prioritization**. Most-vocal custom
 - [Workspace Knowledge Base Tools](./workspace-knowledge-base-tools.md) — knowledge base (often paired with FR portal)
 - [Project Management Tools](../devops-and-tools/project-management-tools.md) — Linear / Jira integration
 - [Community Platforms](../marketing-and-seo/community-platforms.md) — community-driven feature requests
-- [LaunchWeek: Public Roadmap](https://launchweek.dev/2-content/public-roadmap) — public roadmap strategy
-- [LaunchWeek: Customer Discovery Interviews](https://launchweek.dev/1-position/customer-discovery-interviews) — pairs with feedback signals
-- [LaunchWeek: Customer Success Metrics Framework](https://launchweek.dev/4-convert/customer-success-metrics-framework) — feedback feeds CS health
-- [LaunchWeek: Quarterly Business Reviews](https://launchweek.dev/4-convert/quarterly-business-reviews) — QBR uses feedback signals
-- [VibeWeek: Customer Feedback Surveys](https://vibeweek.dev/6-grow/customer-feedback-surveys-chat) — survey companion
+- [LaunchWeek: Public Roadmap](https://www.launchweek.ai/content/public-roadmap) — public roadmap strategy
+- [LaunchWeek: Customer Discovery Interviews](https://www.launchweek.ai/position/customer-discovery-interviews) — pairs with feedback signals
+- [LaunchWeek: Customer Success Metrics Framework](https://www.launchweek.ai/convert/customer-success-metrics-framework) — feedback feeds CS health
+- [LaunchWeek: Quarterly Business Reviews](https://www.launchweek.ai/convert/quarterly-business-reviews) — QBR uses feedback signals
+- [VibeWeek: Customer Feedback Surveys](https://www.vibeweek.ai/grow/customer-feedback-surveys-chat) — survey companion

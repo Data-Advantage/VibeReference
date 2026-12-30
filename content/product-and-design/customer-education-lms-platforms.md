@@ -248,7 +248,7 @@ The second mistake: **launching customer education without a content owner**. LM
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — LMS integrates with CRM
 - [Email Marketing Providers](../marketing-and-seo/email-marketing-providers.md) — course-completion / drip companion
 - [Discord](../marketing-and-seo/discord.md) — adjacent community channel
-- [LaunchWeek: First Customer Success Hire](https://launchweek.dev/4-convert/first-customer-success-hire) — CS owns customer education often
-- [LaunchWeek: Customer Success Metrics Framework](https://launchweek.dev/4-convert/customer-success-metrics-framework) — education impact on metrics
-- [LaunchWeek: Quarterly Business Reviews](https://launchweek.dev/4-convert/quarterly-business-reviews) — education in QBRs
-- [VibeWeek: Customer Support](https://vibeweek.dev/6-grow/customer-support-chat) — education reduces support load
+- [LaunchWeek: First Customer Success Hire](https://www.launchweek.ai/convert/first-customer-success-hire) — CS owns customer education often
+- [LaunchWeek: Customer Success Metrics Framework](https://www.launchweek.ai/convert/customer-success-metrics-framework) — education impact on metrics
+- [LaunchWeek: Quarterly Business Reviews](https://www.launchweek.ai/convert/quarterly-business-reviews) — education in QBRs
+- [VibeWeek: Customer Support](https://www.vibeweek.ai/grow/customer-support-chat) — education reduces support load

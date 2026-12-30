@@ -369,12 +369,12 @@ The third mistake: **mixing too many platforms**. 5+ providers = integration nig
 - [Azure](./azure.md) — Azure
 - [Cloudflare](./cloudflare.md) — edge platform
 - [Cloudflare Workers vs Vercel Edge](./cloudflare-workers-vs-vercel-edge.md) — comparison
-- [Fly.io](./fly-io.md) — Fly.io deep-dive
+- [Fly.io documentation](https://fly.io/docs/)
 - [Database Providers](../backend-and-data/database-providers.md) — managed databases
 - [Container Registry Providers](../devops-and-tools/container-registry-providers.md) — registries
 - [CI/CD Providers](../devops-and-tools/cicd-providers.md) — CI/CD
 - [Internal Developer Platforms](../devops-and-tools/internal-developer-platforms.md) — Backstage / Port
-- [VibeWeek: Multi-Region Deployment](https://vibeweek.dev/6-grow/multi-region-deployment-chat) — multi-region
-- [VibeWeek: Graceful Shutdown Deployments](https://vibeweek.dev/6-grow/graceful-shutdown-deployments-chat) — deploy patterns
-- [VibeWeek: Preview Environments](https://vibeweek.dev/6-grow/preview-environments-chat) — preview deploys
-- [VibeWeek: Performance Optimization](https://vibeweek.dev/6-grow/performance-optimization-chat) — perf
+- [VibeWeek: Multi-Region Deployment](https://www.vibeweek.ai/grow/multi-region-deployment-chat) — multi-region
+- [VibeWeek: Graceful Shutdown Deployments](https://www.vibeweek.ai/grow/graceful-shutdown-deployments-chat) — deploy patterns
+- [VibeWeek: Preview Environments](https://www.vibeweek.ai/grow/preview-environments-chat) — preview deploys
+- [VibeWeek: Performance Optimization](https://www.vibeweek.ai/grow/performance-optimization-chat) — perf

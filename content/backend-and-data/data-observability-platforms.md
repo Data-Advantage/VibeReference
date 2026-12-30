@@ -329,9 +329,9 @@ The third mistake: **expect tool to fix data quality**. Tool surfaces; team fixe
 - [Reverse ETL Providers](./reverse-etl-providers.md) — adjacent data infra
 - [Database Migration Tools](./database-migration-tools.md) — adjacent
 - [Time Series Database Providers](./time-series-database-providers.md) — adjacent
-- [VibeWeek: Database Indexing Strategy](https://vibeweek.dev/6-grow/database-indexing-strategy-chat) — query perf
-- [VibeWeek: Database Migrations](https://vibeweek.dev/6-grow/database-migrations-chat) — migration practice
-- [VibeWeek: Logging Strategy & Structured Logs](https://vibeweek.dev/6-grow/logging-strategy-structured-logs-chat) — adjacent log strategy
-- [VibeWeek: Metrics & OpenTelemetry Instrumentation](https://vibeweek.dev/6-grow/metrics-opentelemetry-instrumentation-chat) — adjacent metrics
-- [LaunchWeek: Customer Success Metrics Framework](https://launchweek.dev/4-convert/customer-success-metrics-framework) — data products for CS
-- [LaunchWeek: Customer Lifetime Value Playbook](https://launchweek.dev/4-convert/customer-lifetime-value-playbook) — data quality for analysis
+- [VibeWeek: Database Indexing Strategy](https://www.vibeweek.ai/grow/database-indexing-strategy-chat) — query perf
+- [VibeWeek: Database Migrations](https://www.vibeweek.ai/grow/database-migrations-chat) — migration practice
+- [VibeWeek: Logging Strategy & Structured Logs](https://www.vibeweek.ai/grow/logging-strategy-structured-logs-chat) — adjacent log strategy
+- [VibeWeek: Metrics & OpenTelemetry Instrumentation](https://www.vibeweek.ai/grow/metrics-opentelemetry-instrumentation-chat) — adjacent metrics
+- [LaunchWeek: Customer Success Metrics Framework](https://www.launchweek.ai/convert/customer-success-metrics-framework) — data products for CS
+- [LaunchWeek: Customer Lifetime Value Playbook](https://www.launchweek.ai/convert/customer-lifetime-value-playbook) — data quality for analysis

@@ -312,6 +312,6 @@ The third mistake: **picking by accuracy at home**. The provider that's accurate
 - [SMS & Voice APIs](./sms-voice-apis.md) — adjacent comms infra
 - [Notification Providers](./notification-providers.md) — push notifications for geofence events
 - [Database Providers](./database-providers.md) — PostGIS for geo storage
-- [VibeWeek: Internationalization](https://vibeweek.dev/6-grow/internationalization-chat) — locale + region context
-- [VibeWeek: Timezone Handling](https://vibeweek.dev/6-grow/timezone-handling-chat) — adjacent localization
-- [LaunchWeek: Vertical SaaS Positioning](https://launchweek.dev/1-position/vertical-saas-positioning) — geography-specific positioning
+- [VibeWeek: Internationalization](https://www.vibeweek.ai/grow/internationalization-chat) — locale + region context
+- [VibeWeek: Timezone Handling](https://www.vibeweek.ai/grow/timezone-handling-chat) — adjacent localization
+- [LaunchWeek: Vertical SaaS Positioning](https://www.launchweek.ai/position/vertical-saas-positioning) — geography-specific positioning

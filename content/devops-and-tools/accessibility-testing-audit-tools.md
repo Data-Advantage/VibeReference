@@ -388,9 +388,9 @@ The third mistake: **annual one-shot audit, no ongoing process**. Accessibility 
 - [Lucide](../frontend/lucide.md) — icon library with accessibility
 - [Radix](../frontend/radix.md) — accessible primitives
 - [shadcn](../frontend/shadcn.md) — accessible component library
-- [VibeWeek: Empty States, Loading & Error States](https://vibeweek.dev/6-grow/empty-states-loading-error-states-chat) — accessible state UI
-- [VibeWeek: Comments, Threading & @Mentions](https://vibeweek.dev/6-grow/comments-threading-mentions-chat) — accessibility for comments
-- [VibeWeek: Date Pickers & Range Selection](https://vibeweek.dev/6-grow/date-pickers-range-selection-chat) — accessible date pickers
-- [VibeWeek: Charts & Data Visualization](https://vibeweek.dev/6-grow/charts-data-visualization-chat) — accessible charts
-- [LaunchWeek: Brand Identity](https://launchweek.dev/1-position/brand-identity) — brand decisions inform accessible color palettes
-- [LaunchWeek: Trust Center & Security Page](https://launchweek.dev/4-convert/trust-center-security-page) — VPAT + accessibility statement
+- [VibeWeek: Empty States, Loading & Error States](https://www.vibeweek.ai/grow/empty-states-loading-error-states-chat) — accessible state UI
+- [VibeWeek: Comments, Threading & @Mentions](https://www.vibeweek.ai/grow/comments-threading-mentions-chat) — accessibility for comments
+- [VibeWeek: Date Pickers & Range Selection](https://www.vibeweek.ai/grow/date-pickers-range-selection-chat) — accessible date pickers
+- [VibeWeek: Charts & Data Visualization](https://www.vibeweek.ai/grow/charts-data-visualization-chat) — accessible charts
+- [LaunchWeek: Brand Identity](https://www.launchweek.ai/position/brand-identity) — brand decisions inform accessible color palettes
+- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — VPAT + accessibility statement

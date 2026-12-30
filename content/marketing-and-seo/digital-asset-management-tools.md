@@ -245,10 +245,10 @@ The second mistake: **DAM without governance**. Tool installed; team doesn't ado
 - [CMS Providers](../frontend/cms-providers.md) — adjacent content layer
 - [Marketing Site Builders](../frontend/marketing-site-builders.md) — DAM serves marketing sites
 - [File Storage Providers](../cloud-and-hosting/file-storage-providers.md) — underlying storage
-- [Brand Voice (LaunchWeek)](https://launchweek.dev/1-position/brand-voice) — brand voice → DAM stores
-- [Brand Identity (LaunchWeek)](https://launchweek.dev/1-position/brand-identity) — brand identity → DAM stores
-- [Customer Case Studies (LaunchWeek)](https://launchweek.dev/2-content/customer-case-studies) — case-study assets in DAM
-- [Demo Video (LaunchWeek)](https://launchweek.dev/2-content/demo-video) — videos stored in DAM
-- [Press Kit & Media Kit (LaunchWeek)](https://launchweek.dev/5-launch/press-kit-media-kit) — media-kit assets in DAM
+- [Brand Voice (LaunchWeek)](https://www.launchweek.ai/position/brand-voice) — brand voice → DAM stores
+- [Brand Identity (LaunchWeek)](https://www.launchweek.ai/position/brand-identity) — brand identity → DAM stores
+- [Customer Case Studies (LaunchWeek)](https://www.launchweek.ai/content/customer-case-studies) — case-study assets in DAM
+- [Demo Video (LaunchWeek)](https://www.launchweek.ai/content/demo-video) — videos stored in DAM
+- [Press Kit & Media Kit (LaunchWeek)](https://www.launchweek.ai/launch/press-kit-media-kit) — media-kit assets in DAM
 - [VibeReference: Cloud and Hosting](../cloud-and-hosting/) — hosting context
 - [VibeReference: CMS Providers](../frontend/cms-providers.md) — DAM ↔ CMS integration

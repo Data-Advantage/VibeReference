@@ -273,7 +273,7 @@ Massive enterprise ATS. For 5,000+ employee companies; ERP-integrated.
 
 Useful to be clear-eyed:
 
-- **They won't fix bad hiring process.** Tool enforces process; doesn't design it. Get the [Interview Loop Design](../../LaunchWeek/content/4-convert/interview-loop-design.md) right first.
+- **They won't fix bad hiring process.** Tool enforces process; doesn't design it. Get the [Interview Loop Design](https://www.launchweek.ai/convert/interview-loop-design) right first.
 - **They won't replace structured interviewing.** ATS captures scorecards; humans must run the actual structured interviews.
 - **They won't substitute for great employer brand.** Best ATS in the world doesn't help if you don't get applications.
 - **They won't make hiring managers good interviewers.** They surface signals; humans must act.
@@ -420,12 +420,12 @@ The third mistake: treating the ATS as the hiring process. Tool surfaces; humans
 - [Sales Engagement Platforms](../marketing-and-seo/sales-engagement-platforms) — sister discipline (different motion)
 - [Sales Intelligence & Prospect Data](../marketing-and-seo/sales-intelligence-prospect-data) — adjacent sourcing concept (different category)
 - [Customer Success Platforms](../product-and-design/customer-success-platforms) — adjacent (post-sale)
-- [Founder Hiring Playbook (LaunchWeek)](../../LaunchWeek/content/4-convert/founder-hiring-playbook.md) — execution discipline
-- [Interview Loop Design (LaunchWeek)](../../LaunchWeek/content/4-convert/interview-loop-design.md) — interview process design
-- [First Sales Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-sales-hire.md) — sales-specific
-- [First Marketing Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-marketing-hire.md) — marketing-specific
-- [First Customer Success Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-customer-success-hire.md) — CS-specific
-- [First Product Manager Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-product-manager-hire.md) — PM-specific
-- [Solutions Engineering Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/solutions-engineering-hire.md) — SE-specific
-- [Compensation Philosophy & Pay Bands (LaunchWeek)](../../LaunchWeek/content/4-convert/compensation-philosophy-pay-bands.md) — comp framework
-- [VP Engineering Hire / Transition (LaunchWeek)](../../LaunchWeek/content/4-convert/vp-engineering-hire-transition.md) — leadership hire
+- [Founder Hiring Playbook (LaunchWeek)](https://www.launchweek.ai/convert/founder-hiring-playbook) — execution discipline
+- [Interview Loop Design (LaunchWeek)](https://www.launchweek.ai/convert/interview-loop-design) — interview process design
+- [First Sales Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-sales-hire) — sales-specific
+- [First Marketing Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-marketing-hire) — marketing-specific
+- [First Customer Success Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-customer-success-hire) — CS-specific
+- [First Product Manager Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-product-manager-hire) — PM-specific
+- [Solutions Engineering Hire (LaunchWeek)](https://www.launchweek.ai/convert/solutions-engineering-hire) — SE-specific
+- [Compensation Philosophy & Pay Bands (LaunchWeek)](https://www.launchweek.ai/convert/compensation-philosophy-pay-bands) — comp framework
+- [VP Engineering Hire / Transition (LaunchWeek)](https://www.launchweek.ai/convert/vp-engineering-hire-transition) — leadership hire

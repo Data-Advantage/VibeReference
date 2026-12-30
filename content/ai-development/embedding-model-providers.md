@@ -430,6 +430,6 @@ Pick by answering:
 - [Unstructured](./unstructured.md) — document chunking before embedding
 - [Code Search & Intelligence Tools](./code-search-intelligence-tools.md) — code retrieval patterns
 - [Tavily](./tavily.md) / [Exa](./exa.md) — web search retrieval (alternative input)
-- VibeWeek: [RAG Implementation](https://www.vibeweek.com/6-grow/rag-implementation-chat) — end-to-end RAG pattern
-- VibeWeek: [In-Product AI Search & Q&A](https://www.vibeweek.com/6-grow/in-product-ai-search-qa-chat) — product-side RAG
-- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.com/6-grow/llm-quality-monitoring-chat) — measure retrieval in production
+- VibeWeek: [RAG Implementation](https://www.vibeweek.ai/grow/rag-implementation-chat) — end-to-end RAG pattern
+- VibeWeek: [In-Product AI Search & Q&A](https://www.vibeweek.ai/grow/in-product-ai-search-qa-chat) — product-side RAG
+- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.ai/grow/llm-quality-monitoring-chat) — measure retrieval in production

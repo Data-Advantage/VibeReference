@@ -489,9 +489,9 @@ The most common mistake is **buying a research platform before you have research
 
 ## See Also
 
-- [Customer Discovery Interviews (LaunchWeek)](https://launchweek.dev/content/1-position/customer-discovery-interviews.md) — the practice this tooling supports
-- [Customer Journey Mapping Playbook](https://launchweek.dev/content/4-convert/customer-journey-mapping-playbook.md) — uses interview evidence
-- [Voice of Customer Program](https://launchweek.dev/content/4-convert/voice-of-customer-program.md)
+- [Customer Discovery Interviews (LaunchWeek)](https://www.launchweek.ai/position/customer-discovery-interviews) — the practice this tooling supports
+- [Customer Journey Mapping Playbook](https://www.launchweek.ai/convert/customer-journey-mapping-playbook) — uses interview evidence
+- [Voice of Customer Program](https://www.launchweek.ai/convert/voice-of-customer-program)
 - [Customer Feedback & Feature Request Tools](./customer-feedback-feature-request-tools.md) — Canny / Productboard
 - [Survey & NPS Providers](./survey-nps-providers.md) — Typeform / SurveyMonkey
 - [Customer Success Platforms](./customer-success-platforms.md)
