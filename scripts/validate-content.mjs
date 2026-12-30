@@ -334,6 +334,16 @@ function validateLinks(file, markdown, routes, issues) {
     const route = routeFromHref(link.href, sourceRoute);
     if (!route) continue;
 
+    if (/[^/]\/(?:[?#]|$)/.test(link.href) || /^\.{1,2}\/$/.test(link.href)) {
+      addIssue(
+        issues,
+        file,
+        "internalLink.trailingSlash",
+        `Internal link "${link.href}" ends in a slash, so it goes through a redirect. Use "${route}".`,
+        { line: link.line, target: link.href },
+      );
+    }
+
     if (!routes.has(route)) {
       addIssue(
         issues,

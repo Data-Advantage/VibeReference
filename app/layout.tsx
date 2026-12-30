@@ -4,7 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { CATEGORIES } from "@/lib/directory";
 import MoreDropdown from "@/components/MoreDropdown";
-import { CLUSTER, OPERATOR, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import { CLUSTER, OPERATOR, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,37 +18,14 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+// Canonical and social preview tags are set per page with shareMetadata().
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "VibeReference: choose your AI coding workflow and tools",
+    default: SITE_TITLE,
     template: "%s | VibeReference",
   },
   description: SITE_DESCRIPTION,
-  openGraph: {
-    title: "VibeReference: choose your AI coding workflow and tools",
-    description: SITE_DESCRIPTION,
-    type: "website",
-    url: SITE_URL,
-    siteName: SITE_NAME,
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "VibeReference",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "VibeReference: choose your AI coding workflow and tools",
-    description: SITE_DESCRIPTION,
-    images: ["/og-image.png"],
-  },
-  alternates: {
-    canonical: SITE_URL,
-  },
 };
 
 const siteJsonLd = {

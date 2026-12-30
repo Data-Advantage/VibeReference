@@ -1,6 +1,6 @@
 # Subscription Analytics Platforms: ChartMogul, Baremetrics, Paddle Retain, Maxio, Stripe Sigma, Equals
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're running a SaaS in 2026 and trying to figure out your real ARR, MRR movement, churn cohorts, NRR, and LTV, this is the consolidated comparison. Subscription analytics is the line item founders skip until a board meeting where someone asks "what's your gross dollar churn by cohort?" and the spreadsheet answer doesn't match the Stripe dashboard. Most indie SaaS try to derive metrics from raw Stripe data ("we'll just write SQL") and discover three months later that revenue recognition, ARR rollup logic, and churn classification are surprisingly hard. Pick the right shape and your metrics are trustworthy from day one; pick wrong and every board deck starts with "the numbers don't match because…"
 

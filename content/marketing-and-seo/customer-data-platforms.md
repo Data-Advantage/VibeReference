@@ -1,6 +1,6 @@
 # Customer Data Platforms (CDP): Segment, RudderStack, Hightouch, Census, mParticle, PostHog, Customer.io Data Pipelines, Jitsu
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're building a SaaS in 2026 and trying to pick a Customer Data Platform, this is the consolidated comparison. CDPs are the line item founders skip until their event tracking is wired into 4 different tools (analytics, marketing, support, product) with 4 different schemas, then panic-add Segment when RudderStack at half the price would have served them through $5M ARR. Pick the right shape and customer data flows automatically to every downstream tool; pick wrong and you're either paying enterprise prices for indie-tier needs or stuck with 12 different "tracking implementations" that disagree on basic facts.
 
@@ -328,4 +328,4 @@ The hidden cost in CDPs isn''t the seat fee — it''s **schema drift across dest
 
 ---
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)

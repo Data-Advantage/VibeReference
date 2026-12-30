@@ -1,6 +1,6 @@
 # BI & Analytics Tools: Metabase, Hex, Mode, Looker, Sigma, Preset, Lightdash, Tableau, Power BI, Evidence
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick a BI / analytics tool, this is the consolidated comparison. BI is the line item that looks like "we'll just use spreadsheets" until you have 12 stakeholders asking the same questions in different formats, finance needs revenue dashboards, customer success needs churn dashboards, and the founder spends 4 hours a week running ad-hoc SQL. Most indie SaaS over-rely on spreadsheets too long, then jump to Looker or Tableau (overkill, expensive) when Metabase or Hex would have served them years longer. Pick the right shape and "what's our MRR by tier?" takes 10 seconds; pick wrong and every business question is a one-off SQL exercise.
 
@@ -323,4 +323,4 @@ The hidden cost in BI isn''t the seat fee — it''s **dashboards that nobody ope
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

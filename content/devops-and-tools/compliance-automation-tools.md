@@ -1,6 +1,6 @@
 # Compliance Automation Tools: Vanta, Drata, Secureframe, Tugboat, Sprinto, Thoropass
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're a B2B SaaS pursuing mid-market+ customers in 2026, you'll be asked for SOC 2 — sometimes ISO 27001, HIPAA, or PCI as well. The naive path: hire consultants ($30-60K); spend 6 months gathering evidence in spreadsheets; complete audit; repeat next year. The modern path: compliance automation platform (Vanta / Drata / Secureframe) that integrates with your stack, continuously monitors controls, and reduces SOC 2 prep from 6 months to 6 weeks. The category emerged 2018-2020; matured 2023-2025; is now standard for SaaS at $1M+ ARR pursuing enterprise. The right pick depends on which frameworks you need (SOC 2 / ISO / HIPAA / PCI), your scale, and how much hand-holding you want.
 

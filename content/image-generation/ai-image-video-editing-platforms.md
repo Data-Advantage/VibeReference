@@ -1,6 +1,6 @@
 # AI Image & Video Editing Platforms: Adobe Firefly, Canva AI, Runway, Pika, Krea, Magnific, Kling, Topaz, Photoroom
 
-[⬅️ Image Generation Overview](../image-generation/)
+[⬅️ Image Generation Overview](../image-generation)
 
 If you're not creating media from scratch but **editing or transforming existing media** with AI in 2026 — removing backgrounds, upscaling, inpainting, generating fill, making motion videos from stills, restyling product photos, generating B-roll, lip-syncing, removing watermarks, swapping faces, deepfake detection — this is the consolidated comparison. The category split that matters: **professional creative tools** (Adobe Firefly / Photoshop AI features), **mainstream editing platforms with AI** (Canva AI / Capcut / Descript / Veed), **specialized AI editing** (Runway / Pika / Krea for video; Magnific / Topaz / Upscayl for upscaling), and **e-commerce specialized** (Photoroom / Pebblely / claid.ai for product photos).
 

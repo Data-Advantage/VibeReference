@@ -1,6 +1,6 @@
 # Status Page Providers: Statuspage, Better Stack, Instatus, Hund, StatusGator, Cachet, Upptime
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you sell software that other people depend on in 2026, you need a public status page. This is the consolidated comparison. Most indie founders default-buy Atlassian Statuspage (overkill and overpriced for under-100-customer SaaS), or skip the status page entirely and lose enterprise deals during procurement. Better Stack and Instatus at $20-30/mo cover 95% of the indie use case; Statuspage is the right call only when you're at $5M ARR or selling to enterprise buyers who specifically expect that vendor.
 

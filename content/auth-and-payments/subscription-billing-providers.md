@@ -1,6 +1,6 @@
 # Subscription Billing Providers: Stripe Billing, Lago, Orb, Metronome, Chargebee, Recurly, Maxio, Paddle Billing, Hyperline
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're building a SaaS in 2026 and trying to pick a billing system, this is the consolidated comparison. Subscription billing is the line item that looks free until you discover that "monthly per-seat with annual discount, prorated mid-cycle, with metered overages, with usage-based AI credits, with regional tax" is roughly six features deep — at which point you're either rebuilding billing in your app code or staring at a $50K Salesforce CPQ proposal. Most indie SaaS over-stretch Stripe Billing into shapes it wasn't designed for, then spend a month migrating to a dedicated billing engine. Pick the right shape early and billing becomes invisible plumbing; pick wrong and it's a perpetual project.
 
@@ -344,4 +344,4 @@ The hidden cost in subscription billing isn't the per-transaction fee — it's *
 
 ---
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)

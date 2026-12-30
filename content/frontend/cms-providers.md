@@ -1,6 +1,6 @@
 # Headless CMS Providers: Sanity, Contentful, Payload, Strapi, Hygraph, Storyblok, Notion, Markdown-in-Repo
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)
 
 If you're building a SaaS marketing site or content-heavy product in 2026 and trying to pick where the content lives, this is the consolidated comparison. The CMS choice has long-tail consequences — content models calcify, editor habits set in, and migrating off a CMS in year 2 is real engineering work. Pick deliberately at week 1.
 
@@ -319,4 +319,4 @@ The hidden cost in CMS decisions is *content modeling* — the time spent design
 
 ---
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)

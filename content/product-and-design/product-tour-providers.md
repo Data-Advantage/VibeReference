@@ -1,6 +1,6 @@
 # Product Tour & Onboarding Providers: Userpilot, Appcues, Pendo, Userflow, Chameleon, Intro.js, Userguiding, WalkMe, Frigade
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're building a SaaS in 2026 and trying to pick a product-tour or in-app onboarding tool, this is the consolidated comparison. Product tours are the line item that looks like a quick "show new users around" feature until you discover that "the right time to show this checklist" is roughly twelve product decisions deep — at which point you're either rebuilding it as in-app code or writing a $40K/yr check to Pendo. Most indie SaaS over-rely on tooltips and never measure activation lift; mid-market teams over-invest in WalkMe before they have a working onboarding hypothesis. Pick the right shape early and your activation rate compounds; pick wrong and you ship "tour theater" that users dismiss without reading.
 
@@ -311,4 +311,4 @@ The hidden cost in product tours isn''t the seat fee — it''s **tour theater**.
 
 ---
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)

@@ -1,6 +1,6 @@
 # Live Chat & Chat Widget Tools: Intercom, Crisp, Tidio, Drift, Front, HelpScout, Plain, Pylon
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're shipping a SaaS in 2026 and don't have a chat widget on your site or in your app, you're losing deals to faster vendors. This is the consolidated comparison. Most indie SaaS over-pay for Intercom (the gold-standard but expensive), under-invest with Tawk (free but feels like 2010), or skip live chat entirely. Modern alternatives — Crisp, Tidio, Plain, Pylon — deliver 80% of Intercom's value at 20% of the price for indie scale. The right pick depends on whether you need marketing-site lead-capture (Drift / Tidio), in-product support chat (Intercom / Crisp / Plain), or a unified "customer comms platform" (Front / HelpScout / Intercom).
 

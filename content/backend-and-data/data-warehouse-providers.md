@@ -1,6 +1,6 @@
 # Data Warehouse & Lakehouse Providers: Snowflake, BigQuery, Redshift, Databricks, DuckDB, ClickHouse, Motherduck, Tinybird
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and your analytics queries are starting to slow down the production database, this is the consolidated comparison. Data warehouses are the line item founders skip until BI dashboards take 30 seconds to load, then panic-buy Snowflake (overkill at $30K/yr), or build elaborate ETL pipelines into Postgres replicas (works until 100M rows). Most indie SaaS over-spend on enterprise warehouses when DuckDB / Motherduck / BigQuery free tier would have served them through $10M ARR.
 
@@ -348,4 +348,4 @@ The hidden cost in data warehouses isn''t the seat fee — it''s **compute waste
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

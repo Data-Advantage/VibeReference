@@ -1,6 +1,6 @@
 # Vendor Management & SaaS Procurement Platforms: Vendr, Tropic, Sastrify, Spendbase, Cledara, Coupa, SAP Ariba, Workday, Zip
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're a B2B SaaS company at $5M+ ARR, you have a SaaS-spend problem you didn't know about. Marketing has 30 tools; engineering has 40; sales has 25; people ops has 15. Total: $200K-$2M/yr in SaaS spend, with 20-30% redundant or unused. Renewals come up; nobody negotiates; vendors raise prices 15-30% YoY; you pay. Vendor management + procurement platforms address this: discover all SaaS in use, manage renewals, negotiate on your behalf, eliminate redundancy. The category split: **SaaS spend optimization for tech companies** (Vendr / Tropic / Sastrify / Spendbase / Cledara), **enterprise procurement / source-to-pay** (Coupa / SAP Ariba / Workday Strategic Sourcing / Oracle Procurement Cloud), and **modern intake-to-pay** (Zip / Order.co — newer; Slack-native intake).
 

@@ -1,6 +1,6 @@
 # Product Analytics Providers: PostHog, Mixpanel, Amplitude, Heap, June, Vercel Analytics
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick where your product analytics live, this is the consolidated comparison. Different from the generic "what is analytics" overview at [Analytics](analytics.md) — this one is opinionated about which provider to pick for which job.
 
@@ -282,4 +282,4 @@ The hidden cost in analytics is the *team's* time defining and maintaining event
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

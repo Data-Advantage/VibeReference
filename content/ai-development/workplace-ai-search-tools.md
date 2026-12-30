@@ -1,6 +1,6 @@
 # Workplace AI Search & Internal Knowledge Tools: Glean, Dust, NotebookLM Enterprise, Inkeep, Onyx, Haystack, Microsoft Copilot, ChatGPT Enterprise, Claude Enterprise
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're scaling a B2B SaaS past ~50 employees in 2026, you're hitting a knowledge problem: institutional memory lives in a sprawl of Notion, Slack, Google Drive, GitHub, Linear, Salesforce, Zendesk, internal wikis, and dozens of email threads. New hires take weeks to find anything; senior engineers waste 30 minutes per question; "ask the team in Slack" reposts the same answer fourth time this quarter. The naive shape: "we'll just use Notion search." It works for 20 employees; it breaks at 100.
 

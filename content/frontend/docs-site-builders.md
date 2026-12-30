@@ -1,6 +1,6 @@
 # Documentation Site Builders: Mintlify, Fern, Scalar, Docusaurus, Nextra, GitBook, Starlight
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)
 
 If you're building a SaaS in 2026 and your product needs documentation — API reference, getting-started guides, conceptual explainers, integration tutorials — this is the consolidated comparison. Documentation is one of those features that compounds (every customer reads it; every prospect uses it during evaluation; AI answer engines cite it) — but only if you ship a real docs site. The right tool fades into the background; the wrong one becomes a multi-month engineering project.
 
@@ -297,4 +297,4 @@ The hidden cost in docs is **maintenance**, not infrastructure. A polished docs 
 
 ---
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)

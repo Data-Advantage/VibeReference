@@ -1,6 +1,6 @@
 # Unified API & Embedded Integration Providers: Merge.dev, Finch, Nango, Apideck, Paragon, Workato Embedded
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If your SaaS needs to read or write data from your customers' SaaS tools (their CRM, their HRIS, their accounting system, their ATS), you face a choice in 2026: build dozens of native integrations yourself (months of work each; ongoing maintenance forever) or buy a unified API provider that abstracts the category. Most indie SaaS picks "build first 2; abandon the rest" and watches enterprise deals stall on missing integrations. The unified-API category emerged 2020-2022; matured 2023-2025; is now a viable path for shipping 50+ integrations in weeks. The right pick depends on category (HRIS / Accounting / CRM / ATS / Ticketing / Files), pricing model (per-customer or unlimited), and whether you want code-first (Nango) or pre-built (Merge / Finch).
 

@@ -1,6 +1,6 @@
 # Email Warmup & Cold Email Deliverability Tools: Instantly, Smartlead, lemwarm, Warmup Inbox, Mailwarm, Warmly, Reply, GMass, MailReach
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're running outbound cold email in 2026 and your reply rate dropped from 5% to 0.3% in three months, you have a deliverability problem — not a copy problem. Inbox providers (Gmail, Outlook, Apple Mail, Yahoo) tightened sender-reputation enforcement in 2024-2025; Microsoft and Google now demand explicit unsubscribe links, DMARC alignment, low spam complaint rates, and warmed-up domains. Without active warmup + monitoring, even technically-compliant outbound lands in spam.
 

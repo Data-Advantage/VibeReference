@@ -1,6 +1,6 @@
 # AI Fine-Tuning & Custom Model Training Platforms: OpenAI, Anthropic, Together AI, Fireworks, OpenPipe, Modal, Baseten, Replicate, Predibase, Cohere, Lamini, AWS SageMaker, Vertex AI, Databricks Mosaic, Hugging Face AutoTrain
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If your prompt engineering is tapped out, your evals are still missing the bar, and you've already added retrieval (RAG) and good context management — fine-tuning is the lever that's left. Done well, fine-tuning produces dramatic per-call cost reductions (small models matching frontier-model quality on your specific task), latency improvements (smaller models = faster inference), better task adherence (less verbose, fewer hallucinations on your domain), and structured-output reliability that's hard to coax from a base model. Done badly, you spend $50K on training infra to make a model that's worse than the base model with a better prompt — because your training data was junk, your eval was self-graded, you fine-tuned a model that didn't need it, or you're still paying frontier-model prices to host the result.
 

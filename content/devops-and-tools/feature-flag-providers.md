@@ -1,6 +1,6 @@
 # Feature Flag Providers: LaunchDarkly, Statsig, PostHog, GrowthBook, Flagsmith, Unleash, ConfigCat, Hypertune, Vercel Flags
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick a feature flag tool, this is the consolidated comparison. Feature flags are the cheapest way to ship safer — gate risky changes behind a switch, ramp gradually, and turn things off without redeploying. Most indie SaaS over-invest in DIY flag systems they regret 6 months later, or pick LaunchDarkly because they've heard of it and watch the bill spike. Pick the right shape and flagging becomes a velocity multiplier; pick wrong and it becomes a tax on every release.
 
@@ -306,4 +306,4 @@ The hidden cost in feature flags isn't the SDK — it's **dead flags accumulatin
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

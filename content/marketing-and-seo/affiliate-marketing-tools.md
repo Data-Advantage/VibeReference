@@ -1,6 +1,6 @@
 # Affiliate Marketing Tools: Rewardful, PartnerStack, Tolt, Tapfiliate, Impact, FirstPromoter, Refersion, ReferralCandy
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're building a SaaS in 2026 and trying to pick an affiliate marketing tool, this is the consolidated comparison. Affiliate programs are the line item founders skip until a creator emails asking "do you have a referral program?" and you scramble to build one in Stripe Coupons + Notion. Most indie SaaS over-engineer with PartnerStack (overkill at the indie tier) when Rewardful or Tolt at $89/mo would have served them through $5M ARR. Pick the right shape and affiliate revenue compounds quietly; pick wrong and you spend more on the tool than the channel earns.
 
@@ -318,4 +318,4 @@ The hidden cost in affiliate tools isn''t the seat fee — it''s **affiliate fra
 
 ---
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)

@@ -1,6 +1,6 @@
 # Cap Table & Equity Management Tools: Carta, Pulley, AngelList Stack, Capboard, Shareworks, Ledgy, Equiteo
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you've raised any money or issued any equity (founder shares, advisor grants, employee options) in 2026, you need a cap table tool. Spreadsheets work for the first 3 months and then break catastrophically: missed grants; expired options never converted; 409A valuation late; tax bombs at exit. The right tool tracks ownership, manages grants + vesting, runs 409A valuations, generates board consents, files Form 3921 / IRS reporting, and shows what a future round would do to ownership. Most US founders default-buy Carta (the dominant US tool); Pulley is the modern challenger; AngelList Stack is bundled-with-incorporation; international founders pick Ledgy / Capboard. The wrong choice creates ongoing friction and surprise tax bills at exit.
 

@@ -1,6 +1,6 @@
 # Localization & Translation Tools: Lokalise, Crowdin, Phrase, Transifex, Tolgee, Weblate, Localizely, Smartling
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're shipping a SaaS in 2026 and serving customers in non-English markets, you need a translation management system (TMS). This is the consolidated comparison. Most indie founders default-buy Lokalise (good but expensive at scale), self-roll a JSON-files-in-git approach (works until you have 5+ languages), or skip i18n entirely and lose the EU market. The right pick depends on whether you're translating a marketing site (Crowdin / Smartling), a product UI (Lokalise / Phrase / Tolgee), or both at scale (Phrase / Smartling enterprise) — they're overlapping but distinct workflows.
 

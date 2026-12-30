@@ -1,6 +1,6 @@
 # Notetaking & Personal Knowledge Management Tools: Notion, Obsidian, Roam, Logseq, Reflect, Mem, Capacities, Tana, Heptabase, Apple Notes
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're a founder, builder, or individual contributor in 2026 trying to manage personal notes, knowledge, ideas, meeting captures, and ongoing reference material — this is the consolidated comparison. Personal knowledge management (PKM) tools are different from team-collaboration docs (Confluence, Workspace Knowledge Bases) and different from internal AI search (Glean, Dust). PKM is YOUR notes, YOUR thinking, YOUR system — usually individual, sometimes lightly shared.
 

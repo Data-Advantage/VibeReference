@@ -1,6 +1,6 @@
 # Workflow Automation & iPaaS Providers: Zapier, Make, n8n, Pipedream, Workato, Tray.io, Inngest, Trigger.dev
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick a workflow automation tool, this is the consolidated comparison. Workflow automation is the line item that looks like a "we'll just use Zapier" decision until you discover that Zapier costs $100s/mo at moderate scale, your engineers hate the no-code UI, and what you actually wanted was code-based workflow orchestration with retry / observability built in. Most indie SaaS over-rely on Zapier early ("connect Stripe to email" is one Zap, fine) and never re-evaluate when complexity grows. Pick the right shape and automation runs invisibly; pick wrong and you're paying $500/mo for 4 broken Zaps that nobody trusts.
 
@@ -332,4 +332,4 @@ The hidden cost in workflow automation isn''t the per-task fee — it''s **the d
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

@@ -1,6 +1,6 @@
 # API Gateway Providers: Kong, Tyk, AWS API Gateway, Cloudflare, Zuplo, KrakenD, Apigee, Gravitee
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and trying to pick an API gateway, this is the consolidated comparison. API gateways are the line item founders skip until their public API has 50 customers and authentication, rate-limiting, analytics, and quota enforcement become impossible to manage in application code. Most indie SaaS over-rely on Express middleware and a Postgres rate-limit table for too long, then jump to Kong (overkill at the indie tier) when Cloudflare API Gateway, Zuplo, or AWS API Gateway would have served them through $5M ARR. Pick the right shape and gateway concerns become invisible plumbing; pick wrong and your engineering team owns a piece of infrastructure they shouldn't be operating.
 
@@ -342,4 +342,4 @@ The hidden cost in API gateways isn't the seat fee — it's **adopting too early
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

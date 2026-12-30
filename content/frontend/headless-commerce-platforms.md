@@ -1,6 +1,6 @@
 # Headless Commerce Platforms: Shopify Hydrogen, Medusa, Saleor, BigCommerce, commercetools, Crystallize, Swell, Vendure
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)
 
 If you're building an e-commerce experience in 2026 that needs custom UI, multi-channel sales, or developer-led flexibility, headless commerce is the path. The category split that matters: SaaS-headless (Shopify Plus / BigCommerce / commercetools — buy the backend; build the frontend) vs. OSS-headless (Medusa / Saleor / Vendure — own the backend; build the frontend). The right pick depends on whether you want managed-backend-with-build-flexibility, OSS-control with full customization, or a Shopify-grade ecosystem with composable architecture. Most indie e-comm in 2026 still picks Shopify (with Hydrogen for headless when needed); mid-market increasingly picks Medusa or Saleor for OSS flexibility; enterprise picks commercetools.
 

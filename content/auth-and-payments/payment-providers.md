@@ -1,6 +1,6 @@
 # Payment Providers for SaaS: Stripe, Paddle, Lemon Squeezy, Polar, Chargebee, RevenueCat
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're building a SaaS, marketplace, or app and trying to decide who processes your payments, this is the consolidated decision guide. Pick wrong here and you spend a year fighting compliance, tax, and dunning instead of shipping product. Pick right and the whole thing fades into the background.
 
@@ -245,4 +245,4 @@ What the math doesn't capture: every hour you spend on tax registration, dunning
 
 ---
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)

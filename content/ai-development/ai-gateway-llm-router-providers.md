@@ -1,6 +1,6 @@
 # AI Gateway & LLM Router Providers: Vercel AI Gateway, OpenRouter, Portkey, LiteLLM, Helicone, Cloudflare AI Gateway, Kong, Bifrost
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you ship an AI feature in production, you eventually run into the same problem: one provider goes down, another raises prices, a third ships a model that's twice as good for half the cost — and your code is hardwired to the first one. An AI gateway is the indirection layer that fixes this. It sits between your application and the model providers (OpenAI, Anthropic, Google, Meta, Mistral, plus dozens of hosts), terminates one consistent API, and handles the messy operational concerns: failover when a provider returns 5xx, retry with backoff, request/response caching, cost tracking by model and team, key rotation, rate limiting, prompt redaction, and observability traces. The result is that swapping `claude-sonnet-4-6` for `gpt-5` or `gemini-2.5-pro` becomes a config change, not a refactor — and a regional outage at one provider doesn't take your product down.
 

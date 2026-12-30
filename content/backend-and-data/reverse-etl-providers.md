@@ -1,6 +1,6 @@
 # Reverse ETL Providers: Hightouch, Census, Polytomic, Grouparoo, RudderStack, Workato
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're shipping a SaaS in 2026 with a data warehouse (Snowflake / BigQuery / Databricks / Redshift) and you need that data in operational tools (Salesforce / HubSpot / Marketo / Intercom / Mixpanel), you need reverse ETL. The category emerged 2020-2022; matured 2023-2024; is now standard for any mid-market+ data-stack. Most indie SaaS skips reverse ETL and instead writes ad-hoc sync scripts, then watches them drift, fail silently, and create bad data in the CRM. The fix is one of a handful of vendors that turn warehouse-as-source-of-truth into operational-tool-as-customer-facing — without bespoke pipelines.
 

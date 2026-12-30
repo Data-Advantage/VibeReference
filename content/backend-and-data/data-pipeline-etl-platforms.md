@@ -1,6 +1,6 @@
 # Data Pipeline & ETL Platforms: Fivetran, Airbyte, Stitch, Estuary, Meltano, Matillion, dlt, Portable
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a data stack in 2026 and need to move data from operational systems (Postgres, MongoDB, Salesforce, HubSpot, Stripe, Shopify, etc.) into a warehouse (Snowflake, BigQuery, Databricks, Redshift, ClickHouse) for analytics, this is the consolidated comparison. Forward-ETL/ELT is the unglamorous foundation — without it your BI dashboards are blank, your cohort analyses are vibes, and your "data team" is people manually exporting CSVs from 14 admin panels every Friday. Most indie SaaS over-engineer with Fivetran (great product, painful pricing at scale) when Airbyte or dlt would have served them through Series B; mid-market keeps Fivetran and complains about the bill; enterprise is on Fivetran + Matillion or has built bespoke pipelines that everyone wishes they hadn't.
 

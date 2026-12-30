@@ -1,6 +1,6 @@
 # Time-Series Database Providers: InfluxDB, TimescaleDB, ClickHouse, QuestDB, Prometheus, Druid, Timestream, ScyllaDB
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're storing metrics, IoT data, financial ticks, log aggregations, observability data, or any append-heavy time-stamped data in 2026, you need a time-series database (TSDB). Postgres works fine until you hit ~100M rows; then queries slow, indexes bloat, and aggregation queries take seconds. Most indie SaaS starts with Postgres + extensions (TimescaleDB extension keeps you on Postgres), grows into ClickHouse for analytics-heavy use cases, or jumps to a managed service (InfluxDB Cloud / Timestream) when ops capacity is short. The right pick depends on whether you're storing app metrics (Prometheus), business analytics (ClickHouse), IoT (InfluxDB), or staying-on-Postgres (TimescaleDB) — they're overlapping but distinct workflows.
 

@@ -1,6 +1,6 @@
 # AI Voice & Phone Agent Platforms: Vapi, Bland, Retell, Synthflow, Air, ElevenLabs Conversational, Hume, Deepgram
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're building software in 2026 that takes phone calls — sales SDR voicemails / inbound qualifying agents / restaurant order takers / appointment schedulers / customer support voice agents / outbound debt collection / survey automation / clinical intake — there's now a category of "AI voice agent" platforms that handle the full stack: speech-to-text, LLM reasoning + dialog management, text-to-speech, telephony (PSTN / SIP), and call analytics. You don't need to wire together Twilio + Deepgram + GPT + ElevenLabs yourself; these platforms bundle.
 

@@ -1,6 +1,6 @@
 # Performance Management & Employee Engagement Tools: Lattice, 15Five, Culture Amp, Leapsome, WorkBoard, Officevibe, Small Improvements, Reflektive
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're scaling a B2B SaaS past 30-50 employees in 2026, you'll hit performance management. The naive shape: annual reviews via Google Doc; CEO writes "good job!" once a year; nobody trusts the system; high performers get under-recognized; under-performers get a surprise. The right shape: a continuous-performance platform that handles 1-on-1 agendas, OKR / goal tracking, peer feedback, periodic reviews, engagement surveys, and (sometimes) compensation reviews. Pick the right tool early and your performance discipline scales without dread; pick wrong (or skip) and the function becomes a quarterly ritual everyone hates.
 

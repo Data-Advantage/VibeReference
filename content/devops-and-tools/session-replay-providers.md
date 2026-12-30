@@ -1,6 +1,6 @@
 # Session Replay Providers: PostHog, LogRocket, FullStory, Hotjar, Microsoft Clarity, Highlight, Mouseflow, Pendo, Heap, Smartlook
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick a session replay tool, this is the consolidated comparison. Session replay is the line item that customers love when they need it — "show me what the user did before the bug" — and resent the rest of the time, because the bills can balloon and the privacy implications get loud. Most indie SaaS over-invest in LogRocket too early ("we'll debug everything from replays") or default to free Microsoft Clarity and miss the dev signal they actually needed. Pick the right shape and replay becomes a debugging superpower; pick wrong and it becomes a privacy headache and a $400/mo invoice for sessions nobody watches.
 
@@ -347,4 +347,4 @@ The hidden cost in session replay isn't the SDK — it's **bandwidth, storage, a
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

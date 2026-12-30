@@ -1,6 +1,6 @@
 # LLM Evaluation & Prompt Testing Platforms: Promptfoo, Patronus, Galileo, Humanloop, Braintrust, LangSmith, Inspect, Anthropic Workbench
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're building any AI feature in 2026 and you're past the "demo works" stage, you're in evaluation hell: every prompt change might regress quality on the use cases you've already shipped; every model upgrade might break the product; every feature launch is a leap of faith. The fix is a real evaluation harness — datasets of representative inputs + expected outputs, automated runs against every change, regression alerts, A/B testing in production. Without it, every prompt iteration is a guess; with it, you can ship AI features with the same confidence as deterministic code.
 

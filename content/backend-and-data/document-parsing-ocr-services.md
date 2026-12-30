@@ -1,6 +1,6 @@
 # Document Parsing & OCR Services: AWS Textract, Google Document AI, Azure Form Recognizer, Unstructured, Mathpix, Reducto, LlamaParse
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a B2B SaaS in 2026 that handles PDFs, scanned documents, invoices, contracts, receipts, or general unstructured content — for RAG, document understanding, expense management, contract analysis, or invoice processing — you need OCR + document parsing. The naive approach: pdf-parse npm package + regex. The structured approach: pick a service that handles tables / forms / layouts / handwriting / multi-language / complex PDFs and outputs structured data. The right pick depends on whether you need cloud-hosted-managed (AWS Textract / Google Document AI / Azure Form Recognizer) vs developer-friendly (Unstructured / Reducto / LlamaParse) vs specialized (Mathpix for math, Klippa for receipts).
 

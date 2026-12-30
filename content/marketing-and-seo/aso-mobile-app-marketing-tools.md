@@ -1,6 +1,6 @@
 # App Store Optimization (ASO) Tools: AppTweak, Sensor Tower, data.ai, Mobile Action, ASOdesk, AppFollow, AppRadar
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you have a mobile app (B2C, prosumer, or B2B with mobile companion) in 2026, App Store Optimization (ASO) is the mobile equivalent of SEO — except harder because of opaque algorithms, two stores (Apple App Store + Google Play), and limited control. The naive approach: launch with placeholder keywords; hope. The structured approach: keyword research per market, optimize app metadata (title, subtitle, description, keywords), iterate creatives (icon, screenshots, preview videos), monitor competitors, A/B test listings, track rankings + downloads + conversion. The right pick depends on scale (indie vs enterprise) and depth (basic ASO vs deep market intelligence). For B2B SaaS founders with mobile components, this is the primer.
 

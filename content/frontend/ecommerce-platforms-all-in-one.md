@@ -1,6 +1,6 @@
 # All-in-One E-commerce Platforms: Shopify, BigCommerce, WooCommerce, Wix Stores, Squarespace Commerce, Square Online, Webflow Ecommerce, Ecwid
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)
 
 If you're launching a direct-to-consumer brand, a small online store, or just need an e-commerce checkout on top of your existing site in 2026, this is the comparison of **all-in-one** e-commerce platforms — the ones that bundle storefront templates + checkout + product catalog + payments + shipping integrations + tax + analytics + apps without requiring you to write code. This is distinct from [headless commerce](./headless-commerce-platforms.md) (where you bring your own frontend and consume an API). All-in-one platforms target merchants and operators; headless targets developers.
 

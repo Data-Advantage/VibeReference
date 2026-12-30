@@ -1,6 +1,6 @@
 # API Documentation Tools: Postman, Stoplight, ReadMe, Apidog, Mintlify, Bruno, Insomnia, Hoppscotch
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 with a public API, this is the consolidated comparison for API documentation + developer-experience tooling. API docs are the line item founders skip until external developers complain "the docs are missing the response codes" and "I can't find an example for this endpoint." Most indie SaaS over-rely on hand-written README.md (works for 5 endpoints; breaks at 50), then panic-buy ReadMe.com (overkill at indie tier) when Mintlify or Stoplight at $150/mo would have served them through 1M API calls/year.
 
@@ -340,4 +340,4 @@ The hidden cost in API-docs tools isn''t the seat fee — it''s **drift between 
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

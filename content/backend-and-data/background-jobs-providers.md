@@ -1,6 +1,6 @@
 # Background Jobs and Queues: Inngest, Trigger.dev, Vercel Queues, Vercel Workflow, Upstash QStash, BullMQ, Temporal, Hatchet
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and need to run code that doesn't fit in a single HTTP request — async webhooks, scheduled jobs, long-running AI generation, durable multi-step workflows, retry-with-backoff on flaky third-party APIs — this is the consolidated comparison. Pick wrong and you bolt together cron + Redis + custom retry logic forever. Pick right and durable execution becomes a primitive you reach for without thinking.
 
@@ -328,4 +328,4 @@ Most importantly: **don't over-engineer.** The "I'll set up Temporal because we'
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

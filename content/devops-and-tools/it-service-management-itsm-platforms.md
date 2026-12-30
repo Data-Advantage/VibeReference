@@ -1,6 +1,6 @@
 # IT Service Management (ITSM) Platforms: ServiceNow, Jira Service Management, Freshservice, Zendesk, Halo, SysAid, Vivantio
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're a SaaS company past 50 employees in 2026, you have an IT problem that doesn't fix itself: someone needs a new laptop, an SSO fix, an app provisioned, a password reset. By 100 employees you have an IT person; by 200 you have an IT team; somewhere between 100-300 you need an ITSM platform — a structured ticketing + change-management + asset-management + knowledge-base system that makes IT support consistent, auditable, and scalable.
 

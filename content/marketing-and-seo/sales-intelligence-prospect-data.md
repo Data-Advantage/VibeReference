@@ -1,6 +1,6 @@
 # Sales Intelligence & Prospect Data Platforms: ZoomInfo, Apollo, Clearbit (HubSpot Breeze), RB2B, 6sense, Cognism, Lusha, Common Room
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're running B2B sales or marketing in 2026 and trying to pick a sales intelligence / prospect data platform, this is the consolidated comparison. Sales intelligence is the layer that answers: who are my buyers (firmographics), how do I reach them (contact data), are they showing buying intent (intent signals), and who's visiting my website right now (de-anonymization). Without a serious tool here, your outbound is "guess from LinkedIn"; your ICP fit-scoring is "we kinda know"; your website intent capture is "form submissions only." With one, you have an addressable-account list with rich context, accurate emails + phones, intent signals, and identified visitors — feeding both ABM and broad outbound motions.
 

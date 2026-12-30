@@ -1,6 +1,6 @@
 # Reranking Providers & Models: Cohere Rerank, Voyage Rerank, Jina Rerank, BGE Rerank, Mixedbread, Pinecone Rerank, ColBERT, RankGPT
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If your RAG-powered product is returning the right answers most of the time but missing on the harder queries — the long question, the multi-concept question, the question whose key term doesn't exactly appear in the relevant doc — your retrieval is bottlenecked on the embedding step. Pure embedding similarity (cosine / dot-product) is great at "find docs vaguely related to this query" and bad at "rank docs by which one most directly answers this exact question." The fix: a reranker. A reranker takes the top N results from your initial retrieval (embeddings, BM25, or hybrid) and re-orders them using a more sophisticated relevance model — typically a cross-encoder that processes the query AND each candidate document jointly rather than encoding them separately. The trade-off: rerankers are slower and more expensive than embeddings, but for the top-K-shown step the latency hit is usually worth the relevance improvement (often 10-40% on standard benchmarks; sometimes more on hard queries).
 

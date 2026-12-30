@@ -1,6 +1,6 @@
 # Customer Survey & NPS Providers: Delighted, Survicate, Sprig, Refiner, Typeform, Qualtrics, Formbricks, AskNicely
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're building a SaaS in 2026 and trying to pick a customer-survey or NPS tool, this is the consolidated comparison. Surveys are the line item founders skip until the board asks "what's our NPS?" or churn climbs and nobody knows why. Most indie SaaS default to a Google Form (acceptable) or jump to Qualtrics (overkill at $30K/yr) when Delighted, Survicate, or Refiner would have served them through $5M ARR. Pick the right shape and feedback flows in continuously; pick wrong and you're either paying for capability you don't need or running surveys nobody answers.
 
@@ -340,4 +340,4 @@ The hidden cost in surveys isn''t the seat fee — it''s **collecting feedback n
 
 ---
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)

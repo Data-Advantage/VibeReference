@@ -1,6 +1,6 @@
 # Code Quality & Static Analysis Platforms: SonarCloud, Codacy, CodeClimate, DeepSource, Qodana, Snyk Code, Semgrep, GitHub Code Scanning
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick a code-quality / static-analysis platform, this is the consolidated comparison. Static analysis is the line item that looks like a "we have ESLint, we're fine" decision until you discover that ESLint catches style and maybe-bugs while a real SAST tool catches SQL injection, hard-coded credentials, and CWE-coded security issues. Most indie SaaS run their team-language linters and call it covered; mid-market+ teams add a SAST platform once a customer asks for "static analysis evidence" in a security review. Pick the right shape and code quality tools work in the background; pick wrong and the platform produces 50,000 issues nobody addresses.
 
@@ -292,4 +292,4 @@ The hidden cost in code quality isn''t the seat fee — it''s **issue fatigue**.
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

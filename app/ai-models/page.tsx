@@ -1,26 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getTopicsByCategory } from "@/lib/directory";
+import { shareMetadata } from "@/lib/metadata";
 import TopicCard from "@/components/TopicCard";
 
 export const metadata: Metadata = {
   title: "AI Models for Vibe Coders",
   description:
     "The curated AI model guide for vibe coders and agentic developers. Daily drivers, power tools, and inference platforms — what to use and when.",
-  alternates: { canonical: "/ai-models" },
-  openGraph: {
+  ...shareMetadata({
     title: "AI Models for Vibe Coders — VibeReference",
     description:
       "The curated AI model guide for vibe coders and agentic developers. Daily drivers, power tools, and inference platforms.",
-    type: "website",
-    url: "https://www.vibereference.com/ai-models",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "AI Models for Vibe Coders — VibeReference",
-    description:
-      "The curated AI model guide for vibe coders and agentic developers.",
-  },
+    path: "/ai-models",
+  }),
 };
 
 const SECTIONS = [

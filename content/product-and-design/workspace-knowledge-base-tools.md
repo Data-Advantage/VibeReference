@@ -1,6 +1,6 @@
 # Workspace & Knowledge Base Tools: Notion, Confluence, Coda, Slite, Slab, GitBook, Mem, Obsidian
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're building a SaaS in 2026 and trying to pick where company knowledge lives, this is the consolidated comparison. Knowledge tools are the line item founders never deliberate — they default to Notion at the first all-hands or whichever tool the founder used at their last company, then six months in nobody can find anything, the docs are stale, and "where did we put the X policy?" becomes a daily question. Most indie SaaS over-invest in fancy tools (Coda's complex formulas; Slab's permissions theater) when a simple Notion workspace would have served them through $10M ARR. Pick the right shape and knowledge compounds; pick wrong and you're paying for a beautiful empty document graveyard.
 
@@ -335,4 +335,4 @@ The hidden cost in workspace tools isn''t the seat fee — it''s **the document 
 
 ---
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)

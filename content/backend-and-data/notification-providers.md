@@ -1,6 +1,6 @@
 # Notification Providers: Knock, Courier, Twilio, OneSignal, Novu, Resend, Plivo, MessageBird
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and you need to send notifications to your users — email, SMS, push, in-app, Slack/Teams — this is the consolidated comparison. The notification problem is bigger than founders expect: it's not just "send email"; it's preference management, multi-channel orchestration, digesting, throttling, and template versioning. Pick wrong and you spend a quarter rebuilding what a notification platform handles in an afternoon.
 
@@ -307,4 +307,4 @@ The hidden cost in notifications is **strategy, not infrastructure**. A notifica
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

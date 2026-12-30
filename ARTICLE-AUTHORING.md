@@ -35,7 +35,7 @@ These are the rules that will be enforced by CI in Phase 2 ([DAT-4979](/DAT/issu
 
 - **Frontmatter:** `title` (quoted, matches H1) and `description` (120–160 chars, standalone SERP snippet) are required. Nothing else is required.
 - **Structure:** one `# H1`, lead paragraph with no heading, 4–8 `## H2` sections, no `#### H4+`, `## See Also` at the end.
-- **Internal links:** clean paths, no `.md` extension. Relative inside the same category, absolute across categories. Every target file must exist.
+- **Internal links:** clean paths, no `.md` extension and no trailing slash (`../frontend`, not `../frontend/`), because a trailing slash sends readers through a redirect. Relative inside the same category, absolute across categories. Every target file must exist.
 - **Evergreen language:** no retired model names inline. Date any pricing or version-specific claims.
 - **Reference identity:** every article must include at least one comparison table, decision matrix, or trade-off list. We are a reference site, not a tutorial site and not an editorial.
 - **Style:** second person, present tense, no "Let's dive in", no triple-bullet TL;DR, no closing summary that restates the body.

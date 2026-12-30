@@ -1,6 +1,6 @@
 # Field Service Management Platforms: ServiceTitan, Jobber, Housecall Pro, FieldEdge, SimPRO, ServiceMax, Workiz, BigChange
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're building software for service businesses with technicians who go to customer sites — HVAC, plumbing, electrical, pest control, lawn care, cleaning, appliance repair, IT services — Field Service Management (FSM) platforms are the dominant operational system. They handle scheduling + dispatching + technician mobile apps + invoicing + customer communication + inventory + payments. Think of them as the CRM + ERP + scheduling tool combined for trades + services. The category split: **enterprise FSM** (ServiceTitan / FieldEdge / SimPRO — large operators with many technicians), **SMB-friendly** (Jobber / Housecall Pro / Workiz — solo to ~50 technicians), **enterprise asset-management adjacent** (ServiceMax / IFS — equipment-heavy industrial), and **specialty** (BigChange / Skedulo — verticals).
 

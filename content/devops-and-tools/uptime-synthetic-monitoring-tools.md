@@ -1,6 +1,6 @@
 # Uptime & Synthetic Monitoring Tools: Better Stack, Pingdom, UptimeRobot, Checkly, Datadog Synthetics, New Relic Synthetics, Site24x7
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're running a SaaS in 2026, you need to know when your site / API / endpoints are down before customers tell you. The naive approach: wait for support tickets. The structured approach: synthetic monitoring that pings endpoints from multiple regions every 30-60 seconds, alerts you on failure, and integrates with your incident response (PagerDuty / Opsgenie / Slack). The right pick depends on whether you need basic uptime monitoring (UptimeRobot / Better Stack / Pingdom) vs full synthetic / browser-based testing (Checkly / Datadog Synthetics) vs enterprise observability bundle (Datadog / New Relic / Dynatrace). For most B2B SaaS, $20-100/mo on Better Stack or UptimeRobot covers 90% of needs.
 

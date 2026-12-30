@@ -139,6 +139,10 @@ async function mdToHtml(content: string): Promise<string> {
   // Wrap <table> elements in a scrollable container for mobile
   return result
     .toString()
+    // The page template already shows the title as the only h1, so drop the article's
+    // own opening h1 and turn any later ones into h2
+    .replace(/^\s*<h1>.*?<\/h1>\s*/, "")
+    .replace(/<(\/?)h1>/g, "<$1h2>")
     .replace(/<table>/g, '<div class="table-scroll-wrapper" tabindex="0"><table>')
     .replace(/<\/table>/g, '</table></div>')
     // Strip .md extensions from relative links (foo.md → foo, ./foo.md → ./foo, ../bar/baz.md → ../bar/baz)

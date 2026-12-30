@@ -1,6 +1,6 @@
 # Marketing Site Builders & Hosting: Webflow, Framer, Next.js, Astro, Carrd, Squarespace, WordPress, HubSpot CMS
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)
 
 If you're building a SaaS in 2026 and need a marketing site (homepage, pricing, blog, customer pages, docs), this is the consolidated comparison. Marketing-site choice is the line item founders make twice — first the hasty "WordPress install" or "Wix template" at launch, then the panic-rebuild on Webflow / Framer / Next.js six months in when SEO / brand / iteration pace bites. Most indie SaaS over-rely on no-code site builders past their useful range, then under-rely on them when Webflow at $39/mo would have served them through $5M ARR with no engineer time.
 
@@ -362,4 +362,4 @@ The hidden cost in marketing-site builders isn''t the seat fee — it''s **itera
 
 ---
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)

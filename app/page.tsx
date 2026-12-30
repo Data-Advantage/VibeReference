@@ -1,8 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getCategoryWithCount, getAllTopics, CATEGORIES } from "@/lib/directory";
 import CategoryCard from "@/components/CategoryCard";
 import SearchBar from "@/components/SearchBar";
-import { CLUSTER, DATA_ADVANTAGE_STACK } from "@/lib/site";
+import { shareMetadata } from "@/lib/metadata";
+import { CLUSTER, DATA_ADVANTAGE_STACK, SITE_DESCRIPTION, SITE_TITLE } from "@/lib/site";
+
+export const metadata: Metadata = shareMetadata({
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  path: "/",
+});
 
 /*
  * Home page copy follows docs/brandscript.md (StoryBrand order):

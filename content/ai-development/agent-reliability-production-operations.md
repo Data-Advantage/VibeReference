@@ -1,6 +1,6 @@
 # Agent Reliability & Production Operations: Run Autonomous Agents Without Burning Down Your Bill or Your Brand
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you've shipped an autonomous AI agent — one that calls tools, runs loops, makes decisions, executes actions — you've inherited a class of production problems that traditional service-level engineering doesn't fully address. Traditional services fail in legible ways: 500s, timeouts, dropped messages, queue backups, slow queries. Agents fail in illegible ways: confidently wrong tool calls, infinite reasoning loops, runaway costs, drift after a model upgrade, jailbreaks that elevate privileges, hallucinated function arguments that pass schema validation but mean something different than intended, slow degradation that no alert catches because the agent is "working" — just badly. The bill at the end of the month is a leading indicator. The customer support escalation is a lagging one.
 

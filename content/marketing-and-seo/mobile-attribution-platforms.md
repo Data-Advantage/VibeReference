@@ -1,6 +1,6 @@
 # Mobile Attribution Platforms: Adjust, AppsFlyer, Singular, Branch, Kochava, Tenjin
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you run paid acquisition for a mobile app in 2026, you need a mobile measurement partner (MMP) to answer: which campaign installed which user, what did that user do after install, and what did they spend? Web analytics tools can't do this. App stores attribute their own ads but not third-party. Self-reporting networks (Google, Meta, TikTok) each report their own clicks, double-counting installs and inflating ROI. The MMP sits in the middle as the neutral truth: deduplicates clicks, attributes installs to the last-touch (or multi-touch) network, tracks post-install events (signup, subscribe, purchase), and reports cohort LTV. Without one, paid mobile UA is guesswork. With one, you can scale spend with confidence. This guide compares the major MMPs for B2C mobile and prosumer-mobile apps in 2026.
 

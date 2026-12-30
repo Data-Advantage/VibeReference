@@ -1,6 +1,6 @@
 # ABM (Account-Based Marketing) Platforms: 6sense, Demandbase, Terminus, RollWorks, Mutiny, Folloze, Triblio, Madison Logic, ZoomInfo
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're a B2B SaaS at $5M+ ARR selling to mid-market or enterprise (deals >$25K ACV), you need ABM (Account-Based Marketing) — coordinated marketing + sales targeting specific named accounts. The naive approach: marketing runs broad campaigns; sales chases inbound. The structured approach: identify target accounts, surface intent / engagement signals, run multi-channel coordinated outreach (LinkedIn, ads, email, sales touchpoints), measure account-level engagement. The right pick depends on scale (mid-market vs enterprise), GTM motion (sales-led vs PLG-with-sales), and budget ($30K-300K+/yr). ABM platforms are not for sub-$5M ARR companies; the math doesn't work.
 

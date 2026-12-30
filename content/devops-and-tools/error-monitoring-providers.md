@@ -1,6 +1,6 @@
 # Error Monitoring Providers: Sentry, Bugsnag, Rollbar, Datadog, Honeybadger, BetterStack, Highlight, Raygun, AppSignal
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick which error monitoring tool to wire into your app, this is the consolidated comparison. Error monitoring is one of those line items that looks like a $0 problem until production breaks at 2am and nobody knows which user is affected. Most indie SaaS over-invest in dashboards they never look at and under-invest in the alert path that wakes a human up. Pick a tool that ships fast SDKs, dedupes noise, and stays affordable through the first $50K MRR.
 
@@ -297,4 +297,4 @@ The hidden cost in error monitoring isn't the SDK — it's **noisy alerts that t
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

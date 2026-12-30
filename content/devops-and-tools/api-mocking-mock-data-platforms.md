@@ -1,6 +1,6 @@
 # API Mocking & Mock Data Platforms: Mockoon, WireMock, Beeceptor, Mockaroo, MSW, Mocks Server, Prism
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and need to develop / test against an API that doesn't exist yet, is unreliable, or is rate-limited / paid, this is the consolidated comparison of API mocking and mock-data tools. The category splits into three problems most teams blur: (1) **mock servers** that respond to HTTP requests with fake data (for frontend dev when backend isn't ready), (2) **request interception** in tests (replace real network calls with fixtures during unit / integration / E2E tests), and (3) **mock data generation** (build a realistic dataset of users, addresses, transactions, etc. for testing or seeding dev environments).
 

@@ -1,6 +1,6 @@
 # Scheduling & Booking APIs: Calendly, Cal.com, Acuity, Nylas, SavvyCal, GReminders, Microsoft Bookings
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS that needs to coordinate appointments — sales demo bookings, customer calls, support sessions, in-product scheduling — you have two paths. Path 1: integrate a scheduling product (Calendly / Cal.com / Acuity) and use their booking page or embeddable widget. Path 2: build your own scheduler on top of a calendar API (Nylas / Google / Microsoft) for white-labeled custom flows. Most B2B SaaS adopts Path 1 around $0-1M ARR for sales calls and Path 2 around $1M+ ARR when scheduling becomes core to the product. This guide covers both paths.
 

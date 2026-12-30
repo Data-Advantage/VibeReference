@@ -1,6 +1,6 @@
 # Startup Banking & Corporate Spend Platforms: Mercury, Brex, Ramp, Bluevine, Relay, Airbase, Spendesk
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're forming a startup in 2026 and trying to figure out where to bank, what corporate card to issue, and how to manage employee spend, this is the consolidated comparison. The category fragmented after Silicon Valley Bank's collapse in March 2023 — the "default" startup banking choice splintered into Mercury, Brex (now banking-adjacent), and a tier of fintech challenger banks. Most founders pick whichever one Y Combinator told them to and discover six months later that wire limits, FDIC coverage, AP automation, or treasury yields don't match their needs. Pick the right shape and money plumbing is invisible; pick wrong and you spend a quarter migrating banks while running payroll, paying contractors internationally, and reconciling employee receipts.
 

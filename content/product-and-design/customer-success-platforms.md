@@ -1,6 +1,6 @@
 # Customer Success Platforms: Gainsight, Catalyst, Vitally, Planhat, ChurnZero, Totango, Custify, ClientSuccess
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're a B2B SaaS at $5M+ ARR with a customer success team, you'll consider customer success platforms (CSPs) — software that consolidates customer health, usage, support tickets, NPS, billing into one workspace for CSMs to manage their book of business. The naive approach: spreadsheet of accounts + Slack reminders. The structured approach: a CSP that ingests data from CRM, product, support, billing → surfaces health scores → flags risks → automates touchpoints → measures outcomes. The right pick depends on scale (mid-market vs enterprise), GTM motion (high-touch vs tech-touch), and budget ($30K-300K+/yr for enterprise CSPs). For most B2B SaaS at $5-30M ARR, lighter platforms (Vitally / Custify) work; enterprise leans Gainsight / Catalyst.
 

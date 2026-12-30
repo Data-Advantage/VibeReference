@@ -1,6 +1,6 @@
 # DNS Providers: Cloudflare, Route 53, Vercel DNS, Porkbun, Namecheap, NS1, DNSimple, deSEC
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you're building a SaaS in 2026 and trying to pick where your domain's DNS lives, this is the consolidated comparison. DNS is invisible when it works and catastrophic when it doesn't — a misconfigured record can take your entire product offline for hours. The good news: DNS is a solved category in 2026, with several free / cheap / reliable options. Pick once and forget about it.
 
@@ -238,4 +238,4 @@ The hidden cost in DNS isn't the subscription — it's the misconfiguration risk
 
 ---
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)

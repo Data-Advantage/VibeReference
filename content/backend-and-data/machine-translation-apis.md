@@ -1,6 +1,6 @@
 # Machine Translation APIs: DeepL, Google Translate, AWS Translate, Azure Translator, OpenAI / Claude, Lilt, ModernMT
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a B2B SaaS in 2026 that needs real-time text translation — translating user-generated content, AI chat responses, in-product strings on demand, customer support tickets across languages — you need a machine translation (MT) API. The naive approach: Google Translate widget. The structured approach: pick an API based on quality (DeepL leads for European languages; Google for breadth; LLM-based for context), price per character, language coverage, and whether you need glossary support / formality control / domain customization. The right pick depends on volume, language pairs, and whether you also need a TMS (separate concern; see `localization-translation-tools.md`).
 

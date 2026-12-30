@@ -1,6 +1,6 @@
 # CPQ & Quote-to-Cash Tools: Salesforce CPQ, DealHub, PandaDoc, GetAccept, Conga, Apttus, Subskribe, Tabs, Maxio
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're a B2B SaaS at $10M+ ARR with sales-led GTM and complex pricing — multi-product bundles, custom pricing, multi-year contracts, expansion math — you need CPQ (Configure, Price, Quote) software. The naive approach: spreadsheet quotes; sales manager re-checks math; pricing inconsistencies sneak in. The structured approach: CPQ tool that enforces pricing rules, generates proposals with one click, integrates with CRM + billing + e-sig. Quote-to-cash is the complete flow: lead → opportunity → quote → contract → billing → revenue recognition. The right pick depends on complexity (simple tier upsells vs enterprise multi-product configurations) and stack (Salesforce-native vs standalone vs modern). For most B2B SaaS, simpler tools (PandaDoc / DealHub) suffice; complex enterprise deals need full CPQ (Salesforce CPQ / Conga).
 

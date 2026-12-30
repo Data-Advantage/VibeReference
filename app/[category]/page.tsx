@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getCategory, getTopicsByCategory, CATEGORIES } from "@/lib/directory";
 import TopicCard from "@/components/TopicCard";
+import { shareMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
 
 export function generateStaticParams() {
@@ -19,20 +20,11 @@ export async function generateMetadata({
   return {
     title: category.label,
     description: category.description,
-    alternates: {
-      canonical: `/${slug}`,
-    },
-    openGraph: {
+    ...shareMetadata({
       title: `${category.label} — VibeReference`,
       description: category.description,
-      type: "website",
-      url: `https://www.vibereference.com/${slug}`,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${category.label} — VibeReference`,
-      description: category.description,
-    },
+      path: `/${slug}`,
+    }),
   };
 }
 

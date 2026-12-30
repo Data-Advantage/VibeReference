@@ -1,6 +1,6 @@
 # AI Moderation & Trust & Safety Platforms: Hive, Spectrum Labs, Sift, WebPurify, OpenAI Moderation, Google Perspective, Azure Content Safety, Amazon Rekognition
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're shipping any product where users post content — comments, profiles, photos, videos, chat messages, marketplace listings, AI-generated outputs — you eventually need content moderation. Not "would be nice to have" — actually required, because (a) users will post things that get you banned from the App Store, sued, or in the news, (b) regulations (EU DSA, UK Online Safety Act, US KOSA / state laws) increasingly mandate it, and (c) advertisers / payment processors / partners require it as table stakes.
 

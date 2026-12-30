@@ -1,6 +1,6 @@
 # Video & Voice Conferencing APIs: Daily, LiveKit, Twilio Video, Zoom SDK, Agora, 100ms, Stream, Vonage
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building telehealth, online tutoring, customer support video, virtual events, or any in-product real-time video / voice feature in 2026, you need a WebRTC infrastructure provider. Most indie founders default-buy Twilio Video (familiar brand; declining feature pace) or Zoom SDK (consumer-recognizable; pricing unfriendly to product builders). Modern alternatives — Daily, LiveKit, 100ms — deliver better APIs, better latency, often half the price. The right pick depends on whether you're embedding 1:1 / small-group meetings (most cases), live-streaming to many viewers (different infra), telehealth-with-compliance (HIPAA-aligned subset), or building voice-only AI agents (Pipecat / Vapi / LiveKit Agents).
 

@@ -1,6 +1,6 @@
 # Database Migration Tools: Drizzle Kit, Prisma Migrate, Atlas, Sqitch, Flyway, Liquibase, Knex, golang-migrate
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and your schema needs to evolve safely, this is the consolidated comparison. Migrations are the line item founders skip until they've been hand-editing schemas for six months and can't reliably reproduce production state in dev. Most indie SaaS over-rely on raw SQL files in a folder (works until you have multiple developers, environments, or rollback needs), then panic-switch to Prisma at the worst moment.
 
@@ -340,4 +340,4 @@ The hidden cost in migration tools isn''t the seat fee — it''s **migration dis
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

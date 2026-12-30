@@ -1,6 +1,6 @@
 # CI/CD Providers: GitHub Actions, Vercel, GitLab CI, CircleCI, Buildkite, Depot, Dagger
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick where your tests run, your builds happen, and your deployments fire, this is the consolidated comparison. Most indie SaaS teams over-engineer this — picking heavyweight providers when the platform-bundled CI is enough — or under-engineer it, hand-rolling deploy scripts that break on the first edge case. Pick the right shape and CI fades into the background; pick wrong and you spend Fridays unblocking the pipeline.
 
@@ -297,4 +297,4 @@ The hidden cost in CI is **flaky tests + slow feedback loops**, not the provider
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

@@ -1,6 +1,6 @@
 # Inventory & Order Management Systems: NetSuite, Brightpearl, Cin7, Finale Inventory, Linnworks, Zoho Inventory, Veeqo, ShipBob OMS
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're a B2B SaaS that sells physical goods or supports e-commerce customers — direct-to-consumer, B2B wholesale, multi-channel retail, manufacturing — you need an inventory + order management system (IMS / OMS). The naive approach: spreadsheet-based inventory; orders manually copied between Shopify + ShipStation + QuickBooks. The structured approach: integrated IMS / OMS that syncs inventory across channels (Amazon / Shopify / wholesale / retail), tracks stock in real-time, automates fulfillment, generates POs, manages returns, integrates with accounting. The right pick depends on whether you're SMB e-commerce (Cin7 Core / Brightpearl / Zoho), mid-market multi-channel (NetSuite / Brightpearl), or enterprise (NetSuite / SAP). For SaaS founders building inventory features, this is the consolidated comparison.
 

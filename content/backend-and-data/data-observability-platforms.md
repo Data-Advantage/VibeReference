@@ -1,6 +1,6 @@
 # Data Observability Platforms: Monte Carlo, Bigeye, Anomalo, Soda, Datafold, Acceldata, Lightup, Metaplane
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're a B2B SaaS at $20M+ ARR with a real data team (analysts + data engineers + a warehouse), data quality issues become expensive — wrong dashboards in board reports, ML models trained on broken data, customer-facing analytics showing nonsense. The naive approach: someone notices a number looks weird in Slack. The structured approach: data observability platform — Monte Carlo, Bigeye, Anomalo — that monitors warehouses (Snowflake / BigQuery / Databricks / Redshift) for freshness, volume, schema, distribution anomalies, lineage. Data observability is the equivalent of APM for warehouses; without it, data team firefights without visibility. (Distinct from APM observability and LLM observability.)
 

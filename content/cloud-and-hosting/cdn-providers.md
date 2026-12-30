@@ -1,6 +1,6 @@
 # CDN Providers: Cloudflare, Fastly, AWS CloudFront, Bunny, Akamai, KeyCDN, Vercel
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you're building a SaaS in 2026 and trying to pick a CDN, this is the consolidated comparison. CDNs are the line item founders skip until their app loads slowly in Sydney, then panic-add Cloudflare in front of everything (correct), or pay AWS CloudFront prices for a side project (wasteful), or stack three CDNs trying to optimize each step (overengineered). Pick the right shape and CDN concerns become invisible plumbing; pick wrong and your site is either slow for half the world or paying $500/mo for a workload that should cost $20.
 
@@ -338,4 +338,4 @@ The hidden cost in CDN choice isn''t the per-GB rate — it''s **egress lock-in*
 
 ---
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)

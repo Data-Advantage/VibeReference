@@ -1,6 +1,6 @@
 # Community Platforms: Circle, Discord, Slack Connect, Bevy, Inside, Tribe, Threado, Skool, Mighty Networks
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're running community-led growth in 2026 — gathering customers / users / fans for support / discussion / events / advocacy — you need a community platform. The category split that matters: branded community platforms (Circle / Mighty Networks / Skool — your-domain branded; full UX control) vs chat-native (Discord / Slack — meet users where they are; less branded), enterprise customer community (Insided / Gainsight Community / Higher Logic) vs event-led (Bevy). The right pick depends on whether you're building creator / educator community (Skool / Mighty), B2B customer community (Circle / Insided), developer community (Discord / Slack Connect), or events-first community (Bevy).
 

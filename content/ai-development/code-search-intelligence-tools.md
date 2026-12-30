@@ -1,6 +1,6 @@
 # Code Search & Code Intelligence Tools: Sourcegraph, Cody, Greptile, Codeium Search, GitHub Code Search, Grep.app, OpenGrok
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're at a B2B SaaS with 30+ engineers and a multi-repo / monorepo / micro-services architecture, finding code becomes hard. The naive approach: ripgrep + IDE Cmd+F. The structured approach: code intelligence platform that indexes your codebase, supports semantic search, AI-powered Q&A, code review, refactoring across services. The right pick depends on whether you need basic code search (Sourcegraph / Grep.app), AI-powered Q&A (Cody / Greptile), or full code intelligence platform (Sourcegraph + Cody combo). Code intelligence tools are 2026's competitive engineering productivity advantage; teams without them spend 30%+ more time on code archaeology.
 

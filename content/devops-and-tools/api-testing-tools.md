@@ -1,6 +1,6 @@
 # API Testing Tools: Postman, Insomnia, Bruno, Hoppscotch, HTTPie, Thunder Client, Yaak, Paw, curl
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick an HTTP client / API testing tool, this is the consolidated comparison. The category has gone through more upheaval in the last three years than the previous decade — Postman's forced cloud sync alienated half its base, Bruno emerged as the Git-first OSS alternative, Insomnia's licensing changes pushed users elsewhere, and VS Code-native tools picked up the long tail. Most teams are running two tools by accident. Pick the right shape and the API testing experience is invisible plumbing; pick wrong and you're paying for a "team plan" while half the team is using `curl` because the cloud sync broke their workflow.
 
@@ -320,4 +320,4 @@ The hidden cost in API testing tools isn't the seat fee — it's **collection dr
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

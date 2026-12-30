@@ -1,6 +1,6 @@
 # Tax Compliance Tools: Stripe Tax, TaxJar, Avalara, Anrok, Sphere, Quaderno, Paddle, Lemon Squeezy
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're building a SaaS in 2026 and trying to pick a tax-compliance tool, this is the consolidated comparison. Tax is the line item founders skip until a state DOR or EU tax authority sends a letter — and back-taxes plus penalties land in the same week. Most indie SaaS default to Stripe Tax (correct for most cases) without comparing; mid-market teams jump to Avalara (overkill at $20K/yr) when Anrok or TaxJar would have served them. Pick the right shape and tax becomes invisible plumbing; pick wrong and you're either paying for capability you don't need or facing a back-tax surprise.
 
@@ -286,4 +286,4 @@ The hidden cost of weak tax handling: **back-taxes from a jurisdiction you didn'
 
 ---
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)

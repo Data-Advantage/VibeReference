@@ -1,6 +1,6 @@
 # Internal Tool Builders: Retool, Internal.io, Tooljet, Appsmith, Budibase, ToolJet, Honeycode
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you have an ops / customer-success / support team in 2026, you need internal tools — admin dashboards, customer-data viewers, refund / plan-change UIs, bulk-action interfaces. Building each from scratch in your main product wastes engineering time. Internal-tool builders (Retool / Internal / Tooljet / Appsmith) let your engineers ship in hours what would take weeks natively. The category is mature; Retool is the dominant SaaS option; OSS alternatives have caught up. The right pick depends on cloud-vs-self-host, budget, integration depth, and how heavy your ops needs are. Most indie SaaS lands on Retool for cloud or Tooljet/Appsmith for OSS.
 

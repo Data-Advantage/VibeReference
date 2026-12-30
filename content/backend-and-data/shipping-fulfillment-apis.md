@@ -1,6 +1,6 @@
 # Shipping & Fulfillment APIs: ShipEngine, EasyPost, Shippo, Shipwell, Sendle, Stamps.com, ShipStation
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building any e-commerce, marketplace, returns management, or physical-product B2B SaaS in 2026, you'll need to integrate with carriers (USPS / UPS / FedEx / DHL) for label generation, rates, tracking, and address validation. The naive approach: integrate each carrier API directly. The structured approach: use a multi-carrier shipping aggregator (ShipEngine / EasyPost / Shippo) that abstracts away carrier APIs and gives you negotiated rates, tracking webhooks, and one integration. The right pick depends on volume (free tiers under 100 labels/mo) and feature focus (label-generation-led vs returns-led vs full TMS).
 

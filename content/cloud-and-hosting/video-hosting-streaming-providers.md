@@ -1,6 +1,6 @@
 # Video Hosting & Streaming Providers: Mux, Cloudflare Stream, Vimeo, Wistia, Bunny Stream, YouTube, Loom, Cloudinary
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you're building a SaaS in 2026 that needs video — demo videos on the marketing site, tutorial libraries, in-product walkthroughs, customer-uploaded content, or live streaming — this is the consolidated comparison. Video is the line item founders skip until the marketing site needs a hero video at 4K, then panic-upload to YouTube, then realize three months later that the YouTube embed kills Core Web Vitals, autoplays unrelated suggestions, and they can't disable branding without a paid tier. Most indie SaaS over-rely on YouTube for everything when Mux or Cloudflare Stream at $30/mo would have served them through 100K viewers/month with better UX, lower latency, and no third-party tracking pixel.
 
@@ -364,4 +364,4 @@ The hidden cost in video tools isn''t the storage fee — it''s **bandwidth (egr
 
 ---
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)

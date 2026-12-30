@@ -1,6 +1,6 @@
 # Email Marketing Providers: Loops, Customer.io, Mailchimp, Kit (ConvertKit), Klaviyo, Beehiiv, ActiveCampaign, HubSpot, Brevo, Buttondown, Resend Broadcasts
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're building a SaaS in 2026 and trying to pick an email marketing platform, this is the consolidated comparison. Email marketing is the line item that looks free until you pick the wrong tool, migrate 50K subscribers across two vendors in one quarter, and discover that "drip campaigns" mean different things in different products. Most indie SaaS over-stretch Mailchimp into shapes it wasn't designed for, then spend a month migrating to Loops or Customer.io. Pick the right shape early and your email program scales smoothly; pick wrong and you're rebuilding the segmentation logic in three different tools.
 
@@ -378,4 +378,4 @@ The hidden cost in email marketing isn''t the per-message rate — it''s **list 
 
 ---
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)

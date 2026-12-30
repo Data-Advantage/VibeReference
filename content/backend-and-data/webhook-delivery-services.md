@@ -1,6 +1,6 @@
 # Webhook Delivery Services: Hookdeck, Svix, Inngest, ngrok, Webhook.site, Convoy, EventBridge
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and either sending webhooks to customers or receiving webhooks from third parties, this is the consolidated comparison for managed webhook infrastructure. Webhook delivery is the line item founders skip until customers complain "your webhook didn't fire" or your endpoint times out and Stripe stops trying. Most indie SaaS DIY webhooks (works at small scale; breaks at retry-storm), then realize at $1M ARR that Hookdeck or Svix at $99/mo would have prevented six incidents per quarter.
 
@@ -317,4 +317,4 @@ The hidden cost in webhook delivery isn''t the seat fee — it''s **engineering 
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

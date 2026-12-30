@@ -1,6 +1,6 @@
 # Image & Media CDN Providers: Cloudinary, ImageKit, Imgix, Cloudflare Images, Bunny CDN, Vercel Image Optimization, Uploadcare
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you're building a SaaS in 2026 and trying to pick a way to serve images and media, this is the consolidated comparison. Image CDNs are the line item that looks like a "use whatever's bundled" choice until you discover that "serve a 4MB photo as a 200×200 thumbnail" requires either six different image variants in storage or one image-CDN URL that does it on the fly. Most indie SaaS over-rely on Vercel Image Optimization (cheapest, but limited transformations) or pick Cloudinary (most-powerful, also most-expensive) without comparing. Pick the right shape and image delivery is invisible plumbing; pick wrong and the bills compound or the images load slowly on mobile.
 
@@ -295,4 +295,4 @@ The hidden cost in image CDNs isn''t the per-transform fee — it''s **bandwidth
 
 ---
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)

@@ -1,6 +1,6 @@
 # E-Signature & Document Signing Tools: DocuSign, Dropbox Sign, PandaDoc, Anvil, SignNow, Adobe Sign, Documenso
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're closing B2B deals, hiring contractors, or running any contract-bound business in 2026, you need e-signature. This is the consolidated comparison. Most indie founders default-buy DocuSign (premium-priced market leader), self-serve Dropbox Sign (formerly HelloSign — solid mid-market default), or save money with Documenso (the OSS upstart). The right pick depends on whether you need self-serve customer signing on docs you produce (DocuSign / Dropbox Sign), automated document generation + signing in product (PandaDoc / Anvil API), embedded signing in your SaaS (DocuSign Embedded / Anvil Etch), or principled OSS (Documenso).
 

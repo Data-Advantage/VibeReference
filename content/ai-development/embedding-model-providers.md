@@ -1,6 +1,6 @@
 # Embedding Model Providers: OpenAI, Cohere, Voyage, Google, Mistral, Jina, Nomic, BGE, Mixedbread, NVIDIA, Snowflake Arctic
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 Every retrieval-augmented generation (RAG) stack, every semantic search feature, every "find similar" UI, and most agent memory systems share one upstream dependency: an embedding model. The model turns a chunk of text (or an image, or a code snippet) into a fixed-length vector so a vector database can index it and so cosine similarity can rank it. Pick the wrong embedding model and every downstream component — vector DB, reranker, LLM — fights an unwinnable battle against bad representations. Pick the right one and the rest of the pipeline mostly works.
 
