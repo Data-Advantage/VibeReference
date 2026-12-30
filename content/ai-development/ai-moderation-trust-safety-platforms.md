@@ -484,14 +484,14 @@ The most common mistake is **buying expensive moderation before you have moderat
 ## See Also
 
 - [OpenAI Moderation](./openai-moderation.md) — the free baseline
-- [Content Moderation Pipeline (VibeWeek)](https://vibeweek.dev/6-grow/content-moderation-pipeline-chat.md)
-- [Account Suspension & Fraud Holds (VibeWeek)](https://vibeweek.dev/6-grow/account-suspension-fraud-holds-chat.md)
+- [Content Moderation Pipeline (VibeWeek)](https://www.vibeweek.ai/grow/content-moderation-pipeline-chat)
+- [Account Suspension & Fraud Holds (VibeWeek)](https://www.vibeweek.ai/grow/account-suspension-fraud-holds-chat)
 - [Compliance Automation Tools](../devops-and-tools/compliance-automation-tools.md)
 - [Identity Verification & KYC Tools](../auth-and-payments/identity-verification-kyc-tools.md)
 - [Fraud Detection Providers](../auth-and-payments/fraud-detection-providers.md)
 - [Bot Detection Providers](../devops-and-tools/bot-detection-providers.md)
-- [CAPTCHA & Bot Protection (VibeWeek)](https://vibeweek.dev/6-grow/captcha-bot-protection-chat.md)
-- [Rate Limiting & Abuse (VibeWeek)](https://vibeweek.dev/6-grow/rate-limiting-abuse-chat.md)
+- [CAPTCHA & Bot Protection (VibeWeek)](https://www.vibeweek.ai/grow/captcha-bot-protection-chat)
+- [Rate Limiting & Abuse (VibeWeek)](https://www.vibeweek.ai/grow/rate-limiting-abuse-chat)
 - [AI Customer Support Agents](./ai-customer-support-agents.md)
 - [LLM Observability Providers](./llm-observability-providers.md)
 - [LLM Evaluation & Prompt Testing Platforms](./llm-evaluation-prompt-testing-platforms.md)
@@ -507,4 +507,4 @@ The most common mistake is **buying expensive moderation before you have moderat
 - [Google Generative AI](./google-generative-ai.md)
 - [Claude](../ai-models/claude.md)
 - [OpenAI GPT](../ai-models/openai-gpt.md)
-- [Audit Logs (VibeWeek)](https://vibeweek.dev/6-grow/audit-logs-chat.md)
+- [Audit Logs (VibeWeek)](https://www.vibeweek.ai/grow/audit-logs-chat)

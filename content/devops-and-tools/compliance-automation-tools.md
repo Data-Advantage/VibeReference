@@ -229,10 +229,10 @@ The second mistake: **choosing Vanta because "everyone uses it"**. Drata / Sprin
 - [Bot Detection Providers](./bot-detection-providers.md) — security stack
 - [Identity Verification & KYC Tools](../auth-and-payments/identity-verification-kyc-tools.md) — adjacent compliance
 - [Tax Compliance Tools](../auth-and-payments/tax-compliance-tools.md) — different category but adjacent
-- [Audit Logs](https://vibeweek.dev/6-grow/audit-logs-chat) — controls evidence
+- [Audit Logs](https://www.vibeweek.ai/grow/audit-logs-chat) — controls evidence
 - [Security](../auth-and-payments/security.md) — broader security context
 - [Authentication](../auth-and-payments/authentication.md) — controls under SOC 2
 - [Cloud Cost Management Tools](../cloud-and-hosting/cloud-cost-management-tools.md) — adjacent ops
-- [LaunchWeek: Trust Center & Security Page](https://launchweek.dev/4-convert/trust-center-security-page) — customer-facing trust
-- [LaunchWeek: B2B Procurement Navigation](https://launchweek.dev/4-convert/b2b-procurement-navigation) — compliance gates in procurement
-- [LaunchWeek: Enterprise POC Management](https://launchweek.dev/4-convert/enterprise-poc-management) — security review during POC
+- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — customer-facing trust
+- [LaunchWeek: B2B Procurement Navigation](https://www.launchweek.ai/convert/b2b-procurement-navigation) — compliance gates in procurement
+- [LaunchWeek: Enterprise POC Management](https://www.launchweek.ai/convert/enterprise-poc-management) — security review during POC

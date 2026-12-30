@@ -317,9 +317,9 @@ The hidden cost in BI isn''t the seat fee — it''s **dashboards that nobody ope
 - [Postgres](../backend-and-data/postgres.md) — most-common BI source
 - [Search Providers](../backend-and-data/search-providers.md) — separate category
 - [Vercel Analytics](../cloud-and-hosting/vercel-analytics.md) — Vercel-specific
-- [Posthog Setup](https://www.vibeweek.com/6-grow/posthog-setup-chat) — bundled BI option
-- [Customer Analytics Dashboards](https://www.vibeweek.com/6-grow/customer-analytics-dashboards-chat) — for embedded customer-facing
-- [Audit Logs](https://www.vibeweek.com/6-grow/audit-logs-chat) — auditable data flows
+- [Posthog Setup](https://www.vibeweek.ai/grow/posthog-setup-chat) — bundled BI option
+- [Customer Analytics Dashboards](https://www.vibeweek.ai/grow/customer-analytics-dashboards-chat) — for embedded customer-facing
+- [Audit Logs](https://www.vibeweek.ai/grow/audit-logs-chat) — auditable data flows
 
 ---
 

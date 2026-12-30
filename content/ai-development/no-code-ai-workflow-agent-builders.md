@@ -531,4 +531,4 @@ The most common mistakes:
 - [Vercel Sandbox](../cloud-and-hosting/vercel-sandbox.md)
 - [N8n](../backend-and-data/n8n.md)
 - [Healthcare HIPAA-Compliant Stack & Tools](../auth-and-payments/healthcare-hipaa-compliant-stack-tools.md)
-- [AI Product Strategy & Roadmap (LaunchWeek)](https://launchweek.dev/content/1-position/ai-product-strategy-roadmap.md)
+- [AI Product Strategy & Roadmap (LaunchWeek)](https://www.launchweek.ai/position/ai-product-strategy-roadmap)

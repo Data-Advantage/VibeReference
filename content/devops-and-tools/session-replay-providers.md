@@ -246,7 +246,7 @@ Pick when: mobile-app replay is a primary use case alongside web — most pure-w
 - **Replace error monitoring.** Replay shows what happened; error monitoring tells you it's broken. See [error-monitoring-providers](error-monitoring-providers.md).
 - **Be GDPR-compliant by default.** Every replay tool can capture PII (names, emails, payment info) inside form fields. You configure masking rules; the tool doesn't read your privacy policy. Get this wrong and you're shipping a privacy violation.
 - **Help if nobody watches.** A team that captures 100K replays/mo and watches 5 of them is paying for storage. Either watch them in response to specific signals (errors, user feedback) or cut the volume.
-- **Replace user research.** Replays tell you WHAT happened, not WHY. Pair with [customer feedback](https://www.vibeweek.com/6-grow/customer-feedback-surveys-chat) or interviews to understand intent.
+- **Replace user research.** Replays tell you WHAT happened, not WHY. Pair with [customer feedback](https://www.vibeweek.ai/grow/customer-feedback-surveys-chat) or interviews to understand intent.
 
 ## Privacy: Don't Skip This
 
@@ -342,8 +342,8 @@ The hidden cost in session replay isn't the SDK — it's **bandwidth, storage, a
 - [Product Analytics Providers](product-analytics-providers.md) — replay complements aggregate analytics
 - [Observability Providers](observability-providers.md) — backend traces complement frontend replays
 - [Feature Flag Providers](feature-flag-providers.md) — replays filtered by flag exposure are powerful
-- [PostHog Setup](https://www.vibeweek.com/6-grow/posthog-setup-chat) — implementation guide
-- [Customer Feedback Surveys](https://www.vibeweek.com/6-grow/customer-feedback-surveys-chat) — replay shows what; surveys explain why
+- [PostHog Setup](https://www.vibeweek.ai/grow/posthog-setup-chat) — implementation guide
+- [Customer Feedback Surveys](https://www.vibeweek.ai/grow/customer-feedback-surveys-chat) — replay shows what; surveys explain why
 
 ---
 

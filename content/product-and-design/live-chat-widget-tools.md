@@ -277,6 +277,6 @@ The second mistake: **shipping a chat widget without staffing it**. Customers se
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — chat data flowing to CRM
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — context for chat
 - [Session Replay Providers](../devops-and-tools/session-replay-providers.md) — see what the customer was doing
-- [VibeWeek: Customer Support Implementation](https://vibeweek.dev/6-grow/customer-support-chat) — wiring it into product
-- [LaunchWeek: First Customer Success Hire](https://launchweek.dev/4-convert/first-customer-success-hire) — staffing chat
-- [LaunchWeek: Support Agent](https://launchweek.dev/4-convert/support-agent) — AI / human hybrid coverage
+- [VibeWeek: Customer Support Implementation](https://www.vibeweek.ai/grow/customer-support-chat) — wiring it into product
+- [LaunchWeek: First Customer Success Hire](https://www.launchweek.ai/convert/first-customer-success-hire) — staffing chat
+- [LaunchWeek: Support Agent](https://www.launchweek.ai/convert/support-agent) — AI / human hybrid coverage

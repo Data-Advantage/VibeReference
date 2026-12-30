@@ -254,7 +254,7 @@ The second mistake: **using a single shared DocuSign account across the team** t
 - [Identity Verification & KYC Tools](./identity-verification-kyc-tools.md) — KYC + e-sign combine for regulated
 - [PDF Document Generation Tools](../backend-and-data/pdf-document-generation-tools.md) — generation upstream of signing
 - [Tax & Compliance Tools](./tax-compliance-tools.md) — companion compliance tooling
-- [VibeWeek: PDF Generation In-App](https://vibeweek.dev/6-grow/pdf-generation-in-app-chat) — companion implementation
-- [LaunchWeek: Annual Contract Negotiation](https://launchweek.dev/4-convert/annual-contract-negotiation) — contracts that need signing
-- [LaunchWeek: Enterprise POC Management](https://launchweek.dev/4-convert/enterprise-poc-management) — POC paperwork
-- [LaunchWeek: B2B Procurement Navigation](https://launchweek.dev/4-convert/b2b-procurement-navigation) — procurement context
+- [VibeWeek: PDF Generation In-App](https://www.vibeweek.ai/grow/pdf-generation-in-app-chat) — companion implementation
+- [LaunchWeek: Annual Contract Negotiation](https://www.launchweek.ai/convert/annual-contract-negotiation) — contracts that need signing
+- [LaunchWeek: Enterprise POC Management](https://www.launchweek.ai/convert/enterprise-poc-management) — POC paperwork
+- [LaunchWeek: B2B Procurement Navigation](https://www.launchweek.ai/convert/b2b-procurement-navigation) — procurement context

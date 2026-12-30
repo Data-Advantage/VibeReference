@@ -264,6 +264,6 @@ Pick by answering:
 - [Comparing AI Gateways](../cloud-and-hosting/comparing-ai-gateways.md)
 - [LLM Evaluation & Prompt Testing Platforms](./llm-evaluation-prompt-testing-platforms.md) — most prompt management platforms also offer eval; the table above shows overlap
 - [AI Fine-Tuning Platforms](./ai-fine-tuning-platforms.md) — alternative to prompt iteration when you've maxed it out
-- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.com/6-grow/llm-quality-monitoring-chat) — production monitoring includes per-prompt-version drift
-- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.com/6-grow/llm-cost-optimization-chat) — prompt iteration affects cost
-- VibeWeek: [AI Features Implementation](https://www.vibeweek.com/6-grow/ai-features-implementation-chat) — implementation pattern AI features depend on
+- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.ai/grow/llm-quality-monitoring-chat) — production monitoring includes per-prompt-version drift
+- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — prompt iteration affects cost
+- VibeWeek: [AI Features Implementation](https://www.vibeweek.ai/grow/ai-features-implementation-chat) — implementation pattern AI features depend on

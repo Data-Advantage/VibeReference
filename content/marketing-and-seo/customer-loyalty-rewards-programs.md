@@ -390,7 +390,7 @@ The third mistake: **B2B SaaS using B2C loyalty patterns**. Mostly doesn't fit; 
 
 ## See Also
 
-- [Customer Referral Program](https://launchweek.dev/3-distribute/customer-referral-program) — adjacent
+- [Customer Referral Program](https://www.launchweek.ai/distribute/customer-referral-program) — adjacent
 - [Affiliate Marketing Tools](./affiliate-marketing-tools.md) — affiliate programs
 - [Email Marketing Providers](./email-marketing-providers.md) — communication
 - [Customer Data Platforms](./customer-data-platforms.md) — data integration
@@ -401,7 +401,7 @@ The third mistake: **B2B SaaS using B2C loyalty patterns**. Mostly doesn't fit; 
 - [Customer Education & LMS Platforms](../product-and-design/customer-education-lms-platforms.md) — adjacent education
 - [Customer Success Platforms](../product-and-design/customer-success-platforms.md) — B2B alternative
 - [Survey & NPS Providers](../product-and-design/survey-nps-providers.md) — measure satisfaction
-- [LaunchWeek: Customer Marketing Program](https://launchweek.dev/4-convert/customer-marketing-program) — B2B alternative
-- [LaunchWeek: Customer Lifetime Value Playbook](https://launchweek.dev/4-convert/customer-lifetime-value-playbook) — economics
-- [LaunchWeek: Reduce Churn](https://launchweek.dev/4-convert/reduce-churn) — adjacent retention
-- [LaunchWeek: Renewal Forecasting & Management](https://launchweek.dev/4-convert/renewal-forecasting-management) — B2B retention
+- [LaunchWeek: Customer Marketing Program](https://www.launchweek.ai/convert/customer-marketing-program) — B2B alternative
+- [LaunchWeek: Customer Lifetime Value Playbook](https://www.launchweek.ai/convert/customer-lifetime-value-playbook) — economics
+- [LaunchWeek: Reduce Churn](https://www.launchweek.ai/convert/reduce-churn) — adjacent retention
+- [LaunchWeek: Renewal Forecasting & Management](https://www.launchweek.ai/convert/renewal-forecasting-management) — B2B retention

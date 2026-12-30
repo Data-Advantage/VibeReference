@@ -287,5 +287,5 @@ The second mistake: **cross-cloud egress charges from registry pulls**. Pulling 
 - [Application Security Tools](./application-security-tools.md) — image vulnerability scanners
 - [Code Quality Platforms](./code-quality-platforms.md) — scanning + signing chain
 - [Database Migration Tools](../backend-and-data/database-migration-tools.md) — migrations also live in CI/CD
-- [VibeWeek: Preview Environments](https://vibeweek.dev/6-grow/preview-environments-chat) — preview-env images need registry
-- [VibeWeek: Multi-region Deployment](https://vibeweek.dev/6-grow/multi-region-deployment-chat) — registry replication strategies
+- [VibeWeek: Preview Environments](https://www.vibeweek.ai/grow/preview-environments-chat) — preview-env images need registry
+- [VibeWeek: Multi-region Deployment](https://www.vibeweek.ai/grow/multi-region-deployment-chat) — registry replication strategies

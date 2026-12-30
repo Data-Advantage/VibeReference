@@ -508,7 +508,7 @@ The most common mistakes:
 - [Affiliate Marketing Tools](./affiliate-marketing-tools.md)
 - [SEO](./seo.md)
 - [Social Media Marketing](./social-media-marketing.md)
-- [Influencer Marketing](./influencer-marketing.md)
+- [LaunchWeek: Influencer Marketing](https://www.launchweek.ai/distribute/influencer-marketing)
 - [Mobile Attribution Platforms](./mobile-attribution-platforms.md)
 - [Web Analytics Providers](./web-analytics-providers.md)
 - [Customer Data Platforms](./customer-data-platforms.md)
@@ -516,5 +516,5 @@ The most common mistakes:
 - [Image Generation](../image-generation/image-generation.md) — for design generation
 - [AI Image & Video Editing Platforms](../image-generation/ai-image-video-editing-platforms.md)
 - [Schema Markup](./schema-markup.md) — for product page SEO
-- [Product Launch (LaunchWeek)](https://launchweek.dev/content/5-launch/launch-announcements.md)
-- [Pricing Strategy (LaunchWeek)](https://launchweek.dev/content/1-position/pricing-strategy.md)
+- [Product Launch (LaunchWeek)](https://www.launchweek.ai/launch/launch-announcements)
+- [Pricing Strategy (LaunchWeek)](https://www.launchweek.ai/position/pricing-strategy)

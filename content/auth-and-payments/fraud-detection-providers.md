@@ -265,8 +265,8 @@ The second mistake: **fraud detection without manual review**. Tools surface 100
 - [Bot Detection Providers](../devops-and-tools/bot-detection-providers.md) — distinct but adjacent
 - [IP Geolocation Providers](../backend-and-data/ip-geolocation-providers.md) — geo signals
 - [Email Verification & List-Hygiene Tools](../marketing-and-seo/email-verification-validation-tools.md) — anti-abuse layer
-- [VibeWeek: CAPTCHA & Bot Protection](https://vibeweek.dev/6-grow/captcha-bot-protection-chat) — companion abuse layer
-- [VibeWeek: Content Moderation Pipeline](https://vibeweek.dev/6-grow/content-moderation-pipeline-chat) — content-side abuse
-- [VibeWeek: Password Reset & Magic Link](https://vibeweek.dev/6-grow/password-reset-magic-link-chat) — auth-side companion
-- [VibeWeek: Rate Limiting & Abuse](https://vibeweek.dev/6-grow/rate-limiting-abuse-chat) — first defense layer
-- [VibeWeek: Refunds & Chargebacks](https://vibeweek.dev/6-grow/refunds-chargebacks-chat) — companion ops layer
+- [VibeWeek: CAPTCHA & Bot Protection](https://www.vibeweek.ai/grow/captcha-bot-protection-chat) — companion abuse layer
+- [VibeWeek: Content Moderation Pipeline](https://www.vibeweek.ai/grow/content-moderation-pipeline-chat) — content-side abuse
+- [VibeWeek: Password Reset & Magic Link](https://www.vibeweek.ai/grow/password-reset-magic-link-chat) — auth-side companion
+- [VibeWeek: Rate Limiting & Abuse](https://www.vibeweek.ai/grow/rate-limiting-abuse-chat) — first defense layer
+- [VibeWeek: Refunds & Chargebacks](https://www.vibeweek.ai/grow/refunds-chargebacks-chat) — companion ops layer

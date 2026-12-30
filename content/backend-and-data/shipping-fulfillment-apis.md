@@ -327,6 +327,6 @@ The third mistake: **ignoring DIM weight**. Carriers charge by greater of weight
 - [Tax Compliance Tools](../auth-and-payments/tax-compliance-tools.md) — international tax + customs
 - [Maps & Geocoding APIs](./maps-geocoding-apis.md) — address validation, last-mile mapping
 - [Identity Verification & KYC Tools](../auth-and-payments/identity-verification-kyc-tools.md) — adjacent commerce trust
-- [VibeWeek: Email Deliverability](https://vibeweek.dev/6-grow/email-deliverability-chat) — shipping notifications
-- [VibeWeek: Outbound Webhooks](https://vibeweek.dev/6-grow/outbound-webhooks-chat) — tracking webhook delivery
-- [LaunchWeek: International Expansion Playbook](https://launchweek.dev/3-distribute/international-expansion-playbook) — shipping plays into expansion
+- [VibeWeek: Email Deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) — shipping notifications
+- [VibeWeek: Outbound Webhooks](https://www.vibeweek.ai/grow/outbound-webhooks-chat) — tracking webhook delivery
+- [LaunchWeek: International Expansion Playbook](https://www.launchweek.ai/distribute/international-expansion-playbook) — shipping plays into expansion

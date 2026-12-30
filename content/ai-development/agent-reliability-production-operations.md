@@ -162,7 +162,7 @@ Agents have a unique cost vulnerability: small input → potentially large compu
 - Alert at thresholds (you set; e.g., $5/user/month for free tier)
 - Throttle at hard cap
 - Surface usage in user-facing dashboard so power users self-manage
-- See: [LLM Cost Optimization](https://www.vibeweek.com/6-grow/llm-cost-optimization-chat) for the consumer-facing controls
+- See: [LLM Cost Optimization](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) for the consumer-facing controls
 
 ### Per-tenant budget
 - Aggregate per-customer / per-workspace
@@ -268,7 +268,7 @@ The cleanest pattern for sensitive actions in agents is "ask the human first."
 ### Audit trail
 - Every confirmed action logged: user_id, action, payload, confirmation_token, timestamp
 - Every cancelled action logged too (signal of agent making the wrong proposal)
-- Audit trail accessible via [Customer-Facing Audit Logs](https://www.vibeweek.com/6-grow/customer-facing-audit-logs-chat) for users + admins
+- Audit trail accessible via [Customer-Facing Audit Logs](https://www.vibeweek.ai/grow/customer-facing-audit-logs-chat) for users + admins
 
 ## Incident Response: When the Agent Does Something It Shouldn't Have
 
@@ -407,9 +407,9 @@ Where you should be by stage of agent deployment.
 - [AI Agent Memory Systems](./ai-agent-memory-systems.md) — memory state needs the same operational discipline
 - [AI Agent Orchestration](./ai-agent-orchestration.md) — multi-agent coordination
 - [AI Agent Budgets / Cost Control](./ai-agent-budgets-cost-control.md) — adjacent treatment
-- VibeWeek: [In-Product AI Agent Implementation](https://www.vibeweek.com/6-grow/in-product-ai-agent-implementation-chat) — agent build pattern
-- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.com/6-grow/llm-cost-optimization-chat) — cost-discipline patterns
-- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.com/6-grow/llm-quality-monitoring-chat) — production quality monitoring pattern
-- VibeWeek: [AI Memory & Context Retention](https://www.vibeweek.com/6-grow/ai-memory-context-retention-chat) — memory layer; ops considerations apply
-- VibeWeek: [Customer-Facing Audit Logs](https://www.vibeweek.com/6-grow/customer-facing-audit-logs-chat) — surface agent actions to customers
-- LaunchWeek: [Crisis Communication Playbook](https://www.launchweek.com/5-launch/crisis-communication-playbook) — when the agent's failure becomes public
+- VibeWeek: [In-Product AI Agent Implementation](https://www.vibeweek.ai/grow/in-product-ai-agent-implementation-chat) — agent build pattern
+- VibeWeek: [LLM Cost Optimization](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — cost-discipline patterns
+- VibeWeek: [LLM Quality Monitoring](https://www.vibeweek.ai/grow/llm-quality-monitoring-chat) — production quality monitoring pattern
+- VibeWeek: [AI Memory & Context Retention](https://www.vibeweek.ai/grow/ai-memory-context-retention-chat) — memory layer; ops considerations apply
+- VibeWeek: [Customer-Facing Audit Logs](https://www.vibeweek.ai/grow/customer-facing-audit-logs-chat) — surface agent actions to customers
+- LaunchWeek: [Crisis Communication Playbook](https://www.launchweek.ai/launch/crisis-communication-playbook) — when the agent's failure becomes public

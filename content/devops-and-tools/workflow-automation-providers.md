@@ -326,9 +326,9 @@ The hidden cost in workflow automation isn''t the per-task fee — it''s **the d
 - [Notification Providers](../backend-and-data/notification-providers.md) — for alerting on failures
 - [Observability Providers](observability-providers.md) — monitor workflow execution
 - [CI/CD Providers](cicd-providers.md) — overlapping when automation = CI
-- [Inbound Webhooks](https://www.vibeweek.com/6-grow/inbound-webhooks-chat) — common workflow trigger
-- [Outbound Webhooks](https://www.vibeweek.com/6-grow/outbound-webhooks-chat) — common workflow output
-- [CSV Import Flows](https://www.vibeweek.com/6-grow/csv-import-chat) — typical durable workflow use case
+- [Inbound Webhooks](https://www.vibeweek.ai/grow/inbound-webhooks-chat) — common workflow trigger
+- [Outbound Webhooks](https://www.vibeweek.ai/grow/outbound-webhooks-chat) — common workflow output
+- [CSV Import Flows](https://www.vibeweek.ai/grow/csv-import-chat) — typical durable workflow use case
 
 ---
 

@@ -244,7 +244,7 @@ Pick when: you already use PostHog. Don''t install PostHog just for marketing-si
 - **Replace conversion tracking.** Most tools have basic goals; ad-platform conversion pixels (Google Ads, LinkedIn Ads) are separate.
 - **Tell you why something happened.** Analytics shows what; user research / interviews show why.
 - **Be perfectly accurate.** Ad blockers strip JS-based analytics ~10-30% depending on audience. Server-side capture catches more.
-- **Make GDPR / privacy compliance automatic.** You still need a privacy policy, DPA, subprocessor list per [trust center](../../../LaunchWeek/content/4-convert/trust-center-security-page.md).
+- **Make GDPR / privacy compliance automatic.** You still need a privacy policy, DPA, subprocessor list per [trust center](https://www.launchweek.ai/convert/trust-center-security-page).
 
 ## Pragmatic Stack Patterns
 
@@ -307,8 +307,8 @@ The hidden cost in web analytics isn''t the seat fee — it''s **the dashboard n
 - [SEO](seo.md) — search-driven traffic analysis
 - [Vercel Analytics](../cloud-and-hosting/vercel-analytics.md) — Vercel-specific
 - [Cloudflare](../cloud-and-hosting/cloudflare.md) — Cloudflare deep-dive
-- [Trust Center & Security Page](../../../LaunchWeek/content/4-convert/trust-center-security-page.md) — privacy posture
-- [Cookie Consent & Privacy Banners](https://www.vibeweek.com/6-grow/cookie-consent-chat) — when GDPR requires it
+- [Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — privacy posture
+- [Cookie Consent & Privacy Banners](https://www.vibeweek.ai/grow/cookie-consent-chat) — when GDPR requires it
 - [Email Marketing Providers](email-marketing-providers.md) — separate; complementary
 
 ---

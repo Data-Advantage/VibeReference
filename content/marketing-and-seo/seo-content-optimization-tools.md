@@ -283,7 +283,7 @@ Useful to be clear-eyed:
 
 - **They won't fix bad writing.** Optimization scores the technical factors; readers respond to clarity + insight + voice. A 90% Clearscope score with terrible prose still flops.
 - **They won't replace topic strategy.** Tools optimize what you choose to write; they don't tell you what's worth writing.
-- **They won't substitute for backlinks.** Even perfectly-optimized content needs links to rank in competitive niches. See [SEO Link Building](../../LaunchWeek/content/3-distribute/seo-link-building.md).
+- **They won't substitute for backlinks.** Even perfectly-optimized content needs links to rank in competitive niches. See [SEO Link Building](https://www.launchweek.ai/distribute/seo-link-building).
 - **They won't catch AI-content patterns.** Google increasingly penalizes formulaic AI content. Optimization scores can mask this.
 - **They won't replace search intent analysis.** Surface-level keyword match isn't enough; intent (informational / commercial / transactional) matters.
 - **They won't keep up with algorithm updates instantly.** Tools lag Google updates by weeks-months.
@@ -421,10 +421,10 @@ The third mistake: trusting AI-generated drafts without optimization. AI content
 ## See Also
 
 - [SEO](./seo) — broader SEO discipline
-- [SEO Strategy (LaunchWeek)](../../LaunchWeek/content/2-content/seo-strategy.md) — strategic discipline
+- [SEO Strategy (LaunchWeek)](https://www.launchweek.ai/content/seo-strategy) — strategic discipline
 - [SEO Keyword Types](./seo-keyword-types) — keyword theory
-- [SEO Link Building (LaunchWeek)](../../LaunchWeek/content/3-distribute/seo-link-building.md) — backlinks (separate from optimization)
-- [Long-tail SEO Content Production (LaunchWeek)](../../LaunchWeek/content/2-content/long-tail-seo-content-production.md) — production discipline
+- [SEO Link Building (LaunchWeek)](https://www.launchweek.ai/distribute/seo-link-building) — backlinks (separate from optimization)
+- [Long-tail SEO Content Production (LaunchWeek)](https://www.launchweek.ai/content/long-tail-seo-content-production) — production discipline
 - [Schema Markup](./schema-markup) — adjacent technical SEO
 - [Sitemap](./sitemap) — adjacent technical
 - [Generative Engine Optimization](./generative-engine-optimization) — adjacent (for AI answer engines)
@@ -435,8 +435,8 @@ The third mistake: trusting AI-generated drafts without optimization. AI content
 - [Google Analytics](./google-analytics) — adjacent measurement
 - [Google Search Console](./google-search-console) — depended-upon measurement
 - [Web Analytics Providers](./web-analytics-providers) — measurement layer
-- [Programmatic SEO (VibeWeek)](../../VibeWeek/6-grow/programmatic-seo-chat.md) — implementation surface
-- [SEO Setup (VibeWeek)](../../VibeWeek/6-grow/seo-setup-chat.md) — implementation
+- [Programmatic SEO (VibeWeek)](https://www.vibeweek.ai/grow/programmatic-seo-chat) — implementation surface
+- [SEO Setup (VibeWeek)](https://www.vibeweek.ai/grow/seo-setup-chat) — implementation
 - [Content Marketing](./content-marketing) — strategic discipline
 - [Sales Engagement Platforms](./sales-engagement-platforms) — adjacent (different category)
 - [Sales Intelligence & Prospect Data](./sales-intelligence-prospect-data) — adjacent

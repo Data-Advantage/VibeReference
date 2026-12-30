@@ -376,7 +376,7 @@ The most common mistakes are:
 - [Email Marketing Providers](./email-marketing-providers.md) — Mailchimp / Customer.io / Loops (lifecycle, not cold)
 - [Email Verification & Validation Tools](./email-verification-validation-tools.md) — NeverBounce / ZeroBounce
 - [Email Marketing](./email-marketing.md) — strategy
-- [Cold Outreach (LaunchWeek)](https://launchweek.dev/content/3-distribute/cold-outreach.md) — the playbook this tooling supports
+- [Cold Outreach (LaunchWeek)](https://www.launchweek.ai/distribute/cold-outreach) — the playbook this tooling supports
 - [Sales Engagement Platforms](./sales-engagement-platforms.md) — Salesloft / Outreach / SalesEngagement category
 - [Sales Intelligence / Prospect Data](./sales-intelligence-prospect-data.md) — Apollo / ZoomInfo / Cognism
 - [CRM Providers](./crm-providers.md)
@@ -386,8 +386,8 @@ The most common mistakes are:
 - [Newsletter Platforms](./newsletter-platforms.md)
 - [Affiliate Marketing Tools](./affiliate-marketing-tools.md)
 - [ABM Platforms](./abm-platforms.md)
-- [Outbound Sales Playbook (LaunchWeek)](https://launchweek.dev/content/3-distribute/outbound-sales-playbook.md)
-- [Demand Generation Playbook (LaunchWeek)](https://launchweek.dev/content/3-distribute/demand-generation-playbook.md)
+- [Outbound Sales Playbook (LaunchWeek)](https://www.launchweek.ai/distribute/outbound-sales-playbook)
+- [Demand Generation Playbook (LaunchWeek)](https://www.launchweek.ai/distribute/demand-generation-playbook)
 - [DNS](../cloud-and-hosting/dns.md)
 - [DNS Providers](../cloud-and-hosting/dns-providers.md)
 - [Domain](../cloud-and-hosting/domain.md)
@@ -399,5 +399,5 @@ The most common mistakes are:
 - [Google Analytics](./google-analytics.md)
 - [Web Analytics Providers](./web-analytics-providers.md)
 - [SEO](./seo.md)
-- [Lead Scoring & Qualification Frameworks (LaunchWeek)](https://launchweek.dev/content/4-convert/lead-scoring-qualification-frameworks.md)
-- [Buying Committee Navigation (LaunchWeek)](https://launchweek.dev/content/4-convert/buying-committee-champion-development.md)
+- [Lead Scoring & Qualification Frameworks (LaunchWeek)](https://www.launchweek.ai/convert/lead-scoring-qualification-frameworks)
+- [Buying Committee Navigation (LaunchWeek)](https://www.launchweek.ai/convert/buying-committee-champion-development)

@@ -341,10 +341,10 @@ The hidden cost in data warehouses isn''t the seat fee — it''s **compute waste
 - [Web Analytics Providers](../marketing-and-seo/web-analytics-providers.md) — adjacent
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — adjacent
 - [Vector Database Providers](vector-database-providers.md) — different problem
-- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.com/6-grow/customer-analytics-dashboards-chat) — uses warehouse data
-- [VibeWeek: Database Sharding & Partitioning](https://www.vibeweek.com/6-grow/database-sharding-partitioning-chat) — adjacent OLTP scaling
-- [VibeWeek: Database Indexing Strategy](https://www.vibeweek.com/6-grow/database-indexing-strategy-chat) — OLTP indexing (different)
-- [VibeWeek: Caching Strategies](https://www.vibeweek.com/6-grow/caching-strategies-chat) — adjacent
+- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.ai/grow/customer-analytics-dashboards-chat) — uses warehouse data
+- [VibeWeek: Database Sharding & Partitioning](https://www.vibeweek.ai/grow/database-sharding-partitioning-chat) — adjacent OLTP scaling
+- [VibeWeek: Database Indexing Strategy](https://www.vibeweek.ai/grow/database-indexing-strategy-chat) — OLTP indexing (different)
+- [VibeWeek: Caching Strategies](https://www.vibeweek.ai/grow/caching-strategies-chat) — adjacent
 
 ---
 

@@ -446,6 +446,6 @@ The most common mistakes are:
 - [Performance Management Tools](../auth-and-payments/performance-management-tools.md)
 - [Recruiting / ATS Platforms](../auth-and-payments/recruiting-ats-platforms.md)
 - [Workspace Knowledge Base Tools](../product-and-design/workspace-knowledge-base-tools.md) — KB platform overlap
-- [Customer Support](https://vibeweek.dev/6-grow/customer-support-chat.md)
-- [Account Suspension & Fraud Holds](https://vibeweek.dev/6-grow/account-suspension-fraud-holds-chat.md)
-- [Incident Response (VibeWeek)](https://vibeweek.dev/6-grow/incident-response-chat.md)
+- [Customer Support](https://www.vibeweek.ai/grow/customer-support-chat)
+- [Account Suspension & Fraud Holds](https://www.vibeweek.ai/grow/account-suspension-fraud-holds-chat)
+- [Incident Response (VibeWeek)](https://www.vibeweek.ai/grow/incident-response-chat)

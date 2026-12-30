@@ -461,13 +461,13 @@ The third mistake: switching platforms multiple times. Each migration loses subs
 - [Podcast Hosting Platforms](./podcast-hosting-platforms) — sister content channel
 - [Webinar & Virtual Event Platforms](./webinar-virtual-event-platforms) — adjacent
 - [Email Verification & Validation Tools](./email-verification-validation-tools) — depended-upon
-- [Newsletter Sponsorships (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/newsletter-sponsorships.md) — distribution channel
-- [Founder Newsletter (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/founder-newsletter.md) — strategic discipline
-- [Founder Brand (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/founder-brand.md) — pairs
-- [Building in Public (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/building-in-public.md) — adjacent
-- [LinkedIn Content Strategy (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/linkedin-content-strategy.md) — adjacent distribution
-- [Twitter/X Distribution (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/twitter-x-distribution.md) — adjacent distribution
-- [Inbound Marketing Playbook (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/inbound-marketing-playbook.md) — broader system
-- [Long-tail SEO Content Production (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/long-tail-seo-content-production.md) — adjacent
-- [Content Repurposing (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/content-repurposing.md) — adjacent
-- [Email Sequences (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/email-sequences.md) — adjacent
+- [Newsletter Sponsorships (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/newsletter-sponsorships) — distribution channel
+- [Founder Newsletter (LaunchWeek 2-content)](https://www.launchweek.ai/content/founder-newsletter) — strategic discipline
+- [Founder Brand (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/founder-brand) — pairs
+- [Building in Public (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/building-in-public) — adjacent
+- [LinkedIn Content Strategy (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/linkedin-content-strategy) — adjacent distribution
+- [Twitter/X Distribution (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/twitter-x-distribution) — adjacent distribution
+- [Inbound Marketing Playbook (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/inbound-marketing-playbook) — broader system
+- [Long-tail SEO Content Production (LaunchWeek 2-content)](https://www.launchweek.ai/content/long-tail-seo-content-production) — adjacent
+- [Content Repurposing (LaunchWeek 2-content)](https://www.launchweek.ai/content/content-repurposing) — adjacent
+- [Email Sequences (LaunchWeek 2-content)](https://www.launchweek.ai/content/email-sequences) — adjacent

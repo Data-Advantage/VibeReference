@@ -242,7 +242,7 @@ Pick when: <10 affiliates; very early; testing the channel.
 
 ## What Affiliate Tools Won''t Do
 
-- **Replace your affiliate-program design.** Tools track + pay; you decide commission structure, terms, audience. Per [LaunchWeek affiliate-program](https://www.launchweek.com/3-distribute/affiliate-program).
+- **Replace your affiliate-program design.** Tools track + pay; you decide commission structure, terms, audience. Per [LaunchWeek affiliate-program](https://www.launchweek.ai/distribute/affiliate-program).
 - **Replace creator outreach.** Affiliates don''t materialize; you recruit them.
 - **Be free of fraud risk.** Self-referral, cookie stuffing, fake accounts are real. Most tools have basic fraud detection; not all of it.
 - **Replace tax compliance.** Affiliate payments are 1099-able in US; per [tax-compliance-tools](../auth-and-payments/tax-compliance-tools.md). Tools provide reports; you file.
@@ -310,11 +310,11 @@ The hidden cost in affiliate tools isn''t the seat fee — it''s **affiliate fra
 - [Payment Providers](../auth-and-payments/payment-providers.md) — payout mechanism
 - [Stripe](../auth-and-payments/stripe.md) — Stripe Connect for payouts
 - [Tax Compliance Tools](../auth-and-payments/tax-compliance-tools.md) — 1099 / VAT for affiliates
-- [VibeWeek: Referral Program](https://www.vibeweek.com/6-grow/referral-program-chat) — implementation
-- [LaunchWeek: Affiliate Program](https://www.launchweek.com/3-distribute/affiliate-program) — strategy / playbook
-- [LaunchWeek: Influencer Marketing](https://www.launchweek.com/3-distribute/influencer-marketing) — creator partnerships
-- [LaunchWeek: Partnerships](https://www.launchweek.com/3-distribute/partnerships) — strategic partnerships
-- [LaunchWeek: Newsletter Sponsorships](https://www.launchweek.com/3-distribute/newsletter-sponsorships) — adjacent channel
+- [VibeWeek: Referral Program](https://www.vibeweek.ai/grow/referral-program-chat) — implementation
+- [LaunchWeek: Affiliate Program](https://www.launchweek.ai/distribute/affiliate-program) — strategy / playbook
+- [LaunchWeek: Influencer Marketing](https://www.launchweek.ai/distribute/influencer-marketing) — creator partnerships
+- [LaunchWeek: Partnerships](https://www.launchweek.ai/distribute/partnerships) — strategic partnerships
+- [LaunchWeek: Newsletter Sponsorships](https://www.launchweek.ai/distribute/newsletter-sponsorships) — adjacent channel
 
 ---
 

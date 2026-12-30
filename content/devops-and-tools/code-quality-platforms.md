@@ -17,9 +17,9 @@ If you're building a SaaS in 2026 and trying to pick a code-quality / static-ana
 | Qodana (JetBrains) | Deep static analysis | 30-day trial | $100/dev/yr | No | Medium | JetBrains-IDE shops |
 | Snyk Code | SAST with security focus | Free (200 tests/mo) | $25/dev/mo | No | Medium | Teams already on Snyk for SCA |
 | ESLint / ruff / Clippy / etc. | Deterministic linting | Free | Free | Yes | Very high | Foundation; complementary to platforms |
-| AI code review tools | AI-based reviewer | See [AI code review](ai-code-review-tools.md) | Varies | Varies | Very high | Complementary, not replacement |
+| AI code review tools | AI-based reviewer | See [AI code review](../ai-development/ai-code-review-tools.md) | Varies | Varies | Very high | Complementary, not replacement |
 
-The first decision is **what shape of analysis you actually need**. Style and basic bug-catching from your team's linter, deterministic security analysis from a SAST platform, AI-assisted review (per [AI code review tools](ai-code-review-tools.md)), and supply-chain analysis (Dependabot, Snyk SCA) are four overlapping but different problems. Most indie SaaS need at least three of the four — a focused selection from each — not one mega-tool covering everything.
+The first decision is **what shape of analysis you actually need**. Style and basic bug-catching from your team's linter, deterministic security analysis from a SAST platform, AI-assisted review (per [AI code review tools](../ai-development/ai-code-review-tools.md)), and supply-chain analysis (Dependabot, Snyk SCA) are four overlapping but different problems. Most indie SaaS need at least three of the four — a focused selection from each — not one mega-tool covering everything.
 
 ## Decide What You Need First
 
@@ -52,7 +52,7 @@ Right tools:
 - **DeepSource** — modern, automated
 
 ### AI-assisted review (complementary)
-You want a tool that reads PRs and surfaces real bugs that pattern-matching rules miss. Per [AI code review tools](ai-code-review-tools.md): CodeRabbit, Greptile, Codium PR-Agent.
+You want a tool that reads PRs and surfaces real bugs that pattern-matching rules miss. Per [AI code review tools](../ai-development/ai-code-review-tools.md): CodeRabbit, Greptile, Codium PR-Agent.
 
 Different from SAST. Use both.
 
@@ -225,7 +225,7 @@ Pair them; don''t skip linters.
 - ESLint + Biome + TypeScript strict mode (foundation)
 - Dependabot or Renovate (dependencies)
 - GitHub Code Scanning (free for OSS) or Semgrep
-- CodeRabbit or similar (per [AI code review](ai-code-review-tools.md))
+- CodeRabbit or similar (per [AI code review](../ai-development/ai-code-review-tools.md))
 - Total: $0-60/dev/mo
 
 **OSS / OSS-first team**:
@@ -275,13 +275,13 @@ For most readers building software in 2026:
 - **Modern indie tool**: DeepSource.
 - **JetBrains shop**: Qodana.
 - **Already on Snyk**: Snyk Code.
-- **Pair with AI reviewer**: see [AI code review tools](ai-code-review-tools.md).
+- **Pair with AI reviewer**: see [AI code review tools](../ai-development/ai-code-review-tools.md).
 
 The hidden cost in code quality isn''t the seat fee — it''s **issue fatigue**. A tool that surfaces 5,000 "code smell" warnings on day one creates exactly zero behavior change because nobody fixes them. The discipline of "configure to high-signal-only; treat findings as build failures" produces results; the discipline of "install everything and ignore the noise" produces a dashboard nobody opens. Configure aggressively; iterate quarterly; the tool is the easy part.
 
 ## See Also
 
-- [AI Code Review Tools](ai-code-review-tools.md) — complementary, not replacement
+- [AI Code Review Tools](../ai-development/ai-code-review-tools.md) — complementary, not replacement
 - [Testing Frameworks](testing-frameworks.md) — different bug class; complementary
 - [CI/CD Providers](cicd-providers.md) — where these tools run
 - [Github](github.md) — most platforms integrate here

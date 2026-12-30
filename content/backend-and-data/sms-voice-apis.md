@@ -331,11 +331,11 @@ The third mistake: **using SMS for marketing without explicit consent**. TCPA fi
 - [Notification Providers](./notification-providers.md) — multi-channel notifications
 - [Video Voice Conferencing APIs](./video-voice-conferencing-apis.md) — video CPaaS sister category
 - [Webhook Delivery Services](./webhook-delivery-services.md) — adjacent reliability infrastructure
-- [Rate Limiting](./rate-limiting.md) — protect SMS endpoints from abuse
+- [Rate Limiting](https://www.vibeweek.ai/grow/rate-limiting-abuse-chat) — protect SMS endpoints from abuse
 - [API Integration](./api-integration.md) — integration patterns
 - [Identity Verification & KYC Tools](../auth-and-payments/identity-verification-kyc-tools.md) — phone verification adjacency
 - [Authentication](../auth-and-payments/authentication.md) — 2FA / passkeys context
-- [VibeWeek: Two-Factor Auth](https://vibeweek.dev/6-grow/two-factor-auth-chat) — 2FA implementation
-- [VibeWeek: Captcha & Bot Protection](https://vibeweek.dev/6-grow/captcha-bot-protection-chat) — adjacent abuse defense
-- [VibeWeek: Mobile Push Notifications](https://vibeweek.dev/6-grow/mobile-push-notifications-chat) — push notification sister
-- [LaunchWeek: Onboarding Flow](https://launchweek.dev/4-convert/onboarding-flow) — phone verification in onboarding
+- [VibeWeek: Two-Factor Auth](https://www.vibeweek.ai/grow/two-factor-auth-chat) — 2FA implementation
+- [VibeWeek: Captcha & Bot Protection](https://www.vibeweek.ai/grow/captcha-bot-protection-chat) — adjacent abuse defense
+- [VibeWeek: Mobile Push Notifications](https://www.vibeweek.ai/grow/mobile-push-notifications-chat) — push notification sister
+- [LaunchWeek: Onboarding Flow](https://www.launchweek.ai/convert/onboarding-flow) — phone verification in onboarding

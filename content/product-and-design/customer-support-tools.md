@@ -214,7 +214,7 @@ Pick HubSpot Service Hub when: HubSpot is your CRM and the bundled discount make
 
 ## What None of Them Solve
 
-- **Triage discipline.** Tools route tickets; humans decide what's urgent vs not, what's a bug vs a question, what's a feature request vs a usage failure. Bad triage with great tooling is still bad support. Establish the rubric per [Customer Support](../../../VibeWeek/6-grow/customer-support-chat.md).
+- **Triage discipline.** Tools route tickets; humans decide what's urgent vs not, what's a bug vs a question, what's a feature request vs a usage failure. Bad triage with great tooling is still bad support. Establish the rubric per [Customer Support](https://www.vibeweek.ai/grow/customer-support-chat).
 - **Knowledge base content.** Every tool offers a KB; few founders fill them. Empty KBs are worse than no KB (they signal abandonment). Plan time for content, not just tooling.
 - **Customer-success motion.** Reactive ticket-handling is not customer success. The CS motion (proactive check-ins, expansion conversations, churn-risk outreach) is a separate workflow that touches the support tool but isn't centered there.
 - **Identity unification.** Customers email from work email, sign up with personal email, ping you on Slack, and DM on LinkedIn. Most tools struggle to merge these identities. Plan for manual merging discipline.
@@ -278,14 +278,14 @@ The hidden cost in support tooling is the migration when you outgrow the tool. P
 
 ## See Also
 
-- [Customer Support](../../../VibeWeek/6-grow/customer-support-chat.md) — companion guide on the support motion itself, not the tooling
-- [Status Page](../../../VibeWeek/6-grow/status-page-chat.md) — public communication during outages reduces support load
-- [Public API](../../../VibeWeek/6-grow/public-api-chat.md) — API customers expect different support than UI customers
+- [Customer Support](https://www.vibeweek.ai/grow/customer-support-chat) — companion guide on the support motion itself, not the tooling
+- [Status Page](https://www.vibeweek.ai/grow/status-page-chat) — public communication during outages reduces support load
+- [Public API](https://www.vibeweek.ai/grow/public-api-chat) — API customers expect different support than UI customers
 - [User Feedback](user-feedback.md) — broader product-feedback channel, often pulled from support tickets
 - [Email Providers](../backend-and-data/email-providers.md) — for the underlying transactional email layer
-- [Email Deliverability](../../../VibeWeek/6-grow/email-deliverability-chat.md) — support-reply emails need inbox placement
+- [Email Deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) — support-reply emails need inbox placement
 - [Slack](../ai-development/) — Slack Connect customer integrations
-- [Reduce Churn](../../../VibeWeek/6-grow/reduce-churn-chat.md) — support data feeds the churn-risk model
+- [Reduce Churn](https://www.vibeweek.ai/grow/reduce-churn-chat) — support data feeds the churn-risk model
 
 ---
 

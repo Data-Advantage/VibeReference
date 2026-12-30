@@ -492,5 +492,5 @@ The third mistake: using PKM as procrastination. Setting up Notion is not work. 
 - [Spreadsheet Database Tools](../devops-and-tools/spreadsheet-database-tools) — adjacent
 - [Time Tracking & Timesheet Tools](../devops-and-tools/time-tracking-timesheet-tools) — adjacent
 - [Internal Tool Builders](../devops-and-tools/internal-tool-builders) — adjacent
-- [Founder Productivity & Calendar Discipline (LaunchWeek)](../../LaunchWeek/content/5-launch/founder-productivity-calendar-discipline.md) — adjacent
-- [Annual Strategy Offsite (LaunchWeek)](../../LaunchWeek/content/1-position/annual-strategy-offsite.md) — adjacent (note-taking discipline matters)
+- [Founder Productivity & Calendar Discipline (LaunchWeek)](https://www.launchweek.ai/launch/founder-productivity-calendar-discipline) — adjacent
+- [Annual Strategy Offsite (LaunchWeek)](https://www.launchweek.ai/position/annual-strategy-offsite) — adjacent (note-taking discipline matters)

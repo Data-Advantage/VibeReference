@@ -332,11 +332,11 @@ The hidden cost in API-docs tools isn''t the seat fee — it''s **drift between 
 - [Database Providers](database-providers.md) — adjacent
 - [Webhook](webhook.md) — adjacent docs target
 - [API Integration](api-integration.md) — consuming APIs
-- [VibeWeek: Public API](https://www.vibeweek.com/6-grow/public-api-chat) — productizing your API
-- [VibeWeek: API Versioning](https://www.vibeweek.com/6-grow/api-versioning-chat) — versioning
-- [VibeWeek: API Pagination Patterns](https://www.vibeweek.com/6-grow/api-pagination-patterns-chat) — pagination
-- [VibeWeek: API Keys](https://www.vibeweek.com/6-grow/api-keys-chat) — auth in docs
-- [VibeWeek: GraphQL vs REST API Design](https://www.vibeweek.com/6-grow/graphql-vs-rest-api-design-chat) — design choices
+- [VibeWeek: Public API](https://www.vibeweek.ai/grow/public-api-chat) — productizing your API
+- [VibeWeek: API Versioning](https://www.vibeweek.ai/grow/api-versioning-chat) — versioning
+- [VibeWeek: API Pagination Patterns](https://www.vibeweek.ai/grow/api-pagination-patterns-chat) — pagination
+- [VibeWeek: API Keys](https://www.vibeweek.ai/grow/api-keys-chat) — auth in docs
+- [VibeWeek: GraphQL vs REST API Design](https://www.vibeweek.ai/grow/graphql-vs-rest-api-design-chat) — design choices
 
 ---
 

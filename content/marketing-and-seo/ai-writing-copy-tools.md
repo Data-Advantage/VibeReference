@@ -514,10 +514,10 @@ The third mistake: skipping the human edit. AI gets you 70%; the last 30% is hum
 - [OpenAI Responses](../ai-development/openai-responses) — adjacent
 - [Prompt Engineering](../ai-development/prompt-engineering) — adjacent
 - [Claude Prompt Engineering](../ai-development/claude-prompt-engineering) — adjacent
-- [Long-tail SEO Content Production (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/long-tail-seo-content-production.md) — adjacent
-- [Founder Newsletter (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/founder-newsletter.md) — adjacent
-- [Thought Leadership Essays (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/thought-leadership-essays.md) — adjacent
-- [Inbound Marketing Playbook (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/inbound-marketing-playbook.md) — adjacent
-- [Outbound Sales Playbook (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/outbound-sales-playbook.md) — adjacent
-- [LinkedIn Content Strategy (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/linkedin-content-strategy.md) — adjacent
-- [Email Sequences (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/email-sequences.md) — adjacent
+- [Long-tail SEO Content Production (LaunchWeek 2-content)](https://www.launchweek.ai/content/long-tail-seo-content-production) — adjacent
+- [Founder Newsletter (LaunchWeek 2-content)](https://www.launchweek.ai/content/founder-newsletter) — adjacent
+- [Thought Leadership Essays (LaunchWeek 2-content)](https://www.launchweek.ai/content/thought-leadership-essays) — adjacent
+- [Inbound Marketing Playbook (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/inbound-marketing-playbook) — adjacent
+- [Outbound Sales Playbook (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/outbound-sales-playbook) — adjacent
+- [LinkedIn Content Strategy (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/linkedin-content-strategy) — adjacent
+- [Email Sequences (LaunchWeek 2-content)](https://www.launchweek.ai/content/email-sequences) — adjacent

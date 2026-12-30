@@ -290,7 +290,7 @@ The intent data syndicator. Bombora supplies intent data to many other platforms
 
 Useful to be clear-eyed about limits:
 
-- **They won't fix bad ICP definition.** Better data on the wrong target accounts wastes effort. Get [Ideal Customer Profile](../../LaunchWeek/content/1-position/ideal-customer-profile.md) right first.
+- **They won't fix bad ICP definition.** Better data on the wrong target accounts wastes effort. Get [Ideal Customer Profile](https://www.launchweek.ai/position/ideal-customer-profile) right first.
 - **They won't replace good outbound copy.** The data tells you who; you still need to write the email.
 - **They won't make a bad sales process work.** Process > tools. Get the discovery + demo right; tools enable, don't compensate.
 - **They won't substitute for sales coaching.** Reps with great data still need management; rep skill is the larger variable.
@@ -451,8 +451,8 @@ The third mistake: not investing in identity-resolution + dedup discipline. Sale
 - [Affiliate Marketing Tools](./affiliate-marketing-tools) — adjacent partner-channel tooling
 - [Mobile Attribution Platforms](./mobile-attribution-platforms) — adjacent measurement (mobile)
 - [Web Analytics Providers](./web-analytics-providers) — adjacent web measurement
-- [Ideal Customer Profile (LaunchWeek)](../../LaunchWeek/content/1-position/ideal-customer-profile.md) — informs targeting
-- [Sales Playbook (LaunchWeek)](../../LaunchWeek/content/4-convert/sales-playbook.md) — execution layer
-- [Cold Outreach (LaunchWeek)](../../LaunchWeek/content/3-distribute/cold-outreach.md) — execution playbook
-- [Account-Based Marketing (LaunchWeek)](../../LaunchWeek/content/3-distribute/account-based-marketing.md) — adjacent strategy
-- [Sales Operations Playbook (LaunchWeek)](../../LaunchWeek/content/4-convert/sales-operations-playbook.md) — adjacent ops discipline
+- [Ideal Customer Profile (LaunchWeek)](https://www.launchweek.ai/position/ideal-customer-profile) — informs targeting
+- [Sales Playbook (LaunchWeek)](https://www.launchweek.ai/convert/sales-playbook) — execution layer
+- [Cold Outreach (LaunchWeek)](https://www.launchweek.ai/distribute/cold-outreach) — execution playbook
+- [Account-Based Marketing (LaunchWeek)](https://www.launchweek.ai/distribute/account-based-marketing) — adjacent strategy
+- [Sales Operations Playbook (LaunchWeek)](https://www.launchweek.ai/convert/sales-operations-playbook) — adjacent ops discipline

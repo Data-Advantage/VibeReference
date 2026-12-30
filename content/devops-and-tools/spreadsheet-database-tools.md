@@ -331,7 +331,7 @@ The third mistake: **buying separate tools when one would do**. Airtable + Notio
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — graduating from Airtable CRM
 - [Customer Data Platforms](../marketing-and-seo/customer-data-platforms.md) — adjacent data infra
 - [Database Providers](../backend-and-data/database-providers.md) — real databases (Postgres / Supabase / Convex)
-- [VibeWeek: CSV Import](https://vibeweek.dev/6-grow/csv-import-chat) — bulk data into product
-- [VibeWeek: Bulk Operations](https://vibeweek.dev/6-grow/bulk-operations-chat) — bulk operations on data
-- [VibeWeek: Internal Admin Tools](https://vibeweek.dev/6-grow/internal-admin-tools-chat) — internal tooling
-- [LaunchWeek: Internal Tools Strategy](https://launchweek.dev/4-convert/internal-tools-strategy) — when to use these vs custom
+- [VibeWeek: CSV Import](https://www.vibeweek.ai/grow/csv-import-chat) — bulk data into product
+- [VibeWeek: Bulk Operations](https://www.vibeweek.ai/grow/bulk-operations-chat) — bulk operations on data
+- [VibeWeek: Internal Admin Tools](https://www.vibeweek.ai/grow/internal-admin-tools-chat) — internal tooling
+- [LaunchWeek: Internal Tools Strategy](https://www.launchweek.ai/convert/internal-tools-strategy) — when to use these vs custom

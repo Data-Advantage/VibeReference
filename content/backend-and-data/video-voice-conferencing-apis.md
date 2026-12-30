@@ -308,5 +308,5 @@ The second mistake: **using a video API for live streaming to 1000+ passive view
 - [Video Hosting & Streaming Providers](../cloud-and-hosting/video-hosting-streaming-providers.md) — pre-recorded video
 - [Customer Support Tools](../product-and-design/customer-support-tools.md) — support over video
 - [Live Chat & Chat Widget Tools](../product-and-design/live-chat-widget-tools.md) — chat companion
-- [VibeWeek: Real-time Collaboration](https://vibeweek.dev/6-grow/real-time-collaboration-chat) — implementation companion
-- [VibeWeek: WebSocket & SSE Implementation](https://vibeweek.dev/6-grow/websocket-sse-implementation-chat) — companion real-time tech
+- [VibeWeek: Real-time Collaboration](https://www.vibeweek.ai/grow/real-time-collaboration-chat) — implementation companion
+- [VibeWeek: WebSocket & SSE Implementation](https://www.vibeweek.ai/grow/websocket-sse-implementation-chat) — companion real-time tech

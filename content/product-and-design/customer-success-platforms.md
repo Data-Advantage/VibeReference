@@ -331,14 +331,14 @@ The third mistake: **picking enterprise CSP at mid-market scale**. Gainsight at 
 - [Customer Data Platforms](../marketing-and-seo/customer-data-platforms.md) — Segment / RudderStack
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — usage data source
 - [BI & Analytics Tools](../devops-and-tools/bi-analytics-tools.md) — health-score modeling
-- [LaunchWeek: Customer Success Metrics Framework](https://launchweek.dev/4-convert/customer-success-metrics-framework) — CS metrics
-- [LaunchWeek: First Customer Success Hire](https://launchweek.dev/4-convert/first-customer-success-hire) — hiring first CSM
-- [LaunchWeek: Reduce Churn](https://launchweek.dev/4-convert/reduce-churn) — churn reduction
-- [LaunchWeek: Customer Lifetime Value Playbook](https://launchweek.dev/4-convert/customer-lifetime-value-playbook) — CLV
-- [LaunchWeek: Quarterly Business Reviews](https://launchweek.dev/4-convert/quarterly-business-reviews) — QBR cadence
-- [LaunchWeek: Renewal Negotiation Playbook](https://launchweek.dev/4-convert/renewal-negotiation-playbook) — renewals
-- [LaunchWeek: Customer Advisory Board](https://launchweek.dev/4-convert/customer-advisory-board) — strategic CS
-- [LaunchWeek: Customer Marketing Program](https://launchweek.dev/4-convert/customer-marketing-program) — adjacent program
-- [VibeWeek: Customer Health Scoring](https://vibeweek.dev/6-grow/customer-health-scoring-chat) — health-score implementation
-- [VibeWeek: Customer Analytics Dashboards](https://vibeweek.dev/6-grow/customer-analytics-dashboards-chat) — customer-facing
-- [VibeWeek: Reduce Churn](https://vibeweek.dev/6-grow/reduce-churn-chat) — churn implementation
+- [LaunchWeek: Customer Success Metrics Framework](https://www.launchweek.ai/convert/customer-success-metrics-framework) — CS metrics
+- [LaunchWeek: First Customer Success Hire](https://www.launchweek.ai/convert/first-customer-success-hire) — hiring first CSM
+- [LaunchWeek: Reduce Churn](https://www.launchweek.ai/convert/reduce-churn) — churn reduction
+- [LaunchWeek: Customer Lifetime Value Playbook](https://www.launchweek.ai/convert/customer-lifetime-value-playbook) — CLV
+- [LaunchWeek: Quarterly Business Reviews](https://www.launchweek.ai/convert/quarterly-business-reviews) — QBR cadence
+- [LaunchWeek: Renewal Negotiation Playbook](https://www.launchweek.ai/convert/renewal-negotiation-playbook) — renewals
+- [LaunchWeek: Customer Advisory Board](https://www.launchweek.ai/convert/customer-advisory-board) — strategic CS
+- [LaunchWeek: Customer Marketing Program](https://www.launchweek.ai/convert/customer-marketing-program) — adjacent program
+- [VibeWeek: Customer Health Scoring](https://www.vibeweek.ai/grow/customer-health-scoring-chat) — health-score implementation
+- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.ai/grow/customer-analytics-dashboards-chat) — customer-facing
+- [VibeWeek: Reduce Churn](https://www.vibeweek.ai/grow/reduce-churn-chat) — churn implementation

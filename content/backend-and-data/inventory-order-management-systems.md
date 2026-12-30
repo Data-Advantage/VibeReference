@@ -355,6 +355,6 @@ The third mistake: **multi-vendor inventory chaos**. Different counts in Shopify
 - [Database Providers](./database-providers.md) — for custom build
 - [API Integration](./api-integration.md) — integrating with channels
 - [Webhook Delivery Services](./webhook-delivery-services.md) — order webhooks
-- [VibeWeek: Bulk Operations](https://vibeweek.dev/6-grow/bulk-operations-chat) — bulk inventory updates
-- [VibeWeek: CSV Import](https://vibeweek.dev/6-grow/csv-import-chat) — inventory import
-- [LaunchWeek: International Expansion Playbook](https://launchweek.dev/3-distribute/international-expansion-playbook) — multi-region inventory
+- [VibeWeek: Bulk Operations](https://www.vibeweek.ai/grow/bulk-operations-chat) — bulk inventory updates
+- [VibeWeek: CSV Import](https://www.vibeweek.ai/grow/csv-import-chat) — inventory import
+- [LaunchWeek: International Expansion Playbook](https://www.launchweek.ai/distribute/international-expansion-playbook) — multi-region inventory

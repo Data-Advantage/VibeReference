@@ -27,7 +27,7 @@ The first decision is **what shape of outbound you're running**. High-volume col
 Sales engagement tools are not interchangeable. Get the shape wrong and you'll either pay for capabilities you don't use or hit a wall on volume.
 
 ### Targeted account-based sequences (the 60% case for indie SaaS)
-You're running [account-based marketing](../../../LaunchWeek/content/3-distribute/account-based-marketing.md) on a focused list (50-500 accounts). Personalization matters; volume is moderate.
+You're running [account-based marketing](https://www.launchweek.ai/distribute/account-based-marketing) on a focused list (50-500 accounts). Personalization matters; volume is moderate.
 
 Right tools:
 - **Apollo** — modern default; data + sequences in one
@@ -226,7 +226,7 @@ Pick when: solo founder / small team running personal outreach from Gmail.
 - **Replace your CRM.** Sales engagement runs sequences; CRM tracks deals. See [CRM Providers](crm-providers.md). Some bundle (HubSpot, Apollo); most don''t.
 - **Replace prospecting research.** Tools find emails; you decide who''s worth reaching.
 - **Make bad outreach work.** Templates without value get ignored; tools amplify; they don''t fix substance.
-- **Be free of deliverability work.** Even with warm-up tools, you need [email deliverability](../../../VibeWeek/6-grow/email-deliverability-chat.md) discipline (SPF, DKIM, DMARC).
+- **Be free of deliverability work.** Even with warm-up tools, you need [email deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) discipline (SPF, DKIM, DMARC).
 - **Replace human judgment.** AI suggests; humans decide.
 
 ## Pragmatic Stack Patterns
@@ -286,12 +286,12 @@ The hidden cost in sales engagement isn''t the seat fee — it''s **burning your
 - [CRM Providers](crm-providers.md) — pipeline lives here; complement
 - [Email Marketing Providers](email-marketing-providers.md) — for nurture / lifecycle (separate)
 - [Email Providers](../backend-and-data/email-providers.md) — transactional (separate again)
-- [Email Deliverability](../../../VibeWeek/6-grow/email-deliverability-chat.md) — the discipline that matters
-- [Cold Outreach](../../../LaunchWeek/content/3-distribute/cold-outreach.md) — strategy / playbook
-- [Account-Based Marketing](../../../LaunchWeek/content/3-distribute/account-based-marketing.md) — ABM workflow
-- [LinkedIn Content Strategy](../../../LaunchWeek/content/3-distribute/linkedin-content-strategy.md) — multichannel layer
-- [Sales Playbook](../../../LaunchWeek/content/4-convert/sales-playbook.md) — operations
-- [Demo Request Flow](../../../LaunchWeek/content/4-convert/demo-request-flow.md) — inbound complement
+- [Email Deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) — the discipline that matters
+- [Cold Outreach](https://www.launchweek.ai/distribute/cold-outreach) — strategy / playbook
+- [Account-Based Marketing](https://www.launchweek.ai/distribute/account-based-marketing) — ABM workflow
+- [LinkedIn Content Strategy](https://www.launchweek.ai/distribute/linkedin-content-strategy) — multichannel layer
+- [Sales Playbook](https://www.launchweek.ai/convert/sales-playbook) — operations
+- [Demo Request Flow](https://www.launchweek.ai/convert/demo-request-flow) — inbound complement
 - [HubSpot](hubspot.md) — HubSpot deep-dive
 
 ---

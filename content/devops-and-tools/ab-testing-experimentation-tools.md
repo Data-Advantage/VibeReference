@@ -275,6 +275,6 @@ The second mistake: trying to A/B test with too little traffic. A 5% lift on a 1
 - [BI Analytics Tools](./bi-analytics-tools.md) — data warehouse layer
 - [Web Analytics Providers](../marketing-and-seo/web-analytics-providers.md) — site analytics for marketing tests
 - [Survey & NPS Providers](../product-and-design/survey-nps-providers.md) — qualitative companion
-- [VibeWeek: A/B Testing Implementation](https://vibeweek.dev/6-grow/ab-testing-chat) — how to wire it up
-- [LaunchWeek: Pricing Experiments](https://launchweek.dev/4-convert/pricing-experiments) — pricing-specific A/B
-- [LaunchWeek: A/B Testing Strategy](https://launchweek.dev/4-convert/ab-testing) — when and what to test
+- [VibeWeek: A/B Testing Implementation](https://www.vibeweek.ai/grow/ab-testing-chat) — how to wire it up
+- [LaunchWeek: Pricing Experiments](https://www.launchweek.ai/convert/pricing-experiments) — pricing-specific A/B
+- [LaunchWeek: A/B Testing Strategy](https://www.launchweek.ai/convert/ab-testing) — when and what to test

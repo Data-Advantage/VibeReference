@@ -273,7 +273,7 @@ Adjacent category. AI listens to recorded sales calls + surfaces patterns, coach
 
 Useful to be clear-eyed about limits:
 
-- **They won't fix bad ICP definition.** AI prospecting to wrong audience = AI spam. Get [Ideal Customer Profile](../../LaunchWeek/content/1-position/ideal-customer-profile.md) right first.
+- **They won't fix bad ICP definition.** AI prospecting to wrong audience = AI spam. Get [Ideal Customer Profile](https://www.launchweek.ai/position/ideal-customer-profile) right first.
 - **They won't replace product-market-fit work.** AI SDR can't sell something the market doesn't want.
 - **They won't substitute for skilled human SDRs in complex sales.** Conversion data 2025-2026: human SDRs still beat AI in most B2B contexts.
 - **They won't protect deliverability for you.** Volume × bad-content = spam folder. AI can write more bad content faster.
@@ -422,11 +422,11 @@ The third mistake: skipping deliverability hygiene. AI can write 10x more emails
 - [AI Customer Support Agents](../ai-development/ai-customer-support-agents) — different category (customer-side)
 - [AI Agent Frameworks](../ai-development/ai-agent-frameworks) — adjacent (build-your-own)
 - [AI SDK](../ai-development/ai-sdk) — depended-upon for DIY
-- [Outbound Sales Playbook (LaunchWeek)](../../LaunchWeek/content/3-distribute/outbound-sales-playbook.md) — depended-upon strategy
-- [Cold Outreach (LaunchWeek)](../../LaunchWeek/content/3-distribute/cold-outreach.md) — depended-upon messaging
-- [Account-Based Marketing (LaunchWeek)](../../LaunchWeek/content/3-distribute/account-based-marketing.md) — adjacent motion
-- [Demand Generation Playbook (LaunchWeek)](../../LaunchWeek/content/3-distribute/demand-generation-playbook.md) — broader system
-- [Sales Playbook (LaunchWeek)](../../LaunchWeek/content/4-convert/sales-playbook.md) — adjacent
-- [Sales Operations Playbook (LaunchWeek)](../../LaunchWeek/content/4-convert/sales-operations-playbook.md) — adjacent ops
-- [First Sales Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-sales-hire.md) — sequencing
-- [Email Deliverability (VibeWeek)](../../VibeWeek/6-grow/email-deliverability-chat.md) — depended-upon
+- [Outbound Sales Playbook (LaunchWeek)](https://www.launchweek.ai/distribute/outbound-sales-playbook) — depended-upon strategy
+- [Cold Outreach (LaunchWeek)](https://www.launchweek.ai/distribute/cold-outreach) — depended-upon messaging
+- [Account-Based Marketing (LaunchWeek)](https://www.launchweek.ai/distribute/account-based-marketing) — adjacent motion
+- [Demand Generation Playbook (LaunchWeek)](https://www.launchweek.ai/distribute/demand-generation-playbook) — broader system
+- [Sales Playbook (LaunchWeek)](https://www.launchweek.ai/convert/sales-playbook) — adjacent
+- [Sales Operations Playbook (LaunchWeek)](https://www.launchweek.ai/convert/sales-operations-playbook) — adjacent ops
+- [First Sales Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-sales-hire) — sequencing
+- [Email Deliverability (VibeWeek)](https://www.vibeweek.ai/grow/email-deliverability-chat) — depended-upon

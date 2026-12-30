@@ -230,4 +230,4 @@ The second mistake: **using reverse-ETL without dbt or equivalent modeling**. Mo
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — common destination
 - [Email Marketing Providers](../marketing-and-seo/email-marketing-providers.md) — common destination
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — events fed back to warehouse
-- [VibeWeek: Customer Analytics Dashboards](https://vibeweek.dev/6-grow/customer-analytics-dashboards-chat) — companion implementation
+- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.ai/grow/customer-analytics-dashboards-chat) — companion implementation

@@ -361,9 +361,9 @@ The hidden cost in identity verification isn''t the per-verification fee — it'
 - [Subscription Billing Providers](subscription-billing-providers.md) — billing layer
 - [Security](security.md) — security fundamentals
 - [Bot Detection Providers](../devops-and-tools/bot-detection-providers.md) — fraud prevention
-- [VibeWeek: Audit Logs](https://www.vibeweek.com/6-grow/audit-logs-chat) — KYC events in audit trail
-- [VibeWeek: Account Deletion & Data Export](https://www.vibeweek.com/6-grow/account-deletion-data-export-chat) — KYC data deletion
-- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.com/4-convert/trust-center-security-page) — compliance evidence
+- [VibeWeek: Audit Logs](https://www.vibeweek.ai/grow/audit-logs-chat) — KYC events in audit trail
+- [VibeWeek: Account Deletion & Data Export](https://www.vibeweek.ai/grow/account-deletion-data-export-chat) — KYC data deletion
+- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — compliance evidence
 
 ---
 

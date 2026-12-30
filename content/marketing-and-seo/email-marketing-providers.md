@@ -308,7 +308,7 @@ Pick when: you''re part of a Salesforce-shop enterprise marketing org. Not for i
 
 - **Replace your transactional sender.** Marketing platforms can send transactional, but you want a dedicated [transactional provider](../backend-and-data/email-providers.md) (Resend, Postmark, AWS SES) for receipts, password resets, etc.
 - **Replace your CRM.** They track contacts; CRMs track deals. See [CRM Providers](crm-providers.md). Some bundle (HubSpot, ActiveCampaign); most don''t.
-- **Solve [email deliverability](https://www.vibeweek.com/6-grow/email-deliverability-chat) by themselves.** Tool choice matters; reputation, content, and list hygiene matter more.
+- **Solve [email deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) by themselves.** Tool choice matters; reputation, content, and list hygiene matter more.
 - **Replace your product analytics.** Email tools track email metrics; product analytics track product usage. See [product-analytics-providers](../devops-and-tools/product-analytics-providers.md).
 - **Be GDPR-compliant by default.** You configure consent; the tool stores it. Your privacy policy and DPA do the rest.
 
@@ -368,10 +368,10 @@ The hidden cost in email marketing isn''t the per-message rate — it''s **list 
 - [Email Marketing](email-marketing.md) — concepts and best practices (general)
 - [CRM Providers](crm-providers.md) — contact storage; some bundle email
 - [Email Providers](../backend-and-data/email-providers.md) — transactional senders (Resend, Postmark, AWS SES)
-- [Email Deliverability](https://www.vibeweek.com/6-grow/email-deliverability-chat) — reputation, SPF, DKIM, DMARC
-- [Onboarding Email Sequence](https://www.vibeweek.com/6-grow/onboarding-email-sequence-chat) — engineering-side companion
-- [Lead Magnets](https://www.launchweek.com/2-content/lead-magnets) — magnets feed the email list
-- [Founder Newsletter](https://www.launchweek.com/2-content/founder-newsletter) — newsletter strategy
+- [Email Deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) — reputation, SPF, DKIM, DMARC
+- [Onboarding Email Sequence](https://www.vibeweek.ai/grow/onboarding-email-sequence-chat) — engineering-side companion
+- [Lead Magnets](https://www.launchweek.ai/content/lead-magnets) — magnets feed the email list
+- [Founder Newsletter](https://www.launchweek.ai/content/founder-newsletter) — newsletter strategy
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — events that trigger emails
 - [Resend](../backend-and-data/resend.md) — Resend deep-dive
 - [HubSpot](hubspot.md) — HubSpot deep-dive

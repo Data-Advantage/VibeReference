@@ -504,9 +504,9 @@ The third mistake: skipping community-led model. Community + course beats course
 - [Community Platforms (Reference)](../marketing-and-seo/community-platforms.md) — adjacent (community management)
 - [Notetaking & Personal Knowledge Tools](./notetaking-personal-knowledge-tools) — adjacent (creator workflow)
 - [Customer Feedback & Feature Request Tools](./customer-feedback-feature-request-tools) — adjacent
-- [Founder Brand (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/founder-brand.md) — depended-upon
-- [Building in Public (LaunchWeek 3-distribute)](../../LaunchWeek/content/3-distribute/building-in-public.md) — adjacent
-- [Founder Newsletter (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/founder-newsletter.md) — adjacent
-- [Thought Leadership Essays (LaunchWeek 2-content)](../../LaunchWeek/content/2-content/thought-leadership-essays.md) — adjacent
+- [Founder Brand (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/founder-brand) — depended-upon
+- [Building in Public (LaunchWeek 3-distribute)](https://www.launchweek.ai/distribute/building-in-public) — adjacent
+- [Founder Newsletter (LaunchWeek 2-content)](https://www.launchweek.ai/content/founder-newsletter) — adjacent
+- [Thought Leadership Essays (LaunchWeek 2-content)](https://www.launchweek.ai/content/thought-leadership-essays) — adjacent
 - [Stripe (Reference)](../auth-and-payments/stripe.md) — depended-upon for payments
 - [Subscription Billing Providers (Reference)](../auth-and-payments/subscription-billing-providers.md) — adjacent

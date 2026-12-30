@@ -450,14 +450,14 @@ The third mistake: implementing performance reviews without manager training. Re
 - [Customer Survey & NPS Providers](../product-and-design/survey-nps-providers) — adjacent (different audience)
 - [Customer Success Platforms](../product-and-design/customer-success-platforms) — adjacent (different relationship)
 - [Workspace Knowledge Base Tools](../product-and-design/workspace-knowledge-base-tools) — adjacent
-- [Compensation Philosophy & Pay Bands (LaunchWeek)](../../LaunchWeek/content/4-convert/compensation-philosophy-pay-bands.md) — depended-upon
-- [First Marketing Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-marketing-hire.md) — earlier-stage hire
-- [First Sales Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-sales-hire.md) — earlier-stage hire
-- [First Customer Success Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-customer-success-hire.md) — earlier-stage hire
-- [First Product Manager Hire (LaunchWeek)](../../LaunchWeek/content/4-convert/first-product-manager-hire.md) — earlier-stage hire
-- [Founder-CEO Transition (LaunchWeek)](../../LaunchWeek/content/5-launch/founder-ceo-transition.md) — leadership transition
-- [VP Engineering Hire / Transition (LaunchWeek)](../../LaunchWeek/content/4-convert/vp-engineering-hire-transition.md) — leadership transition
-- [Annual Planning OKRs (LaunchWeek)](../../LaunchWeek/content/1-position/annual-planning-okrs.md) — depended-upon process
-- [Annual Strategy Offsite (LaunchWeek)](../../LaunchWeek/content/1-position/annual-strategy-offsite.md) — adjacent
-- [Annual Sales Kickoff (LaunchWeek)](../../LaunchWeek/content/4-convert/annual-sales-kickoff.md) — sister cadence
-- [Quarterly Business Reviews (LaunchWeek)](../../LaunchWeek/content/4-convert/quarterly-business-reviews.md) — adjacent cadence
+- [Compensation Philosophy & Pay Bands (LaunchWeek)](https://www.launchweek.ai/convert/compensation-philosophy-pay-bands) — depended-upon
+- [First Marketing Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-marketing-hire) — earlier-stage hire
+- [First Sales Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-sales-hire) — earlier-stage hire
+- [First Customer Success Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-customer-success-hire) — earlier-stage hire
+- [First Product Manager Hire (LaunchWeek)](https://www.launchweek.ai/convert/first-product-manager-hire) — earlier-stage hire
+- [Founder-CEO Transition (LaunchWeek)](https://www.launchweek.ai/launch/founder-ceo-transition) — leadership transition
+- [VP Engineering Hire / Transition (LaunchWeek)](https://www.launchweek.ai/convert/vp-engineering-hire-transition) — leadership transition
+- [Annual Planning OKRs (LaunchWeek)](https://www.launchweek.ai/position/annual-planning-okrs) — depended-upon process
+- [Annual Strategy Offsite (LaunchWeek)](https://www.launchweek.ai/position/annual-strategy-offsite) — adjacent
+- [Annual Sales Kickoff (LaunchWeek)](https://www.launchweek.ai/convert/annual-sales-kickoff) — sister cadence
+- [Quarterly Business Reviews (LaunchWeek)](https://www.launchweek.ai/convert/quarterly-business-reviews) — adjacent cadence

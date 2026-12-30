@@ -255,6 +255,6 @@ The second mistake: **paying for commercetools at $5M GMV**. Enterprise composab
 - [Search Providers](../backend-and-data/search-providers.md) — product search
 - [Image CDN Providers](../cloud-and-hosting/image-cdn-providers.md) — product images
 - [Customer Data Platforms](../marketing-and-seo/customer-data-platforms.md) — commerce data
-- [VibeWeek: Real-time Collaboration](https://vibeweek.dev/6-grow/real-time-collaboration-chat) — adjacent
-- [LaunchWeek: Pricing Strategy](https://launchweek.dev/1-position/pricing-strategy) — pricing decisions
-- [LaunchWeek: Pricing Page](https://launchweek.dev/4-convert/pricing-page) — UI for pricing
+- [VibeWeek: Real-time Collaboration](https://www.vibeweek.ai/grow/real-time-collaboration-chat) — adjacent
+- [LaunchWeek: Pricing Strategy](https://www.launchweek.ai/position/pricing-strategy) — pricing decisions
+- [LaunchWeek: Pricing Page](https://www.launchweek.ai/convert/pricing-page) — UI for pricing

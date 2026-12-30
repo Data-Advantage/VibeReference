@@ -293,10 +293,10 @@ The third mistake: **conflate IDP with CDE**. Different problems; sometimes comp
 - [Application Security Tools](./application-security-tools.md) — adjacent
 - [GitHub](./github.md) — Git host
 - [Workspace Knowledge Base Tools](../product-and-design/workspace-knowledge-base-tools.md) — adjacent docs
-- [VibeWeek: Internal Admin Tools](https://vibeweek.dev/6-grow/internal-admin-tools-chat) — adjacent internal
-- [VibeWeek: Audit Logs](https://vibeweek.dev/6-grow/audit-logs-chat) — service audit
-- [VibeWeek: Logging Strategy & Structured Logs](https://vibeweek.dev/6-grow/logging-strategy-structured-logs-chat) — adjacent
-- [VibeWeek: Metrics & OpenTelemetry Instrumentation](https://vibeweek.dev/6-grow/metrics-opentelemetry-instrumentation-chat) — adjacent
-- [LaunchWeek: Internal Tools Strategy](https://launchweek.dev/4-convert/internal-tools-strategy) — when to build vs buy
-- [LaunchWeek: Founder Hiring Playbook](https://launchweek.dev/4-convert/founder-hiring-playbook) — engineering hires
-- [LaunchWeek: Interview Loop Design](https://launchweek.dev/4-convert/interview-loop-design) — engineering interviews
+- [VibeWeek: Internal Admin Tools](https://www.vibeweek.ai/grow/internal-admin-tools-chat) — adjacent internal
+- [VibeWeek: Audit Logs](https://www.vibeweek.ai/grow/audit-logs-chat) — service audit
+- [VibeWeek: Logging Strategy & Structured Logs](https://www.vibeweek.ai/grow/logging-strategy-structured-logs-chat) — adjacent
+- [VibeWeek: Metrics & OpenTelemetry Instrumentation](https://www.vibeweek.ai/grow/metrics-opentelemetry-instrumentation-chat) — adjacent
+- [LaunchWeek: Internal Tools Strategy](https://www.launchweek.ai/convert/internal-tools-strategy) — when to build vs buy
+- [LaunchWeek: Founder Hiring Playbook](https://www.launchweek.ai/convert/founder-hiring-playbook) — engineering hires
+- [LaunchWeek: Interview Loop Design](https://www.launchweek.ai/convert/interview-loop-design) — engineering interviews

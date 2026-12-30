@@ -304,10 +304,10 @@ The hidden cost in product tours isn''t the seat fee — it''s **tour theater**.
 - [UX Design](ux-design.md) — empty states and defaults live here
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — measure activation lift
 - [Session Replay Providers](../devops-and-tools/session-replay-providers.md) — see where users drop off
-- [Onboarding Flow](https://www.launchweek.com/4-convert/onboarding-flow) — strategic side of onboarding
-- [Activation Funnel](https://www.vibeweek.com/6-grow/activation-funnel-chat) — the metric tours should move
-- [PostHog Setup](https://www.vibeweek.com/6-grow/posthog-setup-chat) — pair tours with PostHog analytics
-- [Free to Paid](https://www.launchweek.com/4-convert/free-to-paid) — tours play in this conversion path
+- [Onboarding Flow](https://www.launchweek.ai/convert/onboarding-flow) — strategic side of onboarding
+- [Activation Funnel](https://www.vibeweek.ai/grow/activation-funnel-chat) — the metric tours should move
+- [PostHog Setup](https://www.vibeweek.ai/grow/posthog-setup-chat) — pair tours with PostHog analytics
+- [Free to Paid](https://www.launchweek.ai/convert/free-to-paid) — tours play in this conversion path
 
 ---
 

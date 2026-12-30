@@ -4,7 +4,7 @@ Picking an auth provider in 2026 is a different decision than it was in 2023. Cl
 
 This is the comparison: when each makes sense, what each costs, and how to pick without painting yourself into a corner.
 
-For deeper individual references, see [Authentication](/auth-and-payments/authentication), [Better Auth](/auth-and-payments/better-auth), [Clerk Billing](/auth-and-payments/clerk-billing), [Supabase Auth](/auth-and-payments/supabase-auth), [Login with Google](/auth-and-payments/login-with-google), [Passkeys](/auth-and-payments/passkeys), and [Security](/auth-and-payments/security).
+For deeper individual references, see [Authentication](/auth-and-payments/authentication), [Better Auth](/auth-and-payments/better-auth), [Clerk Billing](/auth-and-payments/clerk-billing), [Supabase Auth](/auth-and-payments/supabase-auth), [Login with Google](/auth-and-payments/login-with-google), [Passkeys and two-factor sign-in (VibeWeek)](https://www.vibeweek.ai/grow/two-factor-auth-chat), and [Security](/auth-and-payments/security).
 
 ## Why this category fragmented
 
@@ -258,7 +258,7 @@ Most SaaS in 2026 run one of these:
 - **Conceptual primer**: [Authentication](/auth-and-payments/authentication)
 - **Specific provider deep-dives**: [Better Auth](/auth-and-payments/better-auth), [Supabase Auth](/auth-and-payments/supabase-auth), [Clerk Billing](/auth-and-payments/clerk-billing)
 - **OAuth specifics**: [Login with Google](/auth-and-payments/login-with-google)
-- **Modern auth methods**: [Passkeys](/auth-and-payments/passkeys)
+- **Modern auth methods**: [Passkeys and two-factor sign-in (VibeWeek)](https://www.vibeweek.ai/grow/two-factor-auth-chat)
 - **Adjacent layers**: [Security](/auth-and-payments/security), [Vercel Firewall](/cloud-and-hosting/vercel-firewall)
 - **Compliance posture**: [Data Trust playbook](https://www.vibeweek.ai/grow/data-trust-chat) for sub-processor management; auth provider goes on the list
 

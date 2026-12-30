@@ -116,7 +116,7 @@ For most indie SaaS in 2026, start with vendor-native SDKs (Sentry's SDK, Axiom'
 - **The cost question at scale.** Datadog horror stories ($65K/mo for a small team) and New Relic surprise bills are not bugs in those tools — they're the result of capturing more data than you query. Set hard budget caps and review weekly.
 - **Custom dashboards that anyone uses.** Most teams build a dashboard, look at it twice, and never again. The reliable pattern: a small number of high-signal dashboards (one per critical user flow), reviewed during incident response and weekly business review. Do not build 47.
 - **Knowing what to instrument.** Every tool will accept whatever data you send. The art of *what to capture* — what tags, what cardinality, what spans, what events — is a skill that takes 6 months to develop.
-- **Replacing customer support tickets.** Observability tells you "the system did X." It does not tell you "the customer expected Y." A great support+ops loop pairs observability with a support tool ([Plain](https://www.vibereference.com/auth-and-payments/) / Linear / Intercom) so customer-reported issues feed observability investigations.
+- **Replacing customer support tickets.** Observability tells you "the system did X." It does not tell you "the customer expected Y." A great support+ops loop pairs observability with a support tool ([Plain](https://www.vibereference.com/auth-and-payments) / Linear / Intercom) so customer-reported issues feed observability investigations.
 
 ## Pragmatic Stack Patterns
 
@@ -188,7 +188,7 @@ The hidden cost in observability is *learning to use the tool* and *operating th
 - [Web Vitals](web-vitals.md) — what RUM tools are measuring
 - [Performance Optimization](performance-optimization.md) — what observability data drives
 - [AI Agent Evaluation](../ai-development/ai-agent-evaluation.md) — companion for LLM apps
-- [Rate Limiting](../backend-and-data/rate-limiting.md) — pairs with observability for API health
+- [Rate Limiting](https://www.vibeweek.ai/grow/rate-limiting-abuse-chat) — pairs with observability for API health
 
 ---
 

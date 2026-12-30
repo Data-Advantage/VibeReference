@@ -225,9 +225,9 @@ The second mistake: **delaying 409A**. Required for issuing options at fair-mark
 - [Identity Verification & KYC Tools](./identity-verification-kyc-tools.md) — KYC for investors
 - [Accounting & Bookkeeping Software](./accounting-bookkeeping-software.md) — equity expense flows to accounting
 - [Payment Providers](./payment-providers.md) — broader context
-- [LaunchWeek: Founder Hiring Playbook](https://launchweek.dev/4-convert/founder-hiring-playbook) — equity grants for hires
-- [LaunchWeek: Investor Monthly Updates](https://launchweek.dev/5-launch/investor-monthly-updates) — cap table updates feed investor updates
-- [LaunchWeek: Annual Planning & OKRs](https://launchweek.dev/1-position/annual-planning-okrs) — equity-tied OKRs
-- [LaunchWeek: Acquisition & Exit Strategy](https://launchweek.dev/5-launch/acquisition-exit-strategy) — exit triggers cap-table waterfall
-- [LaunchWeek: Pitch Deck](https://launchweek.dev/1-position/pitch-deck) — cap table on pitch
-- [LaunchWeek: Sales Compensation Plans](https://launchweek.dev/4-convert/sales-compensation-plans) — equity in sales comp
+- [LaunchWeek: Founder Hiring Playbook](https://www.launchweek.ai/convert/founder-hiring-playbook) — equity grants for hires
+- [LaunchWeek: Investor Monthly Updates](https://www.launchweek.ai/launch/investor-monthly-updates) — cap table updates feed investor updates
+- [LaunchWeek: Annual Planning & OKRs](https://www.launchweek.ai/position/annual-planning-okrs) — equity-tied OKRs
+- [LaunchWeek: Acquisition & Exit Strategy](https://www.launchweek.ai/launch/acquisition-exit-strategy) — exit triggers cap-table waterfall
+- [LaunchWeek: Pitch Deck](https://www.launchweek.ai/position/pitch-deck) — cap table on pitch
+- [LaunchWeek: Sales Compensation Plans](https://www.launchweek.ai/convert/sales-compensation-plans) — equity in sales comp

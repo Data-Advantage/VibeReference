@@ -344,7 +344,7 @@ Useful to be clear-eyed:
 - **They won't auto-generate brilliant content.** AI features help; humans still write.
 - **They won't fix bad ICP.** Nurturing the wrong audience efficiently is still wrong.
 - **They won't migrate easily.** Switching tools = months of pain.
-- **They won't solve attribution.** Multi-touch attribution is its own problem; see [Marketing Attribution Multi-Touch (LaunchWeek)](../../LaunchWeek/content/4-convert/marketing-attribution-multi-touch.md).
+- **They won't solve attribution.** Multi-touch attribution is its own problem; see [Marketing Attribution Multi-Touch (LaunchWeek)](https://www.launchweek.ai/convert/marketing-attribution-multi-touch).
 
 ## Pragmatic Stack Patterns
 
@@ -503,9 +503,9 @@ The third mistake: not investing in marketing ops. Tools without process produce
 - [SEO Content Optimization Tools](./seo-content-optimization-tools) — adjacent
 - [Web Analytics Providers](./web-analytics-providers) — adjacent
 - [HubSpot](./hubspot) — vendor-specific deeper guide
-- [Marketing Operations Playbook (LaunchWeek)](../../LaunchWeek/content/4-convert/marketing-operations-playbook.md) — depended-upon discipline
-- [Marketing Attribution Multi-Touch (LaunchWeek)](../../LaunchWeek/content/4-convert/marketing-attribution-multi-touch.md) — adjacent
-- [Demand Generation Playbook (LaunchWeek)](../../LaunchWeek/content/3-distribute/demand-generation-playbook.md) — depended-upon strategy
-- [Email Sequences (LaunchWeek)](../../LaunchWeek/content/2-content/email-sequences.md) — adjacent content discipline
-- [Onboarding Email Sequence (VibeWeek)](../../VibeWeek/6-grow/onboarding-email-sequence-chat.md) — implementation
-- [Newsletter Digest Emails (VibeWeek)](../../VibeWeek/6-grow/newsletter-digest-emails-chat.md) — implementation
+- [Marketing Operations Playbook (LaunchWeek)](https://www.launchweek.ai/convert/marketing-operations-playbook) — depended-upon discipline
+- [Marketing Attribution Multi-Touch (LaunchWeek)](https://www.launchweek.ai/convert/marketing-attribution-multi-touch) — adjacent
+- [Demand Generation Playbook (LaunchWeek)](https://www.launchweek.ai/distribute/demand-generation-playbook) — depended-upon strategy
+- [Email Sequences (LaunchWeek)](https://www.launchweek.ai/content/email-sequences) — adjacent content discipline
+- [Onboarding Email Sequence (VibeWeek)](https://www.vibeweek.ai/grow/onboarding-email-sequence-chat) — implementation
+- [Newsletter Digest Emails (VibeWeek)](https://www.vibeweek.ai/grow/newsletter-digest-emails-chat) — implementation

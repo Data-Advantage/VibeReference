@@ -42,7 +42,7 @@ Right tools:
 - **Hookdeck** — receive + retry + filter
 - **Inngest** — receive + workflow
 - **Convoy** — OSS receiver
-- DIY (per [VibeWeek inbound-webhooks-chat](https://www.vibeweek.com/6-grow/inbound-webhooks-chat))
+- DIY (per [VibeWeek inbound-webhooks-chat](https://www.vibeweek.ai/grow/inbound-webhooks-chat))
 
 ### Both (bidirectional gateway) (the 20% case)
 You both send to customers AND receive from third parties. Want unified infra.
@@ -101,7 +101,7 @@ Weaknesses:
 Pick when: you send webhooks to many customers; want managed infrastructure.
 
 ### Inngest — Events + Workflows
-Inngest combines event ingestion + background jobs (per [VibeWeek cron-scheduled-tasks-chat](https://www.vibeweek.com/6-grow/cron-scheduled-tasks-chat)) + webhooks in one platform.
+Inngest combines event ingestion + background jobs (per [VibeWeek cron-scheduled-tasks-chat](https://www.vibeweek.ai/grow/cron-scheduled-tasks-chat)) + webhooks in one platform.
 
 Strengths:
 - Event-driven workflows (workflow engine + webhooks)
@@ -221,7 +221,7 @@ Build your own with:
 - Postgres table for outbox
 - Cron / queue worker
 - Retry logic
-- Sign + verify (per [VibeWeek webhook-signature-verification-chat](https://www.vibeweek.com/6-grow/webhook-signature-verification-chat))
+- Sign + verify (per [VibeWeek webhook-signature-verification-chat](https://www.vibeweek.ai/grow/webhook-signature-verification-chat))
 
 Strengths: full control; cheap
 Weaknesses: significant engineering investment; reinventing wheels
@@ -230,7 +230,7 @@ Pick when: < 100K events/mo; specific custom needs; engineering team enjoys infr
 
 ## What Webhook Services Won''t Do
 
-- **Replace signature verification.** Per [VibeWeek webhook-signature-verification-chat](https://www.vibeweek.com/6-grow/webhook-signature-verification-chat). Tool delivers; you verify on receipt.
+- **Replace signature verification.** Per [VibeWeek webhook-signature-verification-chat](https://www.vibeweek.ai/grow/webhook-signature-verification-chat). Tool delivers; you verify on receipt.
 - **Be free at scale.** Per-event or per-month pricing climbs.
 - **Replace your endpoint reliability.** If your endpoint is broken: webhook service can''t fix it; just retries.
 - **Fix bad event design.** Granular events (per-property change) overwhelm receivers; design events well.
@@ -308,12 +308,12 @@ The hidden cost in webhook delivery isn''t the seat fee — it''s **engineering 
 - [Vercel Queues](../cloud-and-hosting/vercel-queues.md) — Vercel event bus
 - [Vercel Functions](../cloud-and-hosting/vercel-functions.md) — adjacent
 - [Workflow Automation Providers](../devops-and-tools/workflow-automation-providers.md) — adjacent (workflow engines)
-- [VibeWeek: Outbound Webhooks](https://www.vibeweek.com/6-grow/outbound-webhooks-chat) — implementation
-- [VibeWeek: Inbound Webhooks](https://www.vibeweek.com/6-grow/inbound-webhooks-chat) — implementation
-- [VibeWeek: Webhook Signature Verification](https://www.vibeweek.com/6-grow/webhook-signature-verification-chat) — security
-- [VibeWeek: Idempotency Patterns](https://www.vibeweek.com/6-grow/idempotency-patterns-chat) — replay protection
-- [VibeWeek: Cron Jobs & Scheduled Tasks](https://www.vibeweek.com/6-grow/cron-scheduled-tasks-chat) — adjacent
-- [VibeWeek: Public API](https://www.vibeweek.com/6-grow/public-api-chat) — webhooks as part of API
+- [VibeWeek: Outbound Webhooks](https://www.vibeweek.ai/grow/outbound-webhooks-chat) — implementation
+- [VibeWeek: Inbound Webhooks](https://www.vibeweek.ai/grow/inbound-webhooks-chat) — implementation
+- [VibeWeek: Webhook Signature Verification](https://www.vibeweek.ai/grow/webhook-signature-verification-chat) — security
+- [VibeWeek: Idempotency Patterns](https://www.vibeweek.ai/grow/idempotency-patterns-chat) — replay protection
+- [VibeWeek: Cron Jobs & Scheduled Tasks](https://www.vibeweek.ai/grow/cron-scheduled-tasks-chat) — adjacent
+- [VibeWeek: Public API](https://www.vibeweek.ai/grow/public-api-chat) — webhooks as part of API
 
 ---
 

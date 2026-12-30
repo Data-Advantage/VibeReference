@@ -346,14 +346,14 @@ The third mistake: **expecting MT to handle localization**. Translation is words
 - [Voice AI Providers](../ai-development/voice-ai-providers.md) — TTS / STT
 - [Email Providers](./email-providers.md) — translated transactional emails
 - [API Integration](./api-integration.md) — generic patterns
-- [VibeReference: Anthropic Claude](https://vibereference.dev/ai-models/claude) — Claude-based translation
-- [VibeReference: OpenAI GPT](https://vibereference.dev/ai-models/openai-gpt) — GPT-based translation
-- [VibeReference: AI Gateways](https://vibereference.dev/cloud-and-hosting/ai-gateways) — unified routing
-- [VibeReference: Vercel AI Gateway](https://vibereference.dev/cloud-and-hosting/vercel-ai-gateway) — Vercel AI Gateway
+- [VibeReference: Anthropic Claude](https://www.vibereference.com/ai-models/claude) — Claude-based translation
+- [VibeReference: OpenAI GPT](https://www.vibereference.com/ai-models/openai-gpt) — GPT-based translation
+- [VibeReference: AI Gateways](https://www.vibereference.com/cloud-and-hosting/ai-gateways) — unified routing
+- [VibeReference: Vercel AI Gateway](https://www.vibereference.com/cloud-and-hosting/vercel-ai-gateway) — Vercel AI Gateway
 - [VibeReference: Document Parsing & OCR Services](./document-parsing-ocr-services.md) — extract text before translating
 - [VibeReference: SMS & Voice APIs](./sms-voice-apis.md) — SMS in multiple languages
-- [VibeWeek: Internationalization](https://vibeweek.dev/6-grow/internationalization-chat) — i18n implementation
-- [VibeWeek: Customer Support](https://vibeweek.dev/6-grow/customer-support-chat) — multi-language support
-- [VibeWeek: AI Features Implementation](https://vibeweek.dev/6-grow/ai-features-implementation-chat) — AI translation features
-- [LaunchWeek: International Expansion Playbook](https://launchweek.dev/3-distribute/international-expansion-playbook) — translation in expansion
-- [LaunchWeek: Vertical SaaS Positioning](https://launchweek.dev/1-position/vertical-saas-positioning) — vertical-specific terminology
+- [VibeWeek: Internationalization](https://www.vibeweek.ai/grow/internationalization-chat) — i18n implementation
+- [VibeWeek: Customer Support](https://www.vibeweek.ai/grow/customer-support-chat) — multi-language support
+- [VibeWeek: AI Features Implementation](https://www.vibeweek.ai/grow/ai-features-implementation-chat) — AI translation features
+- [LaunchWeek: International Expansion Playbook](https://www.launchweek.ai/distribute/international-expansion-playbook) — translation in expansion
+- [LaunchWeek: Vertical SaaS Positioning](https://www.launchweek.ai/position/vertical-saas-positioning) — vertical-specific terminology

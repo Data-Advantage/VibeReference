@@ -409,14 +409,14 @@ The third mistake: **building custom CPQ in-app**. Engineering cost dwarfs subsc
 - [Sales Engagement Platforms](../marketing-and-seo/sales-engagement-platforms.md) — Outreach / Salesloft
 - [ABM Platforms](../marketing-and-seo/abm-platforms.md) — adjacent
 - [Customer Success Platforms](../product-and-design/customer-success-platforms.md) — adjacent post-close
-- [LaunchWeek: Sales Forecasting & Pipeline Management](https://launchweek.dev/4-convert/sales-forecasting-pipeline-management) — sales forecast
-- [LaunchWeek: Sales Operations Playbook](https://launchweek.dev/4-convert/sales-operations-playbook) — sales ops
-- [LaunchWeek: Sales Compensation Plans](https://launchweek.dev/4-convert/sales-compensation-plans) — comp
-- [LaunchWeek: Renewal Negotiation Playbook](https://launchweek.dev/4-convert/renewal-negotiation-playbook) — renewals
-- [LaunchWeek: Renewal Forecasting & Management](https://launchweek.dev/4-convert/renewal-forecasting-management) — renewal forecast
-- [LaunchWeek: Pricing Strategy](https://launchweek.dev/1-position/pricing-strategy) — pricing
-- [LaunchWeek: Pricing Packaging Tier Design](https://launchweek.dev/1-position/pricing-packaging-tier-design) — packaging
-- [LaunchWeek: Pricing Review Cadence](https://launchweek.dev/4-convert/pricing-review-cadence) — pricing rituals
-- [LaunchWeek: Annual Contract Negotiation](https://launchweek.dev/4-convert/annual-contract-negotiation) — adjacent
-- [VibeWeek: Usage-Based Billing](https://vibeweek.dev/6-grow/usage-based-billing-chat) — implementation
-- [VibeWeek: Quotas, Limits & Plan Enforcement](https://vibeweek.dev/6-grow/quotas-limits-plan-enforcement-chat) — limits
+- [LaunchWeek: Sales Forecasting & Pipeline Management](https://www.launchweek.ai/convert/sales-forecasting-pipeline-management) — sales forecast
+- [LaunchWeek: Sales Operations Playbook](https://www.launchweek.ai/convert/sales-operations-playbook) — sales ops
+- [LaunchWeek: Sales Compensation Plans](https://www.launchweek.ai/convert/sales-compensation-plans) — comp
+- [LaunchWeek: Renewal Negotiation Playbook](https://www.launchweek.ai/convert/renewal-negotiation-playbook) — renewals
+- [LaunchWeek: Renewal Forecasting & Management](https://www.launchweek.ai/convert/renewal-forecasting-management) — renewal forecast
+- [LaunchWeek: Pricing Strategy](https://www.launchweek.ai/position/pricing-strategy) — pricing
+- [LaunchWeek: Pricing Packaging Tier Design](https://www.launchweek.ai/position/pricing-packaging-tier-design) — packaging
+- [LaunchWeek: Pricing Review Cadence](https://www.launchweek.ai/convert/pricing-review-cadence) — pricing rituals
+- [LaunchWeek: Annual Contract Negotiation](https://www.launchweek.ai/convert/annual-contract-negotiation) — adjacent
+- [VibeWeek: Usage-Based Billing](https://www.vibeweek.ai/grow/usage-based-billing-chat) — implementation
+- [VibeWeek: Quotas, Limits & Plan Enforcement](https://www.vibeweek.ai/grow/quotas-limits-plan-enforcement-chat) — limits

@@ -248,7 +248,7 @@ Pick when: <2 destinations; small team; not yet ready for CDP overhead.
 - **Replace event-schema discipline.** Garbage events in = garbage data out. CDP doesn''t fix bad tracking.
 - **Replace identity resolution at deep level.** CDPs help with identity merging; complex multi-touch attribution still needs separate work.
 - **Replace your data warehouse.** CDPs route events; warehouses store / model. Both needed at scale.
-- **Be GDPR-compliant by default.** You still need consent management (per [cookie-consent-chat](https://www.vibeweek.com/6-grow/cookie-consent-chat)). CDPs offer hooks; you implement.
+- **Be GDPR-compliant by default.** You still need consent management (per [cookie-consent-chat](https://www.vibeweek.ai/grow/cookie-consent-chat)). CDPs offer hooks; you implement.
 - **Replace data engineering.** Reverse ETL is great; modeling the audience query in SQL is your work.
 - **Be free at scale.** Most CDPs price by MTU / events; budgets matter.
 
@@ -307,7 +307,7 @@ For most readers building a SaaS in 2026:
 - **Enterprise**: mParticle / Tealium / Treasure Data.
 - **Just starting; <3 destinations**: skip CDP; use analytics tool directly.
 
-The hidden cost in CDPs isn''t the seat fee — it''s **schema drift across destinations**. Without discipline, the same event has different property names in Segment, Mixpanel, and HubSpot; reports across tools disagree; analysts waste time reconciling. The CDP solves the technical pipeline; the team has to solve the schema discipline. A tracking-plan document (per [analytics-providers](analytics.md)) shared across all destinations matters more than the CDP choice.
+The hidden cost in CDPs isn''t the seat fee — it''s **schema drift across destinations**. Without discipline, the same event has different property names in Segment, Mixpanel, and HubSpot; reports across tools disagree; analysts waste time reconciling. The CDP solves the technical pipeline; the team has to solve the schema discipline. A tracking-plan document (per [analytics-providers](/devops-and-tools/analytics)) shared across all destinations matters more than the CDP choice.
 
 ## See Also
 
@@ -320,11 +320,11 @@ The hidden cost in CDPs isn''t the seat fee — it''s **schema drift across dest
 - [Notification Providers](../backend-and-data/notification-providers.md) — destination type
 - [Survey & NPS Providers](../product-and-design/survey-nps-providers.md) — feedback data
 - [Product Analytics Providers](../devops-and-tools/product-analytics-providers.md) — overlap with PostHog
-- [VibeWeek: Activation Funnel](https://www.vibeweek.com/6-grow/activation-funnel-chat) — events power activation
-- [VibeWeek: Customer Health Scoring](https://www.vibeweek.com/6-grow/customer-health-scoring-chat) — CDP feeds health
-- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.com/6-grow/customer-analytics-dashboards-chat) — analytics layer
-- [VibeWeek: Cookie Consent](https://www.vibeweek.com/6-grow/cookie-consent-chat) — GDPR compliance for tracking
-- [LaunchWeek: Activation Metric Definition](https://www.launchweek.com/4-convert/activation-metric-definition) — what events to track
+- [VibeWeek: Activation Funnel](https://www.vibeweek.ai/grow/activation-funnel-chat) — events power activation
+- [VibeWeek: Customer Health Scoring](https://www.vibeweek.ai/grow/customer-health-scoring-chat) — CDP feeds health
+- [VibeWeek: Customer Analytics Dashboards](https://www.vibeweek.ai/grow/customer-analytics-dashboards-chat) — analytics layer
+- [VibeWeek: Cookie Consent](https://www.vibeweek.ai/grow/cookie-consent-chat) — GDPR compliance for tracking
+- [LaunchWeek: Activation Metric Definition](https://www.launchweek.ai/convert/activation-metric-definition) — what events to track
 
 ---
 

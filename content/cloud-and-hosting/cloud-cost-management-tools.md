@@ -295,10 +295,10 @@ The hidden cost in cloud cost management isn''t the seat fee — it''s **the tag
 - [LLM Observability Providers](../ai-development/llm-observability-providers.md) — LLM cost
 - [AI Agent Budgets & Cost Control](../ai-development/ai-agent-budgets-cost-control.md) — adjacent (AI cost)
 - [Claude Cost Optimization](../backend-and-data/claude-cost-optimization.md) — adjacent
-- [VibeWeek: Multi-Region Deployment](https://www.vibeweek.com/6-grow/multi-region-deployment-chat) — adjacent (multi-region cost)
-- [VibeWeek: Database Connection Pooling](https://www.vibeweek.com/6-grow/database-connection-pooling-chat) — adjacent
-- [VibeWeek: Caching Strategies](https://www.vibeweek.com/6-grow/caching-strategies-chat) — cost reduction
-- [VibeWeek: Performance Optimization](https://www.vibeweek.com/6-grow/performance-optimization-chat) — adjacent
+- [VibeWeek: Multi-Region Deployment](https://www.vibeweek.ai/grow/multi-region-deployment-chat) — adjacent (multi-region cost)
+- [VibeWeek: Database Connection Pooling](https://www.vibeweek.ai/grow/database-connection-pooling-chat) — adjacent
+- [VibeWeek: Caching Strategies](https://www.vibeweek.ai/grow/caching-strategies-chat) — cost reduction
+- [VibeWeek: Performance Optimization](https://www.vibeweek.ai/grow/performance-optimization-chat) — adjacent
 
 ---
 

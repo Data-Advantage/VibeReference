@@ -282,7 +282,7 @@ The second mistake: **launching community before audience exists**. Community ne
 - [Customer Support Tools](../product-and-design/customer-support-tools.md) — adjacent support channel
 - [Workspace Knowledge Base Tools](../product-and-design/workspace-knowledge-base-tools.md) — companion KB
 - [Survey & NPS Providers](../product-and-design/survey-nps-providers.md) — community sentiment
-- [LaunchWeek: Community Seeding](https://launchweek.dev/3-distribute/community-seeding) — building community
-- [LaunchWeek: Building in Public](https://launchweek.dev/3-distribute/building-in-public) — community-feeding pattern
-- [LaunchWeek: Conference & Event Marketing](https://launchweek.dev/3-distribute/conference-and-event-marketing) — events feeding community
-- [LaunchWeek: Customer Referral Program](https://launchweek.dev/3-distribute/customer-referral-program) — community referral mechanic
+- [LaunchWeek: Community Seeding](https://www.launchweek.ai/distribute/community-seeding) — building community
+- [LaunchWeek: Building in Public](https://www.launchweek.ai/distribute/building-in-public) — community-feeding pattern
+- [LaunchWeek: Conference & Event Marketing](https://www.launchweek.ai/distribute/conference-and-event-marketing) — events feeding community
+- [LaunchWeek: Customer Referral Program](https://www.launchweek.ai/distribute/customer-referral-program) — community referral mechanic

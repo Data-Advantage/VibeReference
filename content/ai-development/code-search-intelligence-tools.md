@@ -313,8 +313,8 @@ The third mistake: **rolling out without training**. Power features unused = was
 - [Internal Developer Platforms](../devops-and-tools/internal-developer-platforms.md) — IDP context
 - [Project Management Tools](../devops-and-tools/project-management-tools.md) — Linear / Jira
 - [Workspace Knowledge Base Tools](../product-and-design/workspace-knowledge-base-tools.md) — adjacent docs
-- [VibeWeek: Internal Admin Tools](https://vibeweek.dev/6-grow/internal-admin-tools-chat) — adjacent internal tools
-- [VibeWeek: Audit Logs](https://vibeweek.dev/6-grow/audit-logs-chat) — adjacent audit
-- [LaunchWeek: Documentation Strategy](https://launchweek.dev/2-content/documentation-strategy) — docs strategy
-- [LaunchWeek: Founder Hiring Playbook](https://launchweek.dev/4-convert/founder-hiring-playbook) — engineering hires
-- [LaunchWeek: Interview Loop Design](https://launchweek.dev/4-convert/interview-loop-design) — engineering interviews
+- [VibeWeek: Internal Admin Tools](https://www.vibeweek.ai/grow/internal-admin-tools-chat) — adjacent internal tools
+- [VibeWeek: Audit Logs](https://www.vibeweek.ai/grow/audit-logs-chat) — adjacent audit
+- [LaunchWeek: Documentation Strategy](https://www.launchweek.ai/content/documentation-strategy) — docs strategy
+- [LaunchWeek: Founder Hiring Playbook](https://www.launchweek.ai/convert/founder-hiring-playbook) — engineering hires
+- [LaunchWeek: Interview Loop Design](https://www.launchweek.ai/convert/interview-loop-design) — engineering interviews

@@ -529,4 +529,4 @@ The most common mistakes:
 - [CRM Providers](../marketing-and-seo/crm-providers.md)
 - [HubSpot](../marketing-and-seo/hubspot.md)
 - [Email Warmup & Cold Deliverability Tools](../marketing-and-seo/email-warmup-deliverability-tools.md)
-- [AI Product Strategy & Roadmap (LaunchWeek)](https://launchweek.dev/content/1-position/ai-product-strategy-roadmap.md)
+- [AI Product Strategy & Roadmap (LaunchWeek)](https://www.launchweek.ai/position/ai-product-strategy-roadmap)

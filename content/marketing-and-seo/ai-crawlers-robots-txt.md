@@ -201,7 +201,7 @@ Where `robots.txt` says *what AI cannot read*, [llms.txt](/marketing-and-seo/llm
 
 ### Firewall and Bot Management
 
-For bots that ignore `robots.txt` (looking at you, `Bytespider`), enforce at the network layer. Cloudflare, Vercel Firewall, and similar [bot detection providers](/marketing-and-seo/bot-detection-providers) ship managed rule sets that block known AI crawler IP ranges and challenge unverified user agents. This is the only reliable way to stop a determined non-compliant crawler.
+For bots that ignore `robots.txt` (looking at you, `Bytespider`), enforce at the network layer. Cloudflare, Vercel Firewall, and similar [bot detection providers](/devops-and-tools/bot-detection-providers) ship managed rule sets that block known AI crawler IP ranges and challenge unverified user agents. This is the only reliable way to stop a determined non-compliant crawler.
 
 ### IP Verification for Real Bots
 

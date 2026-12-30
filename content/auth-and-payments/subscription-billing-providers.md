@@ -271,7 +271,7 @@ Migrate when: you're spending >2 engineering weeks per quarter on billing code, 
 - **Replace your accounting system.** Billing engines produce invoices and revenue events. Your accounting system (QuickBooks, NetSuite, Xero) reconciles them. They're complementary.
 - **Replace your CRM.** Billing tracks customers; CRM tracks deals and prospects. See [CRM providers](../marketing-and-seo/crm-providers.md).
 - **Be a tax engine on their own.** Stripe Billing requires Stripe Tax (separate); Paddle / Lemon Squeezy bundle MoR tax compliance; Lago integrates with TaxJar / Avalara. None of them replace local tax advice.
-- **Solve "what should our pricing be?"** Billing implements pricing; it doesn't design it. See [pricing strategy](https://www.launchweek.com/1-position/pricing-strategy).
+- **Solve "what should our pricing be?"** Billing implements pricing; it doesn't design it. See [pricing strategy](https://www.launchweek.ai/position/pricing-strategy).
 - **Make migration painless.** Migrating subscription customers between billing engines is one of the highest-risk operations in any SaaS. Plan multi-month transitions; test extensively.
 
 ## Pragmatic Stack Patterns
@@ -336,11 +336,11 @@ The hidden cost in subscription billing isn't the per-transaction fee — it's *
 - [Stripe Usage-Based Billing](stripe-usage-based-billing.md) — Stripe's metering capabilities
 - [Polar](polar.md) — modern indie payments + billing
 - [Clerk Billing](clerk-billing.md) — bundled with Clerk auth
-- [Pricing Strategy](https://www.launchweek.com/1-position/pricing-strategy) — what your billing model should implement
-- [Self-Serve vs Sales-Led](https://www.launchweek.com/4-convert/self-serve-vs-sales-led) — motion drives billing complexity
-- [Free Trial vs Freemium](https://www.launchweek.com/1-position/free-trial-vs-freemium) — trial mechanics live in billing
+- [Pricing Strategy](https://www.launchweek.ai/position/pricing-strategy) — what your billing model should implement
+- [Self-Serve vs Sales-Led](https://www.launchweek.ai/convert/self-serve-vs-sales-led) — motion drives billing complexity
+- [Free Trial vs Freemium](https://www.launchweek.ai/position/free-trial-vs-freemium) — trial mechanics live in billing
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — billing data flows here for sales / support
-- [Refunds & Chargebacks](https://www.vibeweek.com/6-grow/refunds-chargebacks-chat) — companion product feature
+- [Refunds & Chargebacks](https://www.vibeweek.ai/grow/refunds-chargebacks-chat) — companion product feature
 
 ---
 

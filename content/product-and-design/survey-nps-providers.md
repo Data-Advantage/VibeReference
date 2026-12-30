@@ -270,7 +270,7 @@ Pick when: you're already on Pendo and want the bundled feedback layer.
 - **Tell you the action.** A 6.4 NPS doesn''t prescribe a fix; analyze open-text responses to find patterns.
 - **Replace product analytics.** Surveys ask what users say; analytics show what they do. Per [web-analytics-providers](../marketing-and-seo/web-analytics-providers.md).
 - **Be free of survey fatigue.** Over-surveying tanks response rates; one survey per quarter per cohort is the typical ceiling.
-- **Replace win-loss / churn interviews.** Cancel-flow surveys are a start, not a substitute. Per [Win/Loss Analysis](https://www.launchweek.com/4-convert/win-loss-analysis).
+- **Replace win-loss / churn interviews.** Cancel-flow surveys are a start, not a substitute. Per [Win/Loss Analysis](https://www.launchweek.ai/convert/win-loss-analysis).
 
 ## Pragmatic Stack Patterns
 
@@ -333,10 +333,10 @@ The hidden cost in surveys isn''t the seat fee — it''s **collecting feedback n
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — HubSpot bundles surveys
 - [Customer Support Tools](customer-support-tools.md) — Intercom / Zendesk bundle surveys
 - [Email Marketing Providers](../marketing-and-seo/email-marketing-providers.md) — survey sends often via email
-- [Win/Loss Analysis](https://www.launchweek.com/4-convert/win-loss-analysis) — qualitative complement
-- [Customer Discovery Interviews](https://www.launchweek.com/1-position/customer-discovery-interviews) — pre-product feedback
-- [Reduce Churn](https://www.launchweek.com/4-convert/reduce-churn) — surveys feed churn analysis
-- [Public Roadmap](https://www.launchweek.com/2-content/public-roadmap) — surveys feed roadmap signal
+- [Win/Loss Analysis](https://www.launchweek.ai/convert/win-loss-analysis) — qualitative complement
+- [Customer Discovery Interviews](https://www.launchweek.ai/position/customer-discovery-interviews) — pre-product feedback
+- [Reduce Churn](https://www.launchweek.ai/convert/reduce-churn) — surveys feed churn analysis
+- [Public Roadmap](https://www.launchweek.ai/content/public-roadmap) — surveys feed roadmap signal
 
 ---
 

@@ -295,7 +295,7 @@ The third mistake: **DIY tax filing to "save money"**. Penalties from late or mi
 - [Subscription Billing Providers](./subscription-billing-providers.md) — adjacent finance infrastructure
 - [Authentication](./authentication.md) — IT identity (Rippling overlaps)
 - [Project Management Tools](../devops-and-tools/project-management-tools.md) — ops adjacency
-- [LaunchWeek: First Hire Playbook](https://launchweek.dev/4-convert/first-hire-playbook) — when/how to make first hire
-- [LaunchWeek: Sales Compensation Plans](https://launchweek.dev/4-convert/sales-compensation-plans) — compensation pairs with payroll
-- [LaunchWeek: Strategic Partnership Negotiation](https://launchweek.dev/3-distribute/strategic-partnership-negotiation) — adjacent business ops
-- [VibeWeek: Settings & Account Management Pages](https://vibeweek.dev/6-grow/settings-account-management-pages-chat) — adjacent product context
+- [LaunchWeek: Founder Hiring Playbook](https://www.launchweek.ai/convert/founder-hiring-playbook): when and how to make your first hire
+- [LaunchWeek: Sales Compensation Plans](https://www.launchweek.ai/convert/sales-compensation-plans) — compensation pairs with payroll
+- [LaunchWeek: Strategic Partnership Negotiation](https://www.launchweek.ai/distribute/strategic-partnership-negotiation) — adjacent business ops
+- [VibeWeek: Settings & Account Management Pages](https://www.vibeweek.ai/grow/settings-account-pages-chat) — adjacent product context

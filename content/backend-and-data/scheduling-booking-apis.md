@@ -319,8 +319,8 @@ The third mistake: **ignoring no-show rates**. Add SMS reminders (most tools sup
 - [API Integration](./api-integration.md) — calendar API patterns
 - [CRM Providers](../marketing-and-seo/crm-providers.md) — booking → CRM
 - [Sales Engagement Platforms](../marketing-and-seo/sales-engagement-platforms.md) — embedded scheduling alternative
-- [VibeWeek: Onboarding Calls](https://vibeweek.dev/6-grow/onboarding-calls-chat) — uses scheduling tools
-- [VibeWeek: Customer Support](https://vibeweek.dev/6-grow/customer-support-chat) — support scheduling
-- [LaunchWeek: Sales Demo Calls](https://launchweek.dev/4-convert/sales-demo-calls) — demo booking flow
-- [LaunchWeek: Customer Discovery Interviews](https://launchweek.dev/1-position/customer-discovery-interviews) — interview scheduling
-- [LaunchWeek: Customer Advisory Board](https://launchweek.dev/4-convert/customer-advisory-board) — CAB scheduling
+- [VibeWeek: Onboarding Calls](https://www.vibeweek.ai/grow/onboarding-calls-chat) — uses scheduling tools
+- [VibeWeek: Customer Support](https://www.vibeweek.ai/grow/customer-support-chat) — support scheduling
+- [LaunchWeek: Sales Demo Calls](https://www.launchweek.ai/convert/sales-demo-calls) — demo booking flow
+- [LaunchWeek: Customer Discovery Interviews](https://www.launchweek.ai/position/customer-discovery-interviews) — interview scheduling
+- [LaunchWeek: Customer Advisory Board](https://www.launchweek.ai/convert/customer-advisory-board) — CAB scheduling

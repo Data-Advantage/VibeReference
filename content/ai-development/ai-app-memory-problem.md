@@ -166,11 +166,11 @@ If you answered "daily users, mostly preferences and history, data control matte
 
 ---
 
-**This is Article 1 of 5 in the "Make Your AI App Remember" series.**
+## Go Deeper
 
-- **Article 2**: [Conversation Replay Done Right](/ai-development/ai-app-memory-conversation-replay) — when to use context buffers and how to summarize without losing signal
-- **Article 3**: [Managed Memory Services Compared](/ai-development/ai-app-memory-managed-services) — Mem0 vs Zep vs Letta for production apps
-- **Article 4**: [Building a Knowledge Graph for Your AI App](/ai-development/ai-app-memory-knowledge-graph) — Graphiti, Neo4j, and temporal memory
-- **Article 5**: [DIY Memory with pgvector and Supabase](/ai-development/ai-app-memory-pgvector) — full implementation walkthrough
+- [AI Memory Architecture Decision Framework](/ai-development/ai-memory-architecture-decision-framework): how to choose between replaying history, retrieval and managed memory
+- [Mem0 Memory Integration](/ai-development/mem0-memory-integration): a managed memory service
+- [Zep Temporal Memory](/ai-development/zep-temporal-memory): memory that tracks how facts change over time
+- [DIY AI Memory with pgvector and Convex](/ai-development/diy-ai-memory-pgvector-convex): build it yourself
 
 Related: [AI Agent Memory Systems](/ai-development/ai-agent-memory-systems) · [Vector Databases](/backend-and-data/vector-databases) · [Building AI-Powered Features](/guides/building-ai-powered-features)

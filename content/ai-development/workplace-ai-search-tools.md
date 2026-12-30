@@ -186,7 +186,7 @@ Engineering-focused AI for documentation. Inkeep is purpose-built for "AI search
 - Citations to source docs.
 - Fast iteration on docs improvements.
 - Reasonable pricing for SMB.
-- Pairs with [In-Product Help Center](../../VibeWeek/6-grow/in-product-help-center-knowledge-base-chat.md) implementations.
+- Pairs with [In-Product Help Center](https://www.vibeweek.ai/grow/in-product-help-center-knowledge-base-chat) implementations.
 
 **Weaknesses:**
 - Narrower than Glean (technical docs primary use case).
@@ -481,12 +481,12 @@ The third mistake: skipping permissions enforcement. Workplace AI must respect e
 - [AI Customer Support Agents](./ai-customer-support-agents) — sister category (customer-facing AI)
 - [AI Agent Frameworks](./ai-agent-frameworks) — adjacent (build your own)
 - [AI SDK](./ai-sdk) — adjacent for app-side AI
-- [In-Product AI Agent Implementation (VibeWeek)](../../VibeWeek/6-grow/in-product-ai-agent-implementation-chat.md) — adjacent (customer-facing agents)
-- [In-Product Help Center & Knowledge Base (VibeWeek)](../../VibeWeek/6-grow/in-product-help-center-knowledge-base-chat.md) — adjacent (customer-facing version of similar pattern)
+- [In-Product AI Agent Implementation (VibeWeek)](https://www.vibeweek.ai/grow/in-product-ai-agent-implementation-chat) — adjacent (customer-facing agents)
+- [In-Product Help Center & Knowledge Base (VibeWeek)](https://www.vibeweek.ai/grow/in-product-help-center-knowledge-base-chat) — adjacent (customer-facing version of similar pattern)
 - [Claude API Integration](./claude-api-integration) — building blocks
 - [OpenAI Responses](./openai-responses) — building blocks
 - [MCP / Model Context Protocol](./mcp-model-context-protocol) — adjacent connector standard
-- [RAG Implementation (VibeWeek)](../../VibeWeek/6-grow/rag-implementation-chat.md) — building blocks
+- [RAG Implementation (VibeWeek)](https://www.vibeweek.ai/grow/rag-implementation-chat) — building blocks
 - [Vector Database Providers](../backend-and-data/vector-database-providers) — depended-upon infra
 - [ML Inference & GPU Hosting Platforms](../cloud-and-hosting/ml-inference-gpu-platforms) — adjacent infra
 - [Project Management Tools](../devops-and-tools/project-management-tools) — adjacent (where some knowledge lives)

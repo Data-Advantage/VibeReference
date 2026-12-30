@@ -276,7 +276,7 @@ Pick when: extreme cost control; engineering team enjoys hand-rolling.
 
 ## What Marketing Site Builders Won''t Do
 
-- **Replace SEO discipline.** Tools enable; you do the keywords / content / link-building (per [seo-link-building](https://www.launchweek.com/3-distribute/seo-link-building)).
+- **Replace SEO discipline.** Tools enable; you do the keywords / content / link-building (per [seo-link-building](https://www.launchweek.ai/distribute/seo-link-building)).
 - **Replace design judgment.** Templates are starting points; brand differentiation is your job.
 - **Be free at scale.** Per-site or per-bandwidth pricing climbs.
 - **Replace your CMS strategy.** Marketing site CMS for landing pages; product docs need separate (per [docs-site-builders](docs-site-builders.md)); blog might bridge.
@@ -354,11 +354,11 @@ The hidden cost in marketing-site builders isn''t the seat fee — it''s **itera
 - [DNS Providers](../cloud-and-hosting/dns-providers.md) — DNS
 - [Web Analytics Providers](../marketing-and-seo/web-analytics-providers.md) — analytics on site
 - [Email Marketing Providers](../marketing-and-seo/email-marketing-providers.md) — email capture integration
-- [LaunchWeek: SEO Strategy](https://www.launchweek.com/2-content/seo-strategy) — SEO foundation
-- [LaunchWeek: SEO Link Building](https://www.launchweek.com/3-distribute/seo-link-building) — link building
-- [LaunchWeek: Landing Page Copy](https://www.launchweek.com/1-position/landing-page-copy) — copywriting
-- [LaunchWeek: Pricing Page](https://www.launchweek.com/4-convert/pricing-page) — pricing-page design
-- [LaunchWeek: Comparison Pages](https://www.launchweek.com/4-convert/comparison-pages) — comparison-page strategy
+- [LaunchWeek: SEO Strategy](https://www.launchweek.ai/content/seo-strategy) — SEO foundation
+- [LaunchWeek: SEO Link Building](https://www.launchweek.ai/distribute/seo-link-building) — link building
+- [LaunchWeek: Landing Page Copy](https://www.launchweek.ai/position/landing-page-copy) — copywriting
+- [LaunchWeek: Pricing Page](https://www.launchweek.ai/convert/pricing-page) — pricing-page design
+- [LaunchWeek: Comparison Pages](https://www.launchweek.ai/convert/comparison-pages) — comparison-page strategy
 
 ---
 

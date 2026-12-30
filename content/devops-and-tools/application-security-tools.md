@@ -373,11 +373,11 @@ The hidden cost in AppSec tools isn''t the seat fee — it''s **alert fatigue.**
 - [Should You Commit SECURITY.md?](./should-you-commit-security-md) — how to receive and disclose vulnerability reports
 - [Error Monitoring Providers](error-monitoring-providers.md) — runtime errors complement
 - [Observability Providers](observability-providers.md) — runtime observability
-- [Authentication Providers](../auth-and-payments/authentication-providers.md) — auth security
+- [Authentication Providers](../auth-and-payments/auth-providers.md) — auth security
 - [Security](../auth-and-payments/security.md) — security fundamentals
-- [VibeWeek: Incident Response](https://www.vibeweek.com/6-grow/incident-response-chat) — when AppSec finds a real issue
-- [VibeWeek: Audit Logs](https://www.vibeweek.com/6-grow/audit-logs-chat) — security investigation trail
-- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.com/4-convert/trust-center-security-page) — procurement asks about AppSec
+- [VibeWeek: Incident Response](https://www.vibeweek.ai/grow/incident-response-chat) — when AppSec finds a real issue
+- [VibeWeek: Audit Logs](https://www.vibeweek.ai/grow/audit-logs-chat) — security investigation trail
+- [LaunchWeek: Trust Center & Security Page](https://www.launchweek.ai/convert/trust-center-security-page) — procurement asks about AppSec
 
 ---
 

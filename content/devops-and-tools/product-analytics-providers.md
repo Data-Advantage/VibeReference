@@ -67,7 +67,7 @@ Right tools:
 - **LaunchDarkly** — enterprise
 - **GrowthBook** — open-source experimentation
 
-Per [A/B Testing](../../../VibeWeek/6-grow/ab-testing-chat.md), most indie SaaS get all of this from PostHog. Statsig becomes valuable when experimentation is genuinely the team's primary practice.
+Per [A/B Testing](https://www.vibeweek.ai/grow/ab-testing-chat), most indie SaaS get all of this from PostHog. Statsig becomes valuable when experimentation is genuinely the team's primary practice.
 
 ### Customer journey analytics
 Stitch identity across anonymous → signed-up → paying → expansion. The "from first visit to revenue" view.
@@ -211,7 +211,7 @@ Pick when: you have a dedicated customer-success team and a complex product onbo
 
 - **Defining what to measure.** Tools track events; you decide which events matter. Bad event taxonomy with great tooling produces garbage in, garbage out. Define your activation event, retention event, and conversion event before you instrument.
 - **Identity unification.** Anonymous user → email signup → paid customer → enterprise account. Stitching identities across these stages is the hardest analytics problem; every tool half-solves it. Manual hygiene matters.
-- **Acting on data.** Most teams build dashboards, look at them once, and never act. Analytics that don't change behavior are decoration. Build the cadence of weekly review and quarterly retro per [A/B Testing](../../../VibeWeek/6-grow/ab-testing-chat.md).
+- **Acting on data.** Most teams build dashboards, look at them once, and never act. Analytics that don't change behavior are decoration. Build the cadence of weekly review and quarterly retro per [A/B Testing](https://www.vibeweek.ai/grow/ab-testing-chat).
 - **Privacy compliance.** GDPR, CCPA, India DPDP, etc. The tool gives you knobs; you configure them correctly. Default settings are not GDPR-safe in most cases.
 - **The bus-factor problem.** If only one person on the team understands the analytics tool, knowledge dies when they leave. Document the event taxonomy and the dashboard catalog.
 - **Cost predictability.** Per-event pricing means a viral spike or instrumentation bug can multiply your bill 10x in a week. Set hard caps where possible; alert on spend.
@@ -272,13 +272,13 @@ The hidden cost in analytics is the *team's* time defining and maintaining event
 ## See Also
 
 - [Analytics](analytics.md) — generic concepts overview (this guide is the opinionated provider comparison)
-- [PostHog Setup](../../../VibeWeek/6-grow/posthog-setup-chat.md) — companion implementation guide for the default choice
+- [PostHog Setup](https://www.vibeweek.ai/grow/posthog-setup-chat) — companion implementation guide for the default choice
 - [Vercel Analytics](../cloud-and-hosting/vercel-analytics.md) — Vercel-native web traffic deep-dive
 - [Observability Providers](observability-providers.md) — companion comparison for app/error/log monitoring
-- [A/B Testing](../../../VibeWeek/6-grow/ab-testing-chat.md) — uses analytics + flags + experimentation
-- [Activation Funnel](../../../VibeWeek/6-grow/activation-funnel-chat.md) — the analytics-driven activation diagnosis
-- [Reduce Churn](../../../VibeWeek/6-grow/reduce-churn-chat.md) — analytics-driven churn risk model
-- [Trial-to-Paid Conversion](../../../VibeWeek/6-grow/trial-to-paid-chat.md) — funnel that depends on analytics instrumentation
+- [A/B Testing](https://www.vibeweek.ai/grow/ab-testing-chat) — uses analytics + flags + experimentation
+- [Activation Funnel](https://www.vibeweek.ai/grow/activation-funnel-chat) — the analytics-driven activation diagnosis
+- [Reduce Churn](https://www.vibeweek.ai/grow/reduce-churn-chat) — analytics-driven churn risk model
+- [Trial-to-Paid Conversion](https://www.vibeweek.ai/grow/trial-to-paid-chat) — funnel that depends on analytics instrumentation
 
 ---
 
