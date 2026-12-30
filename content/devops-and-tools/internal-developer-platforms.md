@@ -1,6 +1,6 @@
 # Internal Developer Platforms (IDPs): Backstage, Port, Cortex, OpsLevel, Roadie, Humanitec, Mia-Platform
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're a B2B SaaS at $20M+ ARR with 30+ engineers, you've started feeling the pain — services proliferate, ownership is unclear, deploy paths fragment, new engineers take weeks to ship their first PR. The naive answer: more docs in Notion. The structured answer: an Internal Developer Platform (IDP) — Backstage, Port, Cortex, OpsLevel — that catalogs services + ownership, scaffolds new ones, embeds standards, surfaces dashboards, runs self-serve actions. IDPs scale engineering productivity at the layer where Slack-and-docs stops working. The right pick depends on whether you want OSS (Backstage) vs managed (Port / Cortex / OpsLevel) and what depth of platform you need.
 

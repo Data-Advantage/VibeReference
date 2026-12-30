@@ -1,6 +1,6 @@
 # AI Sales Agents & SDR Automation: 11x.ai, Artisan AI, regie.ai, Outreach AI, Apollo AI, Lyzr, Clay AI Personalization, Salesforce Agentforce
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're running B2B sales in 2026 and not at least evaluating AI sales agents, you're behind. The category exploded in 2024-2026 — venture capital poured billions into "AI SDR" startups that promise to replace or augment the SDR function with autonomous agents that prospect, research, write personalized outreach, follow up, and book meetings — without humans in the daily loop. Some are real productivity multipliers; others are spam-machines wearing AI clothes. Picking right means understanding what the agent ACTUALLY does (research-only? sequencing? booking?), how it integrates (your CRM + email infra + sequences), and the operational tradeoffs (autonomy vs control; volume vs deliverability; brand voice).
 

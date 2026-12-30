@@ -1,6 +1,6 @@
 # Database Providers: Supabase, Neon, PlanetScale, Turso, Convex, Crunchy Bridge, Cloudflare D1
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and trying to pick where your data lives, this is the consolidated decision guide. The OLTP database is a 5–10 year commitment. Pick wrong and you're either fighting your provider monthly or rewriting at year 2. Pick right and the database fades into the background.
 
@@ -323,4 +323,4 @@ Most importantly: **stop comparing and start shipping.** The database choice for
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

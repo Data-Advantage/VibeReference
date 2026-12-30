@@ -1,6 +1,6 @@
 # Carbon Accounting & ESG Reporting Software: Watershed, Persefoni, Plan A, Sweep, Greenly, Normative, Sustain.Life, EcoVadis, Workiva
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're a B2B SaaS in 2026 — or any company with $50M+ revenue or EU operations — you're being asked about your carbon footprint + ESG data. SEC climate-disclosure rules (March 2024 final rule), EU CSRD (Corporate Sustainability Reporting Directive — applying to ~50K EU-active companies by 2026), California SB 253 + 261 (large companies in CA), and customer / investor pressure all converge on: measure your emissions, report sustainability data, build credible ESG narrative. Carbon accounting + ESG reporting software helps you do this without hiring a 20-person sustainability team.
 

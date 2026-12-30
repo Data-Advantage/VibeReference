@@ -5,6 +5,7 @@
 
 export const SITE_URL = "https://www.vibereference.com";
 export const SITE_NAME = "VibeReference";
+export const SITE_TITLE = "VibeReference: choose your AI coding workflow and tools";
 export const SITE_TAGLINE = "Choose the right way to build with AI, then the right tools.";
 export const SITE_DESCRIPTION =
   "A free reference for solo founders who build with AI. Compare AI coding workflows and tools by the trade-offs that matter, then pick your stack.";

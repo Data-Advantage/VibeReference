@@ -1,6 +1,6 @@
 # Testing Frameworks: Vitest, Jest, Playwright, Cypress, Bun Test, Mocha, Storybook Test
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick which testing tools to invest in, this is the consolidated comparison. Most indie SaaS over-invest in unit tests for code that doesn't matter and under-invest in integration / E2E tests for the flows that actually break. Pick the right shape and the test suite becomes a productivity asset; pick wrong and it becomes a maintenance burden the team avoids.
 
@@ -272,4 +272,4 @@ The hidden cost in testing isn't the framework; it's **flaky tests + slow feedba
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

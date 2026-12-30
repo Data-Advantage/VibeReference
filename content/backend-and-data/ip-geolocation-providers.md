@@ -1,6 +1,6 @@
 # IP Geolocation Providers: MaxMind, ipinfo, IPGeolocation, ipapi, AbstractAPI, ipdata, IP2Location, ipify
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're shipping a SaaS in 2026, you'll eventually need to know where users are coming from — for fraud detection (login from new country), regional pricing, GDPR/data-residency gates, currency / language defaults, compliance (sanctions screening), or just "show users a localized homepage." IP geolocation is how you turn an IP address into city / country / region / ASN / proxy-detection signals. Most indie SaaS reaches for free MaxMind GeoLite2 (offline DB; OK quality), then realizes accuracy on city-level + proxy detection matter and upgrades to a paid API. The right pick depends on whether you need offline DB (privacy/cost; MaxMind / IP2Location), real-time API (most cases; ipinfo / IPGeolocation / ipapi), or specialized fraud signals (proxy / VPN / Tor detection — which not all providers do well).
 

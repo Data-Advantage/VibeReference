@@ -1,6 +1,6 @@
 # Conversation Intelligence & Meeting Recording Platforms: Gong, Chorus, Avoma, Fathom, Otter, Fireflies, Granola, Read, Clari Copilot
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're running a B2B sales motion in 2026, you're recording meetings — sales discovery calls, demos, customer success QBRs, internal sync. The recordings drive coaching, deal forecasting, customer-feedback synthesis, post-call note generation, and CRM auto-fill. The category split that matters in 2026: **enterprise revenue intelligence** (Gong, Chorus, Clari Copilot — full sales coaching + deal-risk + analytics), **mid-market conversation intelligence** (Avoma — sales + CS focus at lower price), **AI meeting note-takers** (Otter, Fireflies, Fathom — broader meeting capture, not sales-specific), and **modern AI-first** (Granola, Read, Krisp Notes — designed for the AI-meetings-everywhere era).
 

@@ -1,6 +1,6 @@
 # SEO Content Optimization Tools: Clearscope, Surfer, MarketMuse, Frase, NeuronWriter, Page Optimizer Pro, SE Ranking, Outranking, AlsoAsked
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're producing content for SEO in 2026 and your blog posts aren't ranking despite "good writing," this is the consolidated comparison of content optimization tools. SEO content tools are the layer between your content team and Google's ranking algorithm — they analyze top-ranking pages for a target keyword, extract the topical structure, identify entities and questions Google associates with the topic, and score your draft against the patterns that rank. Without one, your content team is guessing what Google wants. With one, every article ships with a 70-90% optimization score and a 3-5x higher chance of ranking.
 

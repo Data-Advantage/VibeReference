@@ -1,6 +1,6 @@
 # Podcast Hosting Platforms: Buzzsprout, Transistor, Captivate, Spotify for Podcasters, Acast, Simplecast, RSS.com, Castos
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're a founder, marketer, or content team starting a podcast in 2026 — for thought leadership, founder brand, customer interviews, employer brand, recruiting, or as a top-of-funnel marketing channel — this is the consolidated hosting platform comparison. Podcast "hosting" means: storing your MP3 files, generating an RSS feed, distributing to Apple/Spotify/YouTube/etc., handling analytics, and (sometimes) monetization. Skipping this decision and uploading to YouTube alone leaves 60% of your potential audience inaccessible. Picking wrong (Anchor / Spotify for Podcasters when you'll grow past their analytics ceiling, Libsyn when you wanted a modern UI, Buzzsprout when you need network monetization) wastes 6-12 months of growth before you migrate. The right pick depends on your stage (hobby, brand-building, monetizing, network) and your distribution priorities.
 

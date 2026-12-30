@@ -1,6 +1,6 @@
 # Form Builders and Survey Tools: Tally, Typeform, Formspree, Google Forms, Jotform, Fillout
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)
 
 If you're building a SaaS in 2026 and need to collect form / survey input from customers — waitlist signups, contact forms, feature requests, NPS surveys, customer interviews — this is the consolidated comparison. Building forms from scratch in your framework is sometimes right; using a hosted tool is often faster. Pick deliberately.
 
@@ -259,4 +259,4 @@ The hidden cost in form tools isn't the subscription — it's the friction of fr
 
 ---
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)

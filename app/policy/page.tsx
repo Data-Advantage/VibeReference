@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import LegalPage from "@/components/LegalPage";
+import { shareMetadata } from "@/lib/metadata";
 import { OPERATOR } from "@/lib/site";
 
+const TITLE = "Privacy policy";
+const DESCRIPTION =
+  "How VibeReference handles your data, in plain words. No accounts, no forms, no cookies for tracking. Only anonymous page-view counts.";
+
 export const metadata: Metadata = {
-  title: "Privacy policy",
-  description:
-    "How VibeReference handles your data, in plain words. No accounts, no forms, no cookies for tracking. Only anonymous page-view counts.",
-  alternates: { canonical: "/policy" },
+  title: TITLE,
+  description: DESCRIPTION,
+  ...shareMetadata({ title: `${TITLE} | VibeReference`, description: DESCRIPTION, path: "/policy" }),
 };
 
 export default function PolicyPage() {

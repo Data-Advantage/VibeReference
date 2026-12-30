@@ -1,6 +1,6 @@
 # Project Management Tools: Linear, Notion, GitHub Projects, ClickUp, Asana, Jira, Height, Trello
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick where engineering tickets, customer requests, and roadmap items live, this is the consolidated comparison. The wrong tool fragments your team's attention; the right one fades into the background. Most indie SaaS over-engineer this — picking enterprise PM tooling when a simple list works — or under-engineer it, scattering work across Slack messages, Notion docs, and a back-of-the-envelope todo file.
 
@@ -270,4 +270,4 @@ The hidden cost in PM tools isn't the subscription; it's the team's behavior fri
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

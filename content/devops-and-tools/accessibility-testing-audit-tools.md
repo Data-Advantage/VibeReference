@@ -1,6 +1,6 @@
 # Accessibility Testing & Audit Tools: axe DevTools, WAVE, Pa11y, Lighthouse, AccessiBe, UserWay, Stark, Storybook a11y
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a B2B SaaS in 2026, accessibility (a11y) compliance is no longer optional. ADA / WCAG 2.2 / Section 508 / European Accessibility Act (EAA effective 2026) all require WCAG-conformant UIs. The naive approach: install Lighthouse + run once + ship. The structured approach: layer automated testing (axe / Pa11y in CI) + manual review (axe DevTools, Stark) + screen-reader testing (VoiceOver / NVDA / JAWS) + audit by accessibility consultant. Automated tools catch ~30-50% of issues; the rest require human review. The right pick depends on whether you need developer tools (axe / Pa11y / Storybook a11y), design-time review (Stark for Figma), CI integration (Pa11y / axe-core), or compliance audit (consulting firms).
 

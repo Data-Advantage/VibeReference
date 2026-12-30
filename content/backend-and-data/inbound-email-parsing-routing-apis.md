@@ -1,6 +1,6 @@
 # Inbound Email Parsing & Routing APIs: Mailgun Routes, SendGrid Inbound Parse, Postmark Inbound, CloudMailin, AWS SES Inbound, Mailpit
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If your SaaS needs to **receive emails** programmatically — turning incoming emails into structured webhook calls your app can process — you need an inbound email parsing service. Use cases: support ticket ingestion (customer emails support@yourapp.com → ticket created); reply-to-email features (user replies to your notification → comment added); email-based workflows (email an attachment to a unique address → file uploaded); AI agents that read user email; bookkeeping (forward receipts to magic address → expense logged); CRM email capture; email-to-Slack / email-to-task automation.
 

@@ -1,6 +1,6 @@
 # Mobile App Development Frameworks: React Native, Flutter, Expo, Capacitor, Ionic, Kotlin Multiplatform
 
-[⬅️ Frontend Overview](../frontend/)
+[⬅️ Frontend Overview](../frontend)
 
 If you're building a mobile app in 2026 and trying to pick a cross-platform framework, this is the consolidated comparison. The category settled around four real options after years of churn — **React Native** (with **Expo**), **Flutter**, **Capacitor/Ionic**, and **Kotlin Multiplatform** — plus the always-available native option (SwiftUI for iOS, Jetpack Compose for Android). Most teams pick by what their existing engineers know rather than by app needs, which is sometimes right (developer velocity matters) and sometimes wrong (when your app pushes the framework's limits, the wrong choice costs months).
 

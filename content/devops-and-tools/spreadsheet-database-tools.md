@@ -1,6 +1,6 @@
 # Spreadsheet-Database Tools: Airtable, Smartsheet, Notion Databases, Coda, ClickUp, Google Sheets, Microsoft Excel
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're running a B2B SaaS in 2026, you'll need a flexible tool that's "more than a spreadsheet, less than a database" for things like CRM lite, content calendars, OKR tracking, applicant tracking, partner registries, or "we need a place to put structured data nobody wants to build a custom app for." The naive approach: Google Sheets for everything. The structured approach: pick a spreadsheet-database hybrid (Airtable / Notion / Coda / Smartsheet) when you need relational data + views + automations, and stick with Google Sheets / Excel when you need raw spreadsheet flexibility. The right pick depends on whether you want database power (Airtable), document-database hybrid (Notion / Coda), or pure spreadsheet (Sheets / Excel).
 

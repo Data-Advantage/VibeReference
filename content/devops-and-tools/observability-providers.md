@@ -1,6 +1,6 @@
 # Observability Providers: Sentry, Datadog, New Relic, Axiom, Better Stack, Honeycomb, Grafana Cloud
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're shipping a SaaS in 2026 and trying to figure out where to send your errors, logs, traces, and uptime checks, this is the consolidated comparison. Pick wrong and you either bleed money to Datadog or fly blind on the day a customer pages you. Pick right and the system fades into the background and shows up only when you need it.
 
@@ -192,4 +192,4 @@ The hidden cost in observability is *learning to use the tool* and *operating th
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

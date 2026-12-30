@@ -1,6 +1,6 @@
 # Cookie Consent & Privacy Compliance Tools: OneTrust, Cookiebot, Termly, Iubenda, Osano, Klaro, Didomi, Vercel BotID
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're building a SaaS in 2026 and selling to EU / UK / California / Brazil customers, cookie consent and privacy compliance aren't optional — and the bar keeps rising. Most founders default to "we'll add a cookie banner before launch" then six months in discover their banner doesn't actually block tracking before consent (consent is still pre-given), they're being scraped by an EU regulator's automated checker, and a customer just sent a GDPR data-access request the team can't fulfill in 30 days. Privacy compliance is the line item that's invisible until a regulator letter arrives.
 
@@ -322,4 +322,4 @@ The hidden cost in privacy tools isn''t the seat fee — it''s **the implementat
 
 ---
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)

@@ -1,6 +1,6 @@
 # Synthetic Data Generation Platforms: Tonic, Mostly AI, Gretel, Hazy, Snaplet, Synthesized, K2View, MDClone
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you need realistic-but-fake data — for testing, demos, ML training, dev environments, regulatory compliance, or sharing data without exposing PII — synthetic data generation platforms are the category. Distinct from [mock data generators](../devops-and-tools/api-mocking-mock-data-platforms.md) (which produce random values via Faker etc.) and from [AI data annotation](../ai-development/ai-data-annotation-labeling-platforms.md) (which labels existing data). Synthetic data tools produce **statistically-realistic data that preserves relationships + distributions of real data without exposing the real data itself**.
 

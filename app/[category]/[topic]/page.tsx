@@ -9,6 +9,7 @@ import {
   CATEGORIES,
 } from "@/lib/directory";
 import MarkdownContent from "@/components/MarkdownContent";
+import { shareMetadata } from "@/lib/metadata";
 import { OPERATOR, SITE_NAME, SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 
@@ -29,22 +30,17 @@ export async function generateMetadata({
   const topic = getTopic(category, topicSlug);
   if (!topic) return {};
   const cat = getCategory(category);
+  const description =
+    topic.description || `Learn about ${topic.title} in the VibeReference directory.`;
   return {
     title: topic.title,
-    description: topic.description || `Learn about ${topic.title} in the VibeReference directory.`,
-    openGraph: {
+    description,
+    ...shareMetadata({
       title: `${topic.title} — VibeReference`,
-      description: topic.description,
+      description,
+      path: `/${category}/${topicSlug}`,
       type: "article",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${topic.title} — VibeReference`,
-      description: topic.description,
-    },
-    alternates: {
-      canonical: `/${category}/${topicSlug}`,
-    },
+    }),
     other: {
       "article:section": cat?.label || category,
     },

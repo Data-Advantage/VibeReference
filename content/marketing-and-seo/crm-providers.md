@@ -1,6 +1,6 @@
 # CRM Providers: HubSpot, Pipedrive, Attio, Folk, Close, Salesforce Starter, Zoho, Copper, monday CRM, Capsule
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're building a SaaS in 2026 and trying to pick a CRM, this is the consolidated comparison. CRMs are the line item that looks free until your team starts logging deals in Notion, Linear, and a private Slack channel — at which point you have three "sources of truth" and revenue forecasting becomes archaeology. Most indie founders over-invest in HubSpot too early ("the free tier sells the paid tier"), or pick Salesforce because their last company used it and watch the bill compound. Pick the right shape and the CRM is invisible plumbing; pick wrong and the team avoids it, the data rots, and you're flying blind on pipeline.
 
@@ -335,4 +335,4 @@ The hidden cost in a CRM isn't the seat fee — it's **bad data**. A team that d
 
 ---
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)

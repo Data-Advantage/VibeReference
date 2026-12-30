@@ -1,6 +1,6 @@
 # Print-on-Demand Platforms: Printful, Printify, Gelato, Spreadshop, Teelaunch, Gooten, Apliiq, Customily
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're shipping merch, branded products, or a one-off product line in 2026 without holding inventory, you need a print-on-demand (POD) platform. The model: you upload designs; customer orders via your storefront; POD provider prints + ships from their network of facilities; you keep the margin. POD removes inventory + warehousing costs, lets you offer hundreds of SKU variations (apparel sizes, colors, designs) without preordering, and integrates with most e-commerce platforms (Shopify, WooCommerce, Etsy, eBay).
 

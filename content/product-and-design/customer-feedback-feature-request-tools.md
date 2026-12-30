@@ -1,6 +1,6 @@
 # Customer Feedback & Feature Request Tools: Canny, ProductBoard, UserVoice, Aha!, Sleekplan, Featurebase, Productlane
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're shipping a SaaS in 2026 and customers can't easily request features or vote on existing requests, you're missing the most-direct product-feedback signal. The naive approach: customers email support; founder reads; promises feature; forgets; repeats. The structured approach: a feature-request tool (Canny / ProductBoard / Productlane / Featurebase) that lets customers submit + vote + see roadmap status. Most B2B SaaS adopts this around $500K-$2M ARR. The right pick depends on whether you want lightweight customer-facing portal (Canny / Featurebase / Sleekplan) or full product-management platform with prioritization (ProductBoard / Aha!).
 

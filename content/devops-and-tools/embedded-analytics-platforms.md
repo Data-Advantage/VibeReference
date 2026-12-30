@@ -1,6 +1,6 @@
 # Embedded Analytics Platforms: Cube, Sigma, Looker Embedded, Mode Embedded, Metabase Embedded, Explo, Sigma Embedded, Reveal, Domo Everywhere
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're a B2B SaaS in 2026 and customers are asking for "an analytics dashboard" inside your product, this is the consolidated comparison. **Embedded analytics is NOT the same as BI** ([BI / Analytics Tools](./bi-analytics-tools)). BI tools are for YOUR team to analyze YOUR data internally; embedded analytics are for YOUR CUSTOMERS to analyze THEIR data inside YOUR product. Different problem, different vendors, different pricing model. Skipping this distinction is the most common mistake — teams try to use Looker (a BI tool) as their customer-facing analytics, hit licensing + multi-tenancy issues, and migrate six months later.
 

@@ -1,6 +1,6 @@
 # AI Writing & Copy Tools: Jasper, Copy.ai, Writer, Anyword, GrammarlyGO, ChatGPT, Claude, Lex, Sudowrite, Hemingway, ProWritingAid
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're a marketer, content creator, or founder writing in 2026, you're using AI for at least some part of your writing process. Question is which tool — and how to integrate AI without losing voice or producing forgettable Generic-AI-Voice content. The 2026 landscape sorts into: full-stack marketing-AI platforms (Jasper / Copy.ai / Writer), prompt-driven LLMs (ChatGPT / Claude), creator-focused (Lex / Sudowrite), grammar / editing (Grammarly / ProWritingAid / Hemingway), and SEO-aligned (Anyword / Surfer AI). Picking right depends on your role + content volume + voice-preservation needs.
 

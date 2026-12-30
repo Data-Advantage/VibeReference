@@ -1,6 +1,6 @@
 # AI Data Annotation & Labeling Platforms: Scale AI, Labelbox, SuperAnnotate, Snorkel, Roboflow, Surge AI, Toloka, Lilt, Argilla
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're building an ML model that goes beyond off-the-shelf LLM API calls in 2026 — fine-tuning, custom classification, computer vision, RLHF/preference data, named-entity recognition, custom domain models — you eventually need labeled training data. The "fine-tune-an-LLM" workflow has merged with the older "annotate-and-train" world. The category split that matters: **enterprise full-stack** (Scale AI / Labelbox dominate; broad data types + workforce + tooling), **modern self-serve** (SuperAnnotate / Roboflow / V7 — better UX; project-based pricing), **specialized** (Snorkel for weak supervision + programmatic labeling; Surge AI for human RLHF + LLM eval; Argilla for OSS LLM dataset curation), **crowd marketplaces** (Toloka / Mechanical Turk — cheap workforce; quality variable), and **DIY** (Label Studio OSS; in-house labelers; LLM-as-labeler).
 

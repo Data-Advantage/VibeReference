@@ -1,6 +1,6 @@
 # Accounting & Bookkeeping Software: QuickBooks, Xero, FreshBooks, Wave, Sage, Zoho Books, Bench, Pilot
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're running a SaaS in 2026, you'll need accounting software for: bookkeeping (transactions categorized + reconciled), tax-prep (annual filings), financial reports (P&L; balance sheet; cash flow), and revenue recognition (especially for subscription-SaaS with deferred revenue). Most indie founders default-buy QuickBooks Online (the US small-business standard) — sometimes the right answer; sometimes overkill. The right pick depends on country (US: QuickBooks vs Xero; UK / Australia: Xero vs Sage; Canada: QuickBooks vs FreshBooks), scale (solo: Wave free; growing: Xero / QuickBooks; mid-market: NetSuite), and whether you also need a bookkeeper (Bench / Pilot / Bookkeeper.com).
 

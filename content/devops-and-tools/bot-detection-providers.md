@@ -1,6 +1,6 @@
 # Bot Detection & CAPTCHA Providers: Vercel BotID, Cloudflare Turnstile, hCaptcha, reCAPTCHA, Arkose, Castle, Friendly Captcha
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick a bot-detection / CAPTCHA tool, this is the consolidated comparison. Bot detection is the line item that founders skip until 50,000 spam signups arrive overnight, the bill from SES bounces hits, and the founder spends a weekend cleaning up. Most indie SaaS default to Google reCAPTCHA out of habit (privacy-hostile, ad-funded, hides bots from your view) when modern alternatives are cheaper, more privacy-friendly, and detect more sophisticated bots. Pick the right shape and bots are a non-issue; pick wrong (or skip) and you're firefighting fraud quarterly.
 
@@ -307,4 +307,4 @@ The hidden cost in bot detection isn''t the seat fee — it''s **what one fraud 
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

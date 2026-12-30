@@ -1,10 +1,10 @@
 # ML Inference & GPU Hosting Platforms: Modal, Replicate, RunPod, Beam, Together AI, Fireworks, Anyscale, Baseten, Lambda Labs
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you're a SaaS in 2026 building AI features that go beyond "call OpenAI/Anthropic" — fine-tuned models, custom embeddings, open-source LLMs (Llama, Qwen, DeepSeek), Stable Diffusion / Flux for images, Whisper for transcription, custom-trained classifiers, vector search at scale, or GPU-heavy data processing — this is the consolidated comparison of GPU/ML inference hosting platforms. The naive shape: "We'll use Vercel + OpenAI." Works for v0; falls over when you need (a) custom models, (b) cheaper inference at scale, (c) lower latency than third-party APIs, or (d) on-prem-like control over data.
 
-This is distinct from [AI Models](../ai-models/) (the foundation models themselves — Claude, GPT, Gemini, Llama). It's also distinct from [Vercel AI Gateway](../ai-development/) (a gateway over hosted model APIs). This is the layer below: where YOU host model weights, batched inference, fine-tunes, custom models. Pick the right shape (serverless GPU / managed inference / dedicated GPU rental / fine-tune-and-host platform) and you get state-of-the-art AI at 1/10th the cost of frontier APIs. Pick wrong and you're either paying frontier prices for boilerplate workloads or operating Kubernetes GPU clusters that nobody understands.
+This is distinct from [AI Models](../ai-models) (the foundation models themselves — Claude, GPT, Gemini, Llama). It's also distinct from [Vercel AI Gateway](../ai-development) (a gateway over hosted model APIs). This is the layer below: where YOU host model weights, batched inference, fine-tunes, custom models. Pick the right shape (serverless GPU / managed inference / dedicated GPU rental / fine-tune-and-host platform) and you get state-of-the-art AI at 1/10th the cost of frontier APIs. Pick wrong and you're either paying frontier prices for boilerplate workloads or operating Kubernetes GPU clusters that nobody understands.
 
 ## TL;DR Decision Matrix
 
@@ -524,7 +524,7 @@ The third mistake: ignoring caching. Inference is expensive; caching is free. Ca
 
 ## See Also
 
-- [AI Models](../ai-models/) — foundation models hosted by these platforms
+- [AI Models](../ai-models) — foundation models hosted by these platforms
 - [AI SDK](../ai-development/ai-sdk) — pairs for application-side AI
 - [LLM Observability Providers](../ai-development/llm-observability-providers) — pairs for monitoring
 - [LLM Cost Optimization (VibeWeek)](https://www.vibeweek.ai/grow/llm-cost-optimization-chat) — implementation discipline
@@ -533,6 +533,6 @@ The third mistake: ignoring caching. Inference is expensive; caching is free. Ca
 - [Vector Databases](../backend-and-data/vector-databases) — adjacent
 - [Cloud Development Environments](../devops-and-tools/cloud-development-environments) — sister category (dev not inference)
 - [Vercel Sandbox](./vercel-sandbox) — adjacent for code-execution sandboxes
-- [Cloud-and-Hosting Providers](./) — broader hosting context
+- [Cloud-and-Hosting Providers](../cloud-and-hosting) — broader hosting context
 - [Replicate](../image-generation/replicate) — provider-specific deeper guide
 - [Modal in CDE article](../devops-and-tools/cloud-development-environments) — Modal also covered there for ML CDE use case

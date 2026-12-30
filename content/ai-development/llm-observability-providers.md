@@ -1,6 +1,6 @@
 # LLM Observability Providers: Langfuse, LangSmith, Helicone, Braintrust, Phoenix (Arize), Weave (W&B), Traceloop
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're building AI-powered features in 2026 and trying to pick an observability tool, this is the consolidated comparison. LLM observability is the line item that looks unnecessary until production hits and you discover you have no idea why a customer's chat session went off the rails. Most indie SaaS that ship LLM features start with `console.log` and a Datadog dashboard, then realize traditional observability doesn't show prompt/response/token-usage in any useful way. Pick the right tool early and debugging AI features takes minutes; pick wrong (or nothing) and every LLM bug is an archaeology project.
 
@@ -335,4 +335,4 @@ The hidden cost in LLM observability isn''t the seat fee — it''s **shipping AI
 
 ---
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)

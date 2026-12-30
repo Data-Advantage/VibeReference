@@ -1,6 +1,6 @@
 # Browser Automation & Scraping Tools: Browserbase, Steel.dev, Apify, Bright Data, ScrapingBee, Playwright Cloud, Anthropic Computer Use
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're building a SaaS in 2026 with AI agents that need to use the web — fill out forms, log into accounts, scrape data, automate workflows — this is the consolidated comparison. Browser automation is the line item agents-builders skip until their agent fails on the first real-world site (single-page app, login wall, Cloudflare bot-detection, captcha), then they spin up Puppeteer on AWS Lambda, get IP-banned within an hour, and panic-buy Browserbase. Most indie agent-builders over-rely on raw HTTP requests when a managed browser-as-a-service at $99/mo would have served them through 100K agent-actions/month.
 
@@ -346,4 +346,4 @@ The hidden cost in browser automation isn''t the seat fee — it''s **the operat
 
 ---
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)

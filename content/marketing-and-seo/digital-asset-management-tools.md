@@ -1,6 +1,6 @@
 # Digital Asset Management Tools: Bynder, Brandfolder, Frontify, Cloudinary DAM, Canto, Aprimo, MediaValet, Widen
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If your SaaS has 50+ brand assets (logos / videos / case-study photography / graphics / PDFs / one-pagers / decks / animations) and a marketing team, you need a digital asset management (DAM) tool. The naive approach: shared Google Drive / Dropbox folder; assets duplicated; outdated versions used; brand inconsistency. The right approach: DAM with single source of truth + permissions + brand portal + integrations. Most indie SaaS skips this until 50+ assets exist; mid-market needs it; enterprise-marketing requires it. The right pick depends on whether you need basic brand library (Frontify / Brandfolder), full DAM with workflows (Bynder / Aprimo), or bundled-with-image-CDN (Cloudinary DAM).
 
@@ -250,5 +250,5 @@ The second mistake: **DAM without governance**. Tool installed; team doesn't ado
 - [Customer Case Studies (LaunchWeek)](https://www.launchweek.ai/content/customer-case-studies) — case-study assets in DAM
 - [Demo Video (LaunchWeek)](https://www.launchweek.ai/content/demo-video) — videos stored in DAM
 - [Press Kit & Media Kit (LaunchWeek)](https://www.launchweek.ai/launch/press-kit-media-kit) — media-kit assets in DAM
-- [VibeReference: Cloud and Hosting](../cloud-and-hosting/) — hosting context
+- [VibeReference: Cloud and Hosting](../cloud-and-hosting) — hosting context
 - [VibeReference: CMS Providers](../frontend/cms-providers.md) — DAM ↔ CMS integration

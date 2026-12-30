@@ -1,6 +1,6 @@
 # Maps & Geocoding APIs: Google Maps, Mapbox, HERE, Radar, MapTiler, TomTom, OpenStreetMap
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS that touches addresses, locations, routing, or maps, you need a maps + geocoding API. The naive approach: copy/paste a Google Maps embed and call it done. The structured approach: choose a provider based on use case (display vs geocoding vs routing vs autocomplete), pricing model (per-load vs per-request), and licensing (Google's strict ToS vs Mapbox's friendlier vector tiles vs OSM's free-but-DIY). The right pick depends on volume, geography (US-only vs global), and whether you need a polished consumer-grade map (Google) or a developer-friendly customizable map (Mapbox).
 

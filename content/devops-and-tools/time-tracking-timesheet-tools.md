@@ -1,6 +1,6 @@
 # Time Tracking & Timesheet Tools: Toggl, Harvest, Clockify, Timely, Hubstaff, RescueTime, Time Doctor
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're running a SaaS company that bills hourly (agencies / consultancies), tracks employee productivity, or invoices clients on time, you need time tracking software. Even if you don't bill hourly, knowing how engineering / sales / CS teams spend time is a useful operational metric. The naive approach: spreadsheets nobody fills out. The structured approach: a time-tracking product that integrates with project management (Linear / Jira / Asana) and accounting (QuickBooks / Xero) — Toggl / Harvest / Clockify for self-report; Hubstaff / Time Doctor for monitoring; Timely / Memory.ai for AI-driven auto-tracking. The right pick depends on whether you bill clients (Harvest leads), monitor remote staff (Hubstaff), or just want personal productivity insight (RescueTime / Toggl).
 

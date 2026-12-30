@@ -1,6 +1,6 @@
 # Whiteboarding & Diagramming Tools: Miro, FigJam, Excalidraw, Lucidchart, tldraw, Whimsical, Mural, Eraser
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're building a SaaS in 2026 and need a tool for system diagrams, architecture sketches, brainstorms, retros, customer journey maps, flowcharts, ERDs, swimlanes, sticky-note workshops, or anything you'd otherwise draw on a whiteboard — this is the consolidated comparison. Most indie SaaS default to Excalidraw for ad-hoc sketches and reach for Miro when "we should run a workshop"; mid-market reaches for Lucidchart or Visio out of habit; enterprise wallows in Mural+Miro+Lucidchart all licensed by different teams. The wrong tool kills async collaboration (file-only formats, no live cursor) or makes simple diagrams feel like a workshop (Miro's setup overhead for a 3-box flow). Pick once based on dominant use case (artistic/sketchy vs structured/symbol-heavy vs workshop-mode), and you can save 10-30 minutes per diagram for the rest of your career.
 

@@ -1,6 +1,6 @@
 # Code Execution Sandbox Providers for AI Agents: E2B, Modal, Daytona, Vercel Sandbox, Cloudflare Sandbox, Northflank, Blaxel, Riza
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're building an AI agent that writes code, runs scripts, processes user files, or executes shell commands, you need somewhere to actually run that code. Running it in your own backend is a one-way ticket to a security incident — agent-generated code is untrusted code, even when the agent is yours. The category that solved this is the AI code execution sandbox: ephemeral microVMs or hardened containers that boot in milliseconds, run arbitrary code with full filesystem and network primitives, and disappear when the work is done.
 

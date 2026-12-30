@@ -1,6 +1,6 @@
 # Web Analytics Providers: Plausible, Fathom, Simple Analytics, Umami, Pirsch, Vercel Analytics, GA4, Matomo, Cloudflare Web Analytics
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're building a SaaS in 2026 and trying to pick a web analytics tool, this is the consolidated comparison. Web analytics is the line item that looks like "we'll just use Google Analytics" until you discover GA4 takes 4 hours to set up properly, requires a cookie banner in the EU, and answers most questions with "click through 5 menus and configure 3 explorations." The privacy-first analytics category exploded post-GDPR; pick the right shape and you ship analytics in 10 minutes; pick wrong (or default to GA4) and you spend a week configuring something nobody opens.
 
@@ -313,4 +313,4 @@ The hidden cost in web analytics isn''t the seat fee — it''s **the dashboard n
 
 ---
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)

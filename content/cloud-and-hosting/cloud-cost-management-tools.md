@@ -1,6 +1,6 @@
 # Cloud Cost Management Tools: Vantage, CloudZero, Cloudability, Infracost, AWS Cost Explorer, Tag Pulse, OpenCost, Kubecost
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you're running a SaaS in 2026 with a cloud bill above $5K/month, this is the consolidated comparison. Cloud cost management is the line item founders skip until the AWS bill lands and shocks them. Most indie SaaS over-rely on AWS Cost Explorer (functional but limited; doesn't track cost-per-customer), then panic-buy CloudZero (overkill at indie tier) when Vantage at $0/$50/mo would have served them through $1M/yr cloud spend.
 
@@ -302,4 +302,4 @@ The hidden cost in cloud cost management isn''t the seat fee — it''s **the tag
 
 ---
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)

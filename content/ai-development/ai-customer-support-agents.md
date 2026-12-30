@@ -1,6 +1,6 @@
 # AI Customer Support Agents: Decagon, Sierra, Ada, Intercom Fin, Forethought, Kapa.ai, Voiceflow, Cresta
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're a B2B SaaS in 2026 with significant customer support volume (1K+ tickets/month), you're considering an AI customer support agent. The naive approach: bolt a chatbot on the help center. The structured approach: deploy an LLM-powered agent (Decagon / Sierra / Ada / Intercom Fin) that resolves 30-60% of tier-1 tickets, escalates the rest to humans, learns from feedback, integrates with your CRM and product data. The 2024-2026 leap (Claude Sonnet 4.6 / Opus 4.7 / GPT-5 / Gemini 3) made AI support agents actually useful — they read your docs, answer in your voice, take actions in your product. The right pick depends on volume (>1K tickets/mo justifies platforms), use case (general help vs technical/code support), and existing stack (Intercom users → Fin makes sense).
 

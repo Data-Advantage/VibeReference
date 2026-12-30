@@ -1,6 +1,6 @@
 # Scheduling Tools: Cal.com, Calendly, SavvyCal, TidyCal, Microsoft Bookings, Acuity, Zcal
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and need to let prospects, customers, or partners book time on your calendar — sales calls, support sessions, demos, customer interviews, podcast guesting, internal team coordination — this is the consolidated comparison. Skipping this decision and emailing back-and-forth to schedule meetings is the single most preventable productivity drain in early-stage SaaS.
 
@@ -242,4 +242,4 @@ The hidden cost in scheduling tools isn't the subscription — it's the friction
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

@@ -1,6 +1,6 @@
 # Customer Support Tools: Plain, Intercom, Pylon, Crisp, Help Scout, Front, Zendesk
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're building a SaaS in 2026 and trying to pick where customer questions land, this is the consolidated decision guide. The wrong support tool wastes your time, fragments customer history across 4 places, and quietly trains your customers to email instead of using a system that compounds. The right one becomes a CRM, a feedback channel, and a sales engine all at once.
 
@@ -284,9 +284,9 @@ The hidden cost in support tooling is the migration when you outgrow the tool. P
 - [User Feedback](user-feedback.md) — broader product-feedback channel, often pulled from support tickets
 - [Email Providers](../backend-and-data/email-providers.md) — for the underlying transactional email layer
 - [Email Deliverability](https://www.vibeweek.ai/grow/email-deliverability-chat) — support-reply emails need inbox placement
-- [Slack](../ai-development/) — Slack Connect customer integrations
+- [Slack](../ai-development) — Slack Connect customer integrations
 - [Reduce Churn](https://www.vibeweek.ai/grow/reduce-churn-chat) — support data feeds the churn-risk model
 
 ---
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)

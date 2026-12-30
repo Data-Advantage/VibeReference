@@ -1,6 +1,6 @@
 # Healthcare HIPAA-Compliant Stack & Tools: AWS HIPAA, Google Cloud Healthcare, TrueVault, Datica, Aptible, Paubox, Redox, Postmark, Twilio Healthcare, Doxy.me
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're building healthcare software in the US in 2026 — telehealth, patient-facing apps, payer/provider tools, RCM, clinical AI, mental health platforms, anything touching protected health information (PHI) — you must comply with HIPAA. The compliance burden is real: every vendor that processes PHI on your behalf needs a Business Associate Agreement (BAA). Without BAAs, you can't legally use them. With BAAs, your stack choices narrow dramatically — many of the tools you'd reach for elsewhere (basic AWS services without BAA, Mailchimp, Slack standard, OpenAI without enterprise) aren't usable.
 

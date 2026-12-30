@@ -1,6 +1,6 @@
 # Realtime & WebSocket Platforms: Pusher, Ably, PubNub, Liveblocks, PartyKit, Supabase Realtime, Soketi, Hocuspocus
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building any product feature that needs sub-second update propagation in 2026 — live notifications, collaborative cursors, presence indicators, chat, real-time dashboards, multiplayer editors, live polls, sports/finance tickers, IoT telemetry — this is the consolidated platform comparison. Building your own WebSocket infrastructure in 2026 is technically possible (Node `ws`, Cloudflare Durable Objects, Phoenix Channels, etc.) but is rarely the right call for a SaaS team unless you have a very specific use case or are at scale where vendor cost dominates. Most teams that try to DIY end up rebuilding Pusher poorly, then migrating six months later. The right pick depends on your shape (broadcast-only vs. presence vs. collaborative-editing), team profile, and stage.
 

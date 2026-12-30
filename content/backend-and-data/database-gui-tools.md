@@ -1,6 +1,6 @@
 # Database GUI Tools: TablePlus, Postico, DataGrip, DBeaver, pgAdmin, Beekeeper Studio, Arctype
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a B2B SaaS in 2026, you'll spend hours in a database GUI — querying production read-replicas, debugging issues, exploring data, running ad-hoc analysis. The naive approach: psql command line for everything. The structured approach: pick a GUI that fits your stack (TablePlus for Mac+Postgres+MySQL+SQLite; DataGrip for JetBrains users; DBeaver for free + multi-DB; pgAdmin for Postgres-specific admin). The right pick depends on operating system, databases used (Postgres / MySQL / SQLite / SQL Server / MongoDB / Redis), and budget. Most B2B SaaS dev teams settle on TablePlus or DataGrip; ops teams often use DBeaver or pgAdmin.
 

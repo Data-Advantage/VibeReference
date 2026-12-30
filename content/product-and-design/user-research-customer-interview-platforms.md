@@ -1,6 +1,6 @@
 # User Research & Customer Interview Platforms: User Interviews, Respondent, Maze, Lookback, UserTesting, dscout, Great Question, Dovetail
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're trying to actually talk to customers in 2026 — for product discovery, jobs-to-be-done research, usability testing, or generative interviews — this is the consolidated tool comparison. Most teams blur three different problems together: (1) recruiting participants who match your ICP, (2) running structured tests (usability, prototype, survey), and (3) storing + analyzing what you learn (research repository). Different tools solve different layers; picking the wrong one for your stage means either over-paying for capability you don't use or hand-rolling something that breaks at 5+ studies/month.
 

@@ -1,6 +1,6 @@
 # Sales Engagement Platforms: Apollo, Outreach, Salesloft, Reply.io, Lemlist, Smartlead, Instantly, Clay
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're building a SaaS in 2026 and trying to pick a sales engagement platform, this is the consolidated comparison. Sales engagement is the line item that looks like "we'll just use Gmail" until your sales rep is sending 200 emails / day, can't track replies, can't sequence follow-ups, and burns through a domain's deliverability in a week. Most indie SaaS over-rely on Gmail too long, then jump to Outreach (enterprise-priced) when Apollo or Smartlead would have served them through $5M ARR. Pick the right shape and outbound feels effortless; pick wrong and your sales rep spends half their time on tooling.
 
@@ -296,4 +296,4 @@ The hidden cost in sales engagement isn''t the seat fee — it''s **burning your
 
 ---
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)

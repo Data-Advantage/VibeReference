@@ -1,6 +1,6 @@
 # Customer Loyalty & Rewards Programs: Smile.io, LoyaltyLion, Yotpo Loyalty, Talon.One, Annex Cloud, Friendbuy, Open Loyalty
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're running an e-commerce, B2C, or B2B SaaS with frequent transactions or recurring engagement in 2026, you're considering a loyalty / rewards program — points, tiers, perks, gamification — to drive repeat purchase + retention. The naive approach: 5% off coupon every email. The structured approach: deliberate program design (points / tiers / perks), software platform (Smile.io / LoyaltyLion / Yotpo / Talon.One), data integration (CDP / e-commerce / CRM), measure ROI (retention lift, AOV lift). Loyalty programs are deceptively complex; failed programs (issued points nobody redeems) actively damage trust. Done right, they boost LTV 15-30%; done wrong, they cost 5-10% of revenue with no return.
 

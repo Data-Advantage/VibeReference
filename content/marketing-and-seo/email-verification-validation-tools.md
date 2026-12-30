@@ -1,6 +1,6 @@
 # Email Verification & List-Hygiene Tools: Kickbox, ZeroBounce, NeverBounce, Hunter, Bouncer, MailFloss, Emailable, Clearout
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're sending email to lists or accepting email at sign-up in 2026, you need email verification. Bad addresses tank deliverability — sending to dead inboxes raises bounce rates; raises bounce rates lowers ESP reputation; lowers reputation routes legit emails to spam. The other failure mode: sign-up forms accepting `mailinator.com` and other disposable addresses fill your trial pool with bots. Most indie SaaS skips both, then wonders why marketing emails aren't landing and trial-to-paid conversion is bad. The fix is a 2-tier verification setup: real-time at signup (block disposable + invalid syntax + dead inbox) and batch hygiene on existing lists (clean every 6 months).
 

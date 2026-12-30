@@ -1,6 +1,6 @@
 # AI Code Review Tools: CodeRabbit, Greptile, Codium, Vercel Agent, Graphite, Ellipsis, Sourcegraph Cody, Bito
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you're building software in 2026 and trying to pick an AI code review tool, this is the consolidated comparison. AI code review went from "interesting demo" in 2023 to "table-stakes for serious teams" in 2026 — and the category is now crowded with vendors making similar claims. Most teams over-invest in tools that flag style nits while missing real bugs, or pick a vendor whose feedback is so noisy that engineers disable it within a month. Pick the right shape and AI review catches real bugs before they merge; pick wrong and you have one more thing engineers ignore in their PRs.
 
@@ -339,4 +339,4 @@ The hidden cost in AI code review isn''t the seat fee — it''s **noisy comments
 
 ---
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)

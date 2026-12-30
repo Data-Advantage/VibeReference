@@ -1,6 +1,6 @@
 # Customer Education & LMS Platforms: Skilljar, Northpass, WorkRamp, Articulate, Thinkific, Teachable, Lessonly, Docebo
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you sell B2B SaaS in 2026 with onboarding complexity, certification programs, or you want to scale customer training beyond 1:1 calls, you need a customer-education platform (sometimes called a customer LMS). The category split that matters: customer-education-specific (Skilljar / Northpass / WorkRamp — built for SaaS training paying customers) vs creator-education (Thinkific / Teachable — designed for creators selling courses) vs internal training LMS (Docebo / Lessonly / TalentLMS — designed for employee training). Most SaaS confuses these and picks Thinkific for customer training; results disappoint because creator tools don't integrate with your CRM / product-usage / SSO. The right pick depends on whether you're training customers (Skilljar / Northpass / WorkRamp), employees (Docebo / Lessonly), or selling courses commercially (Thinkific / Teachable).
 

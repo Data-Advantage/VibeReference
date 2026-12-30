@@ -1,6 +1,6 @@
 # Newsletter Platforms: Substack, Beehiiv, Kit (ConvertKit), Ghost, Buttondown, Mailchimp, Revue (sunset), Patreon, Memberful, Tinyletter (sunset)
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're a founder, builder, marketer, or content creator publishing a newsletter in 2026 — for company building-in-public, founder thought leadership, paid subscriber business, or independent media — this is the consolidated platform comparison. Newsletters became the dominant content distribution channel for B2B SaaS founders + creators in 2022-2026 because algorithm-distributed social was getting worse and email subscribers are the highest-engaged audience asset you can own. The naive shape: "I'll just use Mailchimp." Works for a basic newsletter; falls over the moment you want subscriber growth tools, paid tier monetization, web archive + SEO, recommendation networks, podcast integration, or referral mechanics.
 

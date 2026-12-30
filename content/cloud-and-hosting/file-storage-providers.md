@@ -1,6 +1,6 @@
 # File Storage and CDN Providers: Vercel Blob, Cloudflare R2, AWS S3, Backblaze B2, Bunny CDN, Cloudinary, Uploadcare
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you're building a SaaS in 2026 and trying to pick where user uploads, marketing assets, and AI-generated files live, this is the consolidated comparison. Get the egress fee math wrong and your "cheap" object storage costs $400/month. Pick wrong on the upload pipeline and your customers wait 6 seconds for a thumbnail to render.
 
@@ -303,10 +303,10 @@ The hidden cost in file storage is **egress, not storage**. Storage prices are w
 - [Cloudflare](cloudflare.md) — for R2 + Cloudflare Images / Stream / CDN
 - [AWS](aws.md) — for S3 deep-dive
 - [Database Providers](../backend-and-data/database-providers.md) — companion for application data (file metadata)
-- [Image Generation](../image-generation/) — AI-generated images need a place to live (R2 by default, or Vercel Blob)
+- [Image Generation](../image-generation) — AI-generated images need a place to live (R2 by default, or Vercel Blob)
 - [Vector Database Providers](../backend-and-data/vector-database-providers.md) — companion for AI workloads
 - [Background Jobs Providers](../backend-and-data/background-jobs-providers.md) — file-processing jobs run here
 
 ---
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)

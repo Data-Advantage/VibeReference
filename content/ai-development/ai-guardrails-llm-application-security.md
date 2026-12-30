@@ -1,6 +1,6 @@
 # AI Guardrails & LLM Application Security: Lakera, NeMo Guardrails, Guardrails AI, Protect AI, Patronus, WhyLabs, Robust Intelligence, Promptfoo, Garak
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you ship any LLM-powered feature that touches user input — chatbots, agents, copilots, RAG, internal copilots, customer support AI — you have a security problem distinct from your traditional appsec posture. Prompt injection attacks bypass system prompts. Jailbreaks elicit harmful or out-of-policy outputs. Tool-using agents can be manipulated into destructive actions. PII leaks back through generations. Hallucinated facts get treated as truth. The OWASP Top 10 for LLM Applications (current revision: 2025) catalogs these failure modes precisely because traditional WAFs, content moderation, and red-team practices don't catch them. AI guardrails platforms exist to fill that gap — sitting between user input and your model, between model output and your users (or tool calls), classifying, scoring, blocking, redacting, and logging at runtime.
 

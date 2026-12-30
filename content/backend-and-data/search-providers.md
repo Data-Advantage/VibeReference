@@ -1,6 +1,6 @@
 # Search Providers: Algolia, Typesense, Meilisearch, Elasticsearch, OpenSearch, Postgres FTS, Pinecone-for-Search
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and your product needs search — full-text search across docs, search across customer-uploaded data, in-app search across user records — this is the consolidated comparison. Get the search-provider decision wrong and your fastest customer query takes 3 seconds, your typo handling breaks, and your team rolls their own Elasticsearch cluster nobody on the team knows how to operate.
 
@@ -312,4 +312,4 @@ The hidden cost in search is **relevance tuning**, not infrastructure. The first
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

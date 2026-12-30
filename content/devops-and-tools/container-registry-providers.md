@@ -1,6 +1,6 @@
 # Container Registry Providers: Docker Hub, GitHub Container Registry, AWS ECR, Google Artifact Registry, Harbor, Quay, JFrog
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you ship containerized apps in 2026 — Docker images for your services, Kubernetes deployments, CI/CD pipelines that build images — you need a container registry. Most indie SaaS defaults to Docker Hub (free; rate-limited and not great for private images), upgrades to GitHub Container Registry (free for public; bundled with GitHub) when image volume grows, or jumps to AWS ECR / Google Artifact Registry when running serious cloud infra. The right pick depends on whether your CI/CD lives on GitHub (GHCR), you're AWS-locked (ECR), you want self-hosted control (Harbor), or you need enterprise features like vulnerability scanning + signing (Quay / JFrog).
 

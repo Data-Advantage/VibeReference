@@ -1,6 +1,6 @@
 # Financial Data & Open Banking APIs: Plaid, Yodlee, Finicity, MX, TrueLayer, Tink, GoCardless, Stripe Financial Connections
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're building a SaaS in 2026 that needs to read bank account data, verify income, automate ACH transfers, pull transaction histories, or move money between bank accounts, this is the consolidated comparison. The category goes under various names: "open banking," "financial data aggregation," "account information services," "PFM (Personal Financial Management) APIs." The use cases: payment authorization (ACH without manual account number entry), fraud prevention (verify the user's bank account is real + theirs), income/employment verification (loan underwriting; rental applications), spend analytics (categorize transactions), B2B / accounting (sync transactions into QuickBooks-equivalent products), and increasingly: AI agents that read user finances.
 

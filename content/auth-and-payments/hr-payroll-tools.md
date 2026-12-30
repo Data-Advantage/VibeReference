@@ -1,6 +1,6 @@
 # HR & Payroll Tools: Gusto, Rippling, Deel, Justworks, Paychex, ADP, TriNet
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're hiring employees in 2026, you need payroll software. Running payroll manually is illegal in practice (tax filing alone is a multi-jurisdiction nightmare) and the ecosystem is mature. The naive approach: spreadsheet + Stripe transfers + hope for the best. The structured approach: a payroll provider that handles tax filing, W-2/1099 forms, benefits, compliance, and (increasingly) full HRIS — Gusto / Rippling / Deel / Justworks. The right pick depends on company size, US-only vs international workforce, and whether you also need HR/IT/finance unification (Rippling) or PEO support (Justworks / TriNet).
 

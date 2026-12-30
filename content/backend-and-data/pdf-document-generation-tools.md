@@ -1,6 +1,6 @@
 # PDF & Document Generation Tools: Puppeteer, Playwright, react-pdf, DocRaptor, Documenso, PDFMonkey, Carbone, Gotenberg
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If you're building a SaaS in 2026 and need to generate PDFs (invoices, contracts, reports, certificates, exports), this is the consolidated comparison. PDF generation is the line item founders skip until a customer asks "can I get a PDF invoice?" or compliance asks "can you export this audit report as a signed document?" — then scramble to spin up Puppeteer in a serverless function and discover at scale it costs $200/mo per 100K pages and crashes randomly. Most indie SaaS over-engineer with custom Puppeteer setups when a managed API at $30/mo would have served them through 100K documents/year.
 
@@ -387,4 +387,4 @@ The hidden cost in PDF tools isn''t the API fee — it''s **font / image / layou
 
 ---
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)

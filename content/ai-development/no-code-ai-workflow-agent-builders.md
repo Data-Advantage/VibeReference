@@ -1,6 +1,6 @@
 # No-Code AI Workflow & Agent Builder Platforms: Langflow, Flowise, n8n AI, Make AI, Vellum, Bardeen, Relay, Buildship, Activepieces
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If you want to build agentic workflows + AI orchestration without writing code — chaining LLM calls, tool calls, conditional branches, RAG retrieval, multi-agent coordination — there's a category of visual builders that sit between [code-first AI agent frameworks](./ai-agent-frameworks.md) (LangChain / Vercel AI SDK / Claude Agent SDK) and [generic workflow automation](../devops-and-tools/workflow-automation-providers.md) (Zapier / Make). The category emerged in 2023-2024; matured through 2025-2026; consolidated around several distinct shapes.
 

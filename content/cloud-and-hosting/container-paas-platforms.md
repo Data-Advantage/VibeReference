@@ -1,6 +1,6 @@
 # Container & PaaS Platforms: Render, Railway, Fly.io, Northflank, Heroku, GKE, EKS, AKS, Coolify
 
-[⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
+[⬅️ Cloud & Hosting Overview](../cloud-and-hosting)
 
 If you're shipping a B2B SaaS in 2026 and your stack doesn't fit the serverless model of Cloudflare Workers or Vercel — long-running services (workers, websockets, video transcoding), heavy backends (Django / Rails / Spring), GPU workloads, or just want full container control — you need a container PaaS or managed Kubernetes. The naive approach: spin up bare EC2; manage everything yourself. The structured approach: pick a developer-friendly PaaS (Render / Railway / Fly.io / Northflank) for most apps, or managed K8s (GKE / EKS / AKS) when scale + customization demands. The right pick depends on developer experience preferences, cost-sensitivity, and ops capacity. (See `vercel.md` for serverless / Next.js-focused; this is for everything else.)
 

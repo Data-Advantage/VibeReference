@@ -1,6 +1,6 @@
 # Marketing Automation Platforms: HubSpot, Marketo, Pardot, Customer.io, Braze, Iterable, Klaviyo, ActiveCampaign, Autopilot, Mailchimp Pro
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're a B2B SaaS in 2026 with a meaningful marketing function, you need marketing automation: the system that nurtures leads, sends behavioral emails, scores leads, manages lifecycle, runs drip campaigns, and ties pipeline back to marketing investment. The naive shape: "we'll just use Mailchimp for our newsletter." Works for v0 — fails the moment you need lead scoring, multi-step nurture sequences, behavioral triggers, sales-marketing alignment in CRM, or attribution across channels.
 

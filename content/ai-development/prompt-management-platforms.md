@@ -1,6 +1,6 @@
 # Prompt Management Platforms: PromptLayer, Pezzo, Latitude, Langfuse Prompts, Helicone Prompts, Braintrust Prompts, LangSmith Hub, Mirascope, Agenta
 
-[⬅️ AI Development Overview](../ai-development/)
+[⬅️ AI Development Overview](../ai-development)
 
 If your team has more than two people writing prompts and your product has more than one LLM-using feature, you've already hit the wall: prompts live in code; non-engineers can't iterate on them; every prompt change requires a deployment; A/B testing means writing branching code; rolling back a bad prompt means a hot-fix release; nobody knows which prompt version produced which production output; and the eval that worked last week silently broke because someone tweaked a prompt nobody knew was load-bearing.
 

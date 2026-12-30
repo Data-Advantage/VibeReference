@@ -1,6 +1,6 @@
 # Course & Cohort Creator Platforms: Teachable, Thinkific, Kajabi, Podia, Skool, Maven, Circle, Mighty Networks, Gumroad, Stan Store
 
-[⬅️ Product & Design Overview](../product-and-design/)
+[⬅️ Product & Design Overview](../product-and-design)
 
 If you're a founder, expert, or creator selling courses, cohort programs, communities, or memberships in 2026, this is the consolidated comparison. The creator-education economy boomed in 2020-2026: founders teach what they know, course creators build six-figure businesses, cohort-based courses (CBCs) emerged as a premium category, and "community + course" platforms like Skool exploded. Picking the right platform matters more than tooling for most categories — your platform shapes your business model (one-time vs subscription; cohort vs self-paced; community-first vs content-first).
 

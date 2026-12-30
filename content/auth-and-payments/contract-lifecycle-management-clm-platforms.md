@@ -1,6 +1,6 @@
 # Contract Lifecycle Management (CLM) Platforms: Ironclad, DocuSign CLM, Juro, LinkSquares, Conga, ContractWorks, Concord, Agiloft
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're a B2B SaaS in 2026 dealing with NDAs, MSAs, order forms, vendor contracts, and renewal negotiations at any volume, this is the consolidated comparison of CLM (Contract Lifecycle Management) platforms. Most teams under $10M ARR get by with Google Docs + DocuSign + a folder, then suddenly hit a quarter where seven enterprise renewals stack up, three vendor contracts auto-renewed without anyone noticing, and legal can't find the latest version of the master agreement. CLM is the tooling for the contract workflow itself — request → draft → review → negotiate → sign → store → renew — distinct from e-signature (DocuSign / Dropbox Sign), which only handles the signing step.
 

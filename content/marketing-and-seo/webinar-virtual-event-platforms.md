@@ -1,6 +1,6 @@
 # Webinar & Virtual Event Platforms: Zoom Webinars, Demio, Livestorm, ON24, Goldcast, Bizzabo, Hopin
 
-[⬅️ Marketing & SEO Overview](../marketing-and-seo/)
+[⬅️ Marketing & SEO Overview](../marketing-and-seo)
 
 If you're running a B2B SaaS in 2026, you'll likely run webinars or virtual events — product demos, lead-gen webinars, customer onboarding, partner training, virtual conferences. The naive approach: use Zoom Meeting, paste recording link in email. The structured approach: use a webinar platform with registration pages, automated reminders, on-demand replay, polls/Q&A engagement, CRM integration, and analytics. The right pick depends on whether you want simple webinars (Zoom Webinars / Demio / Livestorm), large virtual events (Hopin / Goldcast / Bizzabo), or webinars-as-revenue-content (ON24 enterprise).
 

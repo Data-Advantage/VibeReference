@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import LegalPage from "@/components/LegalPage";
+import { shareMetadata } from "@/lib/metadata";
 import { OPERATOR } from "@/lib/site";
 
+const TITLE = "Terms of use";
+const DESCRIPTION =
+  "The rules for using VibeReference, in plain words. Free to read, for information only, and run by Data Advantage LLC.";
+
 export const metadata: Metadata = {
-  title: "Terms of use",
-  description:
-    "The rules for using VibeReference, in plain words. Free to read, for information only, and run by Data Advantage LLC.",
-  alternates: { canonical: "/terms" },
+  title: TITLE,
+  description: DESCRIPTION,
+  ...shareMetadata({ title: `${TITLE} | VibeReference`, description: DESCRIPTION, path: "/terms" }),
 };
 
 export default function TermsPage() {

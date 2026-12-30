@@ -1,6 +1,6 @@
 # Recruiting & ATS Platforms: Greenhouse, Ashby, Lever, Workable, Gem, Recruitee, Pinpoint, Rippling Recruiting, BambooHR Hiring
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're a B2B SaaS at any stage from seed through Series C and you've hired more than 5-10 people, you'll hit the moment where Notion docs + email threads + a spreadsheet of candidates breaks down. The naive shape: "we'll use Notion + Gmail" — works for the first 5 hires; falls apart at 6+. The right shape: a real ATS (Applicant Tracking System) that handles candidate sourcing, application intake, scheduling, scorecards, structured interviews, offer extension, hiring-manager collaboration, EEO/compliance reporting, and analytics.
 

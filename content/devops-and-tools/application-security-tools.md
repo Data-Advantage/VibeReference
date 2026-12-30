@@ -1,6 +1,6 @@
 # Application Security Tools: Snyk, Semgrep, GitGuardian, GitHub Advanced Security, Socket, SonarQube, Checkmarx, Veracode
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick application-security tools, this is the consolidated comparison. AppSec tooling is the line item founders skip until SOC 2 / ISO 27001 / a procurement questionnaire forces them to add it overnight. Most indie SaaS over-rely on `npm audit` for too long, then panic-buy enterprise Veracode (overkill at $50K/yr) when Snyk Free or Semgrep would have served them through $10M ARR. Pick the right shape and security tooling becomes invisible CI plumbing; pick wrong and your team ignores the noise it generates and you're back to zero.
 
@@ -381,4 +381,4 @@ The hidden cost in AppSec tools isn''t the seat fee — it''s **alert fatigue.**
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)

@@ -1,6 +1,6 @@
 # App Distribution & Beta Testing Platforms: TestFlight, Firebase App Distribution, Expo EAS, Codemagic, Bitrise, Diawi, AppCenter Sunset
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you ship a mobile app in 2026 and need to get builds to QA, beta testers, internal teammates, or stakeholder review before App Store / Play Store release, this is the consolidated comparison of distribution + beta-testing platforms. The category split that matters: **store-native testing** (TestFlight for iOS, Google Play Internal Testing for Android — free, integrated, mandatory for store submission), **cross-platform distribution** (Firebase App Distribution, Diawi, Expo EAS — for ad-hoc builds outside the store flow), and **end-to-end CI + distribution** (Codemagic, Bitrise — build pipelines that include distribution as one step).
 

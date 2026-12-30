@@ -1,6 +1,6 @@
 # Identity Verification & KYC Tools: Persona, Stripe Identity, Veriff, Onfido, Jumio, Plaid Identity, Trulioo, Sumsub
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you're building a SaaS in 2026 that needs to verify user identity — KYC for financial services, age verification, fraud prevention, vendor onboarding, marketplace seller verification — this is the consolidated comparison. Identity verification is the line item founders skip until a regulator (FinCEN, FCA, BaFin) sends a letter or until fraud losses cross $10K/month. Most indie SaaS over-rely on email verification (insufficient for regulated use cases) or jump to enterprise KYC (Onfido at $50K/yr) when Persona or Stripe Identity at $1.50/verification would have served them through 100K verifications/year.
 
@@ -367,4 +367,4 @@ The hidden cost in identity verification isn''t the per-verification fee — it'
 
 ---
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)

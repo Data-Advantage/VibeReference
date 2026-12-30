@@ -1,6 +1,6 @@
 # A/B Testing & Experimentation Tools: Statsig, GrowthBook, Eppo, LaunchDarkly, Optimizely, VWO, AB Tasty, Convert
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're shipping a SaaS in 2026 and not running experiments, you're guessing. This is the consolidated comparison. Most indie SaaS over-pay for Optimizely (legacy enterprise tool with classic-era pricing) when Statsig free or GrowthBook OSS would cover them through $5M ARR. Most mid-market tries to extend feature flags into experimentation (LaunchDarkly experimentation tier; PostHog experiments) when a dedicated experimentation tool would deliver cleaner stats. The right pick depends on whether you're testing marketing-page conversion (visual editors win) or product-feature impact (SDK-based tools win) — they're different products with overlapping vendors.
 

@@ -1,6 +1,6 @@
 # Fraud Detection & Anti-Abuse Providers: Sift, Castle, Stripe Radar, Forter, Signifyd, Riskified, Kount, Sardine
 
-[⬅️ Auth & Payments Overview](../auth-and-payments/)
+[⬅️ Auth & Payments Overview](../auth-and-payments)
 
 If you process payments, run a marketplace, or have valuable user actions in your SaaS in 2026, you face fraud at scale. The threats are concrete: stolen-card chargebacks (eat margins; threaten ESP / payment-processor relationships), account takeover (customer trust collapse), trial / referral abuse (free-tier draining), promo-code stacking, fake account farms, and increasingly AI-driven sophisticated fraud (LLM-generated personas; coordinated fraud rings). Most indie SaaS handles this by default — Stripe Radar comes free with Stripe and catches obvious card fraud. The next tier matters when you face account-takeover, content-spam, marketplace fraud, or chargebacks above 1%. The right pick depends on whether you need payment-fraud (Radar / Signifyd / Riskified), behavioral-account-fraud (Sift / Castle / Sardine), or industry-specialist (Forter for ecommerce; SEON for fintech).
 

@@ -1,6 +1,6 @@
 # Cloud Development Environments: GitHub Codespaces, Gitpod, Daytona, Coder, JetBrains Space, CodeSandbox, StackBlitz, Replit
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you run engineering at a SaaS in 2026 and you're tired of new hires spending two days getting "the dev environment working," missing dependencies, "works on my machine" Slack threads, and engineers context-switching across 4 client projects with conflicting Node/Python/Ruby versions — this is the consolidated comparison of cloud development environments (CDEs). The naive default is "we use Docker Compose locally; everyone runs it themselves." That works at 5 engineers. By 30 engineers, the per-engineer time wasted on environment setup + drift can exceed the cost of a CDE. By 100 engineers, going without one is a real productivity tax (and a security risk: production credentials on engineer laptops).
 
@@ -464,4 +464,4 @@ The third mistake: ignoring cost. CDEs at scale can cost $200-1500/dev/mo depend
 - [Cursor](../ai-development/cursor) — local IDE; different layer
 - [Augment Code](../ai-development/augment-code) — adjacent IDE-layer agent
 - [Devin AI](../ai-development/devin-ai) — example agent that needs dev env
-- [Daytona at Daytona Self-Host (specific)](../cloud-and-hosting/) — operational guide if you self-host
+- [Daytona at Daytona Self-Host (specific)](../cloud-and-hosting) — operational guide if you self-host

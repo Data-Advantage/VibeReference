@@ -1,6 +1,6 @@
 # SMS & Voice APIs: Twilio, Plivo, Vonage, MessageBird, Sinch, Telnyx, Bandwidth
 
-[⬅️ Backend & Data Overview](../backend-and-data/)
+[⬅️ Backend & Data Overview](../backend-and-data)
 
 If your B2B SaaS in 2026 needs to send SMS (verification codes, alerts, reminders) or make/receive phone calls (IVR, click-to-call, contact center), you need a CPaaS (Communications Platform as a Service). The naive approach: integrate carrier APIs directly. The structured approach: pick a CPaaS — Twilio / Plivo / Vonage / MessageBird / Sinch — and use their unified API. The right pick depends on geography (US-only vs international), volume (10K vs 10M messages/mo), regulatory complexity (10DLC, RCS, WhatsApp), and whether you need voice + SMS or just SMS.
 

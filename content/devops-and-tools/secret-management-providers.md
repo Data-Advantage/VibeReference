@@ -1,6 +1,6 @@
 # Secret Management Providers: Doppler, Infisical, 1Password, Vault, AWS Secrets Manager, GCP Secret Manager, Azure Key Vault, Bitwarden, Pulumi ESC
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
 
 If you're building a SaaS in 2026 and trying to pick a secret manager, this is the consolidated comparison. Secrets are the line item that looks like a $0 problem until a `.env` file leaks to a public repo, an ex-employee still has prod credentials three months later, or a breach turns into a sleepless week of rotation. Most indie SaaS over-invest in DIY (env files in 1Password vault, copy-paste workflows) until something goes wrong, then rush a deployment to Vault and regret the operational complexity. Pick the right shape and secret management is invisible; pick wrong and it's a constant tax on every deploy.
 
@@ -354,4 +354,4 @@ The hidden cost in secret management isn't the tool — it's **secrets leaking t
 
 ---
 
-[⬅️ DevOps & Tools Overview](../devops-and-tools/)
+[⬅️ DevOps & Tools Overview](../devops-and-tools)
