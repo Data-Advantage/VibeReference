@@ -1,5 +1,7 @@
 # Setting Up a Custom Domain on Vercel
 
+> Hosting on Cloudflare, the default in our guides? Use the domain steps in [Deploying to Production](/guides/deploying-to-production) instead. This page is for apps hosted on Vercel.
+
 Connecting a domain to Vercel is easy in principle, but many teams lose time on DNS edge cases (especially around apex vs `www` and registrar defaults). This guide gives you a repeatable flow using both the Vercel dashboard and CLI, plus the common gotchas that break SSL or routing.
 
 ## 1) Add the domain to your Vercel project

@@ -2,7 +2,7 @@
 
 [⬅️ Cloud & Hosting Overview](../cloud-and-hosting/)
 
-If you're shipping a B2B SaaS in 2026 and your stack doesn't fit Vercel's serverless model — long-running services (workers, websockets, video transcoding), heavy backends (Django / Rails / Spring), GPU workloads, or just want full container control — you need a container PaaS or managed Kubernetes. The naive approach: spin up bare EC2; manage everything yourself. The structured approach: pick a developer-friendly PaaS (Render / Railway / Fly.io / Northflank) for most apps, or managed K8s (GKE / EKS / AKS) when scale + customization demands. The right pick depends on developer experience preferences, cost-sensitivity, and ops capacity. (See `vercel.md` for serverless / Next.js-focused; this is for everything else.)
+If you're shipping a B2B SaaS in 2026 and your stack doesn't fit the serverless model of Cloudflare Workers or Vercel — long-running services (workers, websockets, video transcoding), heavy backends (Django / Rails / Spring), GPU workloads, or just want full container control — you need a container PaaS or managed Kubernetes. The naive approach: spin up bare EC2; manage everything yourself. The structured approach: pick a developer-friendly PaaS (Render / Railway / Fly.io / Northflank) for most apps, or managed K8s (GKE / EKS / AKS) when scale + customization demands. The right pick depends on developer experience preferences, cost-sensitivity, and ops capacity. (See `vercel.md` for serverless / Next.js-focused; this is for everything else.)
 
 ## TL;DR Decision Matrix
 
@@ -219,13 +219,13 @@ Buying a platform doesn't:
 
 The honest framing: containers + PaaS reduce ops burden; don't eliminate it. Pick the right level of abstraction for your team's capacity.
 
-## Vercel vs Container PaaS — When to Pick Which
+## Cloudflare or Vercel vs Container PaaS: When to Pick Which
 
 ```text
-Decision: Vercel vs container PaaS.
+Decision: Cloudflare Workers or Vercel vs container PaaS.
 
-Pick Vercel:
-- Next.js / React frontend primary
+Pick Cloudflare Workers (default) or Vercel:
+- Static site or React / Next.js frontend primary
 - Frontend-heavy with serverless API routes
 - Bursty traffic
 - Want zero ops
@@ -254,11 +254,11 @@ Pick serverless containers (Cloud Run / Fargate):
 
 Combinations:
 
-Frontend on Vercel + backend on Render:
+Frontend on Cloudflare or Vercel + backend on Render:
 - Common pattern
 - Best UX for both
 
-Frontend on Vercel + microservices on K8s:
+Frontend on Cloudflare or Vercel + microservices on K8s:
 - Enterprise; complex backend
 
 Everything on Render:
@@ -273,7 +273,7 @@ Output:
 5. Long-term considerations
 ```
 
-The 2026 typical SaaS stack: Next.js on Vercel + backend services on Render (or Railway) + managed Postgres. Three providers; minimal ops.
+A typical 2026 SaaS stack: frontend on Cloudflare (or Vercel) + backend services on Render (or Railway) + managed Postgres. Three providers; minimal ops.
 
 ## Pragmatic Stack Patterns
 

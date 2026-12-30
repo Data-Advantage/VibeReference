@@ -52,7 +52,7 @@
 3. Add loading states and optimistic updates
 4. Implement Google OAuth authentication
 5. Test full user journey from signup to payment
-6. Deploy to Vercel with proper environment configuration
+6. Deploy to Cloudflare (or Vercel) with proper environment configuration. See [Deploying to Production](/guides/deploying-to-production)
 
 ### Phase 8: Quality Assurance
 1. Test all critical paths (auth, payment, navigation)

@@ -352,12 +352,12 @@ Pick when: transactional emails that also need PDF (receipts, confirmations).
 2. **Who edits templates?** → Devs: react-pdf / Puppeteer. Marketing/business: PDFMonkey / Carbone.
 3. **What''s your scale?** → <100 docs/mo: anything. 100-10K: managed API. 10K+: self-host or DIY.
 
-Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Vercel Functions + Puppeteer for custom PDFs; PDFMonkey if business team needs templates; Documenso for e-signature**. Skip DocuSign until enterprise.
+Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Puppeteer for custom PDFs, run on Cloudflare Browser Run or Vercel Functions; PDFMonkey if business team needs templates; Documenso for e-signature**. Skip DocuSign until enterprise.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
-- **Default for custom PDFs**: Puppeteer (DIY) or Vercel Functions + Puppeteer.
+- **Default for custom PDFs**: Puppeteer, run on [Cloudflare Browser Run](https://developers.cloudflare.com/browser-run/) or Vercel Functions.
 - **React-heavy**: react-pdf for simple cases.
 - **Template-driven (business team edits)**: PDFMonkey or Carbone.
 - **Print quality**: DocRaptor.

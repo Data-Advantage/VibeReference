@@ -136,7 +136,7 @@ If you don't have a clear failover policy, default to fallback chains across two
 
 The smallest viable integration for most teams is roughly:
 
-1. **Pick a primary gateway.** Default: Vercel AI Gateway if you're on Vercel, otherwise Portkey or OpenRouter.
+1. **Pick a primary gateway.** Default: Cloudflare AI Gateway if you're on Cloudflare, Vercel AI Gateway if you're on Vercel, otherwise Portkey or OpenRouter.
 2. **Replace direct SDK calls with the gateway client.** Most gateways expose an OpenAI-compatible HTTP endpoint, so you change `baseURL` and an API key.
 3. **Pick a model string format you'll standardize on.** `provider/model` (e.g., `anthropic/claude-sonnet-4-6`) is the de facto standard.
 4. **Add a fallback policy.** At minimum, `[primary, secondary]` across two providers per model class.

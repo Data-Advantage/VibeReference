@@ -42,6 +42,29 @@ TTL specifies how long (in seconds) DNS resolvers should cache a record before r
 
 ## DNS Setup for VibeReference
 
+### Using Cloudflare DNS (Default)
+
+Cloudflare offers enhanced DNS with security benefits:
+
+1. Add your domain to Cloudflare
+2. Update nameservers at your registrar to Cloudflare's nameservers
+3. Configure DNS records in Cloudflare dashboard
+4. For an app on Cloudflare Workers, add the domain to the Worker under **Settings > Domains & Routes**. Cloudflare creates the record for you
+5. For an app on Vercel, use a CNAME record:
+   ```
+   Type: CNAME
+   Name: www
+   Target: cname.vercel-dns.com
+   Proxy status: DNS only
+   ```
+6. For apex domains on Vercel (example.com), use:
+   ```
+   Type: A
+   Name: @
+   Target: 76.76.21.21 (Vercel's global IP)
+   Proxy status: DNS only
+   ```
+
 ### Using Vercel DNS
 
 Vercel provides DNS management for domains:
@@ -54,31 +77,9 @@ Vercel provides DNS management for domains:
    ```
 3. Manage DNS records through the Vercel dashboard
 
-### Using Cloudflare DNS (Recommended)
-
-Cloudflare offers enhanced DNS with security benefits:
-
-1. Add your domain to Cloudflare
-2. Update nameservers at your registrar to Cloudflare's nameservers
-3. Configure DNS records in Cloudflare dashboard
-4. For Vercel deployment, use a CNAME record:
-   ```
-   Type: CNAME
-   Name: www
-   Target: cname.vercel-dns.com
-   Proxy status: Proxied
-   ```
-5. For apex domains (example.com), use:
-   ```
-   Type: A
-   Name: @
-   Target: 76.76.21.21 (Vercel's global IP)
-   Proxy status: Proxied
-   ```
-
 ### Using Other DNS Providers
 
-With other DNS providers:
+Cloudflare Workers custom domains need the domain on Cloudflare DNS. For Vercel:
 
 1. Create an A record pointing to Vercel's IP (76.76.21.21)
 2. Create CNAME records for subdomains pointing to `cname.vercel-dns.com`

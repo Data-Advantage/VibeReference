@@ -72,7 +72,7 @@ Weaknesses:
 - Not suitable for video
 - Tied to Vercel
 
-Pick when: you're on Vercel + Next.js and need basic resize/format conversion. Most indie SaaS should default here.
+Pick when: you're on Vercel + Next.js and need basic resize/format conversion.
 
 ### Cloudflare Images — Storage + Delivery in One
 Cloudflare Images provides image storage AND delivery in one product. $5/mo for 100K images stored + $1/100K delivered. Modern, simple, predictable pricing.
@@ -263,17 +263,17 @@ Don't pick when: customer-facing imagery, mobile users on slow connections, or a
 
 ## Decision Framework: Three Questions
 
-1. **Are you on Vercel?** → Yes: start with Vercel Image Optimization. No: continue.
+1. **Where do you host?** → Cloudflare: start with Cloudflare Images. Vercel: start with Vercel Image Optimization. Elsewhere: continue.
 2. **Do you need real transformations (overlays, smart crop, AI)?** → Yes: Cloudinary or ImageKit. No: Cloudflare Images or Bunny CDN.
 3. **Is bandwidth your cost driver?** → Yes: Bunny CDN or Cloudflare Images. No: anything else fits.
 
-Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Vercel Image Optimization on Vercel; Cloudflare Images otherwise; Cloudinary only when you''ve outgrown the others**.
+Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Cloudflare Images by default; Vercel Image Optimization on Vercel; Cloudinary only when you''ve outgrown the others**.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
-- **Default on Vercel**: Vercel Image Optimization (bundled).
-- **Default off Vercel**: Cloudflare Images.
+- **Default**: Cloudflare Images.
+- **On Vercel**: Vercel Image Optimization (bundled).
 - **Real transformations needed**: ImageKit or Cloudinary.
 - **Budget / bandwidth-heavy**: Bunny CDN.
 - **Upload widget bundled**: Uploadcare.

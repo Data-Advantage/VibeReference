@@ -51,7 +51,7 @@ If you're starting your first vibe-coded project, this stack has the most AI too
 - **Styling**: Tailwind CSS
 - **Database**: Supabase (Postgres)
 - **Auth**: Supabase Auth or Clerk
-- **Hosting**: Vercel
+- **Hosting**: [Cloudflare](/cloud-and-hosting/cloudflare) (default), or [Vercel](/cloud-and-hosting/vercel) if your Next.js app needs a feature Cloudflare doesn't support yet
 - **Payments**: Stripe (when needed)
 
 ## Your First Vibe-Coded Project

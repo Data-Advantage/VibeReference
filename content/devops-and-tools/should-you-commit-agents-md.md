@@ -47,7 +47,7 @@ Here's a practical example for a Next.js SaaS project:
 ## Project
 
 Multi-tenant SaaS dashboard built with Next.js 15 (App Router),
-TypeScript, Tailwind CSS, Prisma, and PostgreSQL. Deployed on Vercel.
+TypeScript, Tailwind CSS, Prisma, and PostgreSQL. Deployed on Cloudflare Workers.
 
 ## Stack
 

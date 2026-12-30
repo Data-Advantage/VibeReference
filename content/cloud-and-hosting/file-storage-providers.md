@@ -276,17 +276,17 @@ Google Cloud Storage and Azure Blob are GCP / Azure's S3 equivalents. Pick if yo
 
 ## Decision Framework: Three Questions
 
-1. **What kind of files are you primarily storing?** → User uploads: Vercel Blob or R2. Image-heavy: Cloudflare Images or Cloudinary. Video: Mux. AI-generated: R2.
+1. **What kind of files are you primarily storing?** → User uploads: R2 (or Vercel Blob on Vercel). Image-heavy: Cloudflare Images or Cloudinary. Video: Mux. AI-generated: R2.
 2. **What's your egress profile?** → Low egress: any provider works. High egress (video, downloads, AI media): R2 or Backblaze + Cloudflare.
-3. **What stack are you on?** → Vercel: Vercel Blob default. Cloudflare: R2 + Cloudflare Images. AWS: S3. Anywhere: R2 or Backblaze.
+3. **What stack are you on?** → Cloudflare: R2 + Cloudflare Images. Vercel: Vercel Blob is the simplest. AWS: S3. Anywhere: R2 or Backblaze.
 
-Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Vercel Blob (if on Vercel)** or **R2 (if not)**. Spending more than a day deciding is a sign you're avoiding the harder work of designing the upload UX.
+Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Cloudflare R2**, or **Vercel Blob if you host on Vercel**. Spending more than a day deciding is a sign you're avoiding the harder work of designing the upload UX.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
-- **Vercel-native, simple needs**: [Vercel Blob](vercel-blob.md). Default.
-- **High-egress workloads (video, AI media)**: Cloudflare R2.
+- **Default, including high-egress workloads (video, AI media)**: Cloudflare R2.
+- **Hosting on Vercel, simple needs**: [Vercel Blob](vercel-blob.md).
 - **Cost-obsessed indie**: Backblaze B2 + Cloudflare CDN.
 - **Image-heavy with transforms**: Cloudflare Images or Cloudinary.
 - **User-upload UX critical**: Uploadcare.
@@ -297,13 +297,13 @@ The hidden cost in file storage is **egress, not storage**. Storage prices are w
 
 ## See Also
 
-- [Vercel Blob](vercel-blob.md) — deep-dive on the Vercel-native default
+- [Vercel Blob](vercel-blob.md) — deep-dive on the Vercel-native option
 - [Vercel Functions](vercel-functions.md) — runtime that handles uploads
 - [Vercel Sandbox](vercel-sandbox.md) — for processing uploads in isolated execution
 - [Cloudflare](cloudflare.md) — for R2 + Cloudflare Images / Stream / CDN
 - [AWS](aws.md) — for S3 deep-dive
 - [Database Providers](../backend-and-data/database-providers.md) — companion for application data (file metadata)
-- [Image Generation](../image-generation/) — AI-generated images need a place to live (R2 or Vercel Blob default)
+- [Image Generation](../image-generation/) — AI-generated images need a place to live (R2 by default, or Vercel Blob)
 - [Vector Database Providers](../backend-and-data/vector-database-providers.md) — companion for AI workloads
 - [Background Jobs Providers](../backend-and-data/background-jobs-providers.md) — file-processing jobs run here
 

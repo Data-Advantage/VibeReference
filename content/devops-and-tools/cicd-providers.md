@@ -9,6 +9,7 @@ If you're building a SaaS in 2026 and trying to pick where your tests run, your 
 | Provider | Type | Strongest at | Pricing | Indie Vibe | Best For |
 |---|---|---|---|---|---|
 | GitHub Actions | Hosted CI in GitHub | Default for GitHub-hosted code | Free → metered | Very high | 95% of indie SaaS in 2026 |
+| Cloudflare Workers Builds | Platform-bundled CI | Sites and apps on Cloudflare Workers | Free tier, then metered | High | Cloudflare-deployed apps |
 | Vercel Build | Platform-bundled CI | Vercel-hosted Next.js / framework apps | Bundled | Very high | Vercel-deployed apps |
 | GitLab CI | Hosted CI in GitLab | GitLab-hosted code | Free → metered | High | GitLab teams |
 | Bitbucket Pipelines | Hosted CI in Bitbucket | Bitbucket-hosted code | Free → metered | Medium | Atlassian-ecosystem teams |
@@ -32,17 +33,19 @@ The minimum viable pipeline. Runs on every PR; blocks merge if anything fails.
 
 Right tools:
 - **GitHub Actions** — bundled with GitHub repos
+- **Cloudflare Workers Builds**: for Cloudflare-deployed apps (builds and preview links)
 - **Vercel Build** — for Vercel-deployed apps (preview deployments + checks)
 - **GitLab CI** — for GitLab repos
 
-For 95% of indie SaaS in 2026: GitHub Actions + Vercel preview deployments cover this entirely.
+For 95% of indie SaaS in 2026: GitHub Actions plus the previews built into your host (Cloudflare or Vercel) cover this entirely.
 
 ### Tier 2: Deploy on merge
 After PR-merge to main, deploy to production.
 
 Right tools:
+- **Cloudflare Workers Builds** for Cloudflare-hosted apps (auto-deploy on merge)
 - **Vercel** for Vercel-hosted apps (auto-deploy on merge)
-- **GitHub Actions → deploy script** for non-Vercel apps
+- **GitHub Actions → deploy script** for anything else
 - **Same as Tier 1 + a deploy step**
 
 ### Tier 3: Multiple environments + complex matrix
@@ -92,6 +95,20 @@ Weaknesses:
 - Pay-as-you-go pricing past free tier scales fast at heavy use
 
 Default for: 95% of indie SaaS in 2026. Don't shop around unless you have specific reason.
+
+### Cloudflare Workers Builds: Bundled CI for Cloudflare Apps
+[Cloudflare](../cloud-and-hosting/cloudflare.md) connects to your GitHub or GitLab repository, builds on every push and deploys `main` to production. Other branches can get preview links.
+
+Strengths:
+- Nothing to host or script for a normal site or app
+- Deploys land in the same account as your domain, storage and logs
+- Rollback to an earlier version from the dashboard or with `npx wrangler rollback`
+
+Weaknesses:
+- Runs your build and deploy commands only. Pair it with GitHub Actions for tests and linting
+- Preview links are public by default and don't inherit production settings
+
+Pick Workers Builds when: your app runs on Cloudflare and you want deploy on push without writing a workflow.
 
 ### Vercel Build — Bundled CI for Vercel Apps
 [Vercel](../cloud-and-hosting/vercel.md) bundles CI into the deployment platform. Every PR gets a preview URL automatically; every commit to main deploys to production.
@@ -213,12 +230,17 @@ Pick when: regulated environment requires it; total control mandated; team has J
 
 ## Pragmatic Stack Patterns
 
+**Indie SaaS, Cloudflare-hosted, simple needs**:
+- GitHub Actions for tests + lint + type-check
+- Workers Builds for preview + production deployments
+- Total: $0/mo at small scale (free tiers cover)
+
 **Indie SaaS, Vercel-hosted, simple needs**:
 - GitHub Actions for tests + lint + type-check
 - Vercel Build for preview + production deployments
 - Total: $0/mo (free tiers cover)
 
-**Indie SaaS, non-Vercel hosting**:
+**Indie SaaS, any other hosting**:
 - GitHub Actions for tests + build + deploy
 - Total: $0-$50/mo (depends on test minutes)
 
@@ -242,15 +264,15 @@ Pick when: regulated environment requires it; total control mandated; team has J
 ## Decision Framework: Three Questions
 
 1. **Where does your code live?** → GitHub: GitHub Actions. GitLab: GitLab CI. Bitbucket: Pipelines.
-2. **Where does your code deploy?** → Vercel: Vercel Build for deploys + GitHub Actions for tests. Otherwise: GitHub Actions for everything.
+2. **Where does your code deploy?** → Cloudflare: Workers Builds for deploys + GitHub Actions for tests. Vercel: Vercel Build for deploys + GitHub Actions for tests. Otherwise: GitHub Actions for everything.
 3. **Is your CI slow?** → If yes, identify the bottleneck. Docker build? Add Depot. Runner speed? Faster runners. Test parallelism? Matrix strategy. Don't switch providers reflexively.
 
-Three questions, three picks. The 90% answer for indie SaaS in 2026 is **GitHub Actions** plus **Vercel Build** if applicable. Spending more than a day deciding is a sign you're avoiding the harder work of writing reliable tests.
+Three questions, three picks. The 90% answer for indie SaaS in 2026 is **GitHub Actions** for tests plus your host's own builds (Cloudflare Workers Builds or Vercel) for deploys. Spending more than a day deciding is a sign you're avoiding the harder work of writing reliable tests.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
-- **Default**: GitHub Actions + Vercel Build (if Vercel-hosted). Free, sufficient.
+- **Default**: GitHub Actions + Cloudflare Workers Builds, or Vercel Build if you host there.
 - **Slow Docker builds**: GitHub Actions + Depot.
 - **Outgrown GitHub Actions**: CircleCI.
 - **Self-hosted runners**: Buildkite.

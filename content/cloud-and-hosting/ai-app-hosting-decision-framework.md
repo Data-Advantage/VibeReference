@@ -13,13 +13,13 @@ AI app hosting sounds like one choice, but it is really five choices stacked tog
 
 | Layer | What You Are Choosing | Default For Solo Founders |
 |---|---|---|
-| Web app | Where pages, API routes, and previews run | Vercel for Next.js; Cloudflare Pages/Workers for edge-first apps |
+| Web app | Where pages, API routes, and previews run | Cloudflare Workers; Vercel when a Next.js app needs features Cloudflare doesn't support |
 | State | Where user accounts, app data, files, and sessions live | Managed Postgres, Supabase, Convex, or another managed backend |
 | AI calls | Where prompts go and how providers are routed | Provider APIs first; gateway after real usage |
 | Slow work | Where jobs, retries, webhooks, and batch tasks run | Queue + worker, not request-time functions |
 | Custom inference | Where model weights run if you host them | Managed GPU only when API calls no longer fit |
 
-That split matters because no single platform is best at every layer. [Vercel](./vercel) can be the right frontend home while a backend worker runs on Railway, Render, Fly.io, or Cloudflare Workers. Cloudflare can be the right edge and security layer while model calls still go to hosted APIs. A GPU platform can be right for one image, audio, or embedding workload without becoming the home for the whole product.
+That split matters because no single platform is best at every layer. [Cloudflare](./cloudflare) can host the frontend, files and background jobs while model calls still go to hosted APIs. [Vercel](./vercel) can be the right frontend home while a backend worker runs on Railway, Render, or Fly.io. A GPU platform can be right for one image, audio, or embedding workload without becoming the home for the whole product.
 
 For most first versions, the priority is not maximum control. It is a deployment path you can understand when something breaks.
 
@@ -30,7 +30,7 @@ The first filter is runtime shape: what actually has to run after a user clicks 
 | Runtime Shape | Use This Hosting Lane | Avoid This Lane When |
 |---|---|---|
 | Static site plus light API routes | Frontend platform | You need long jobs, sockets, or custom binaries |
-| Next.js app with server-rendered UI | Vercel-style frontend hosting | The backend is a long-running service |
+| Next.js app with server-rendered UI | Cloudflare Workers (through vinext or OpenNext) or Vercel | The backend is a long-running service |
 | Edge middleware, simple APIs, global routing | Cloudflare Workers-style edge compute | You depend heavily on Node-only packages |
 | Rails, Django, Express, workers, sockets | Container PaaS | You only need static pages and forms |
 | Python ML code or model weights | GPU or inference platform | You can call hosted model APIs instead |
@@ -43,21 +43,20 @@ The most expensive mistake is treating "AI app" as a reason to choose GPU hostin
 
 The frontend home controls deploy previews, rollbacks, domains, cache behavior, and how quickly you can ship copy or UI fixes. For a solo founder, that loop is usually worth more than theoretical portability.
 
-**Pick Vercel-style hosting when:**
+**Pick Cloudflare when (our default):**
 
-- The app is Next.js or another frontend-heavy framework.
-- You want Git-based deploys, preview URLs, and simple production promotion.
-- Most AI work happens through server-side API routes or server actions.
-- You care more about developer speed than custom infrastructure.
+- You want hosting, domain, file storage, queues and [AI Gateway](./cloudflare-ai-gateway) in one account.
+- The site is static, or the framework runs on Workers. For Next.js, `npx vinext check` tells you.
+- You also want Cloudflare as DNS, CDN and firewall.
+- Slow AI work can move to Queues or Workflows instead of holding a page request open.
 
-Vercel's own docs position the platform around quick app deployment, AI SDK integration, and managed deployment workflows. That is exactly the shape of many founder-led AI SaaS products: prompt UI, auth, billing, dashboard, hosted model calls, and frequent copy changes.
+**Pick Vercel when:**
 
-**Pick Cloudflare-style hosting when:**
+- The app is Next.js and needs a feature the Cloudflare adapters don't support yet.
+- You depend on native Node.js packages that don't run on Workers.
+- You want no adapter to set up, and you're happy to keep DNS and email elsewhere.
 
-- The app benefits from edge-first routing, request filtering, or global middleware.
-- You want Workers, Pages, R2, D1, Queues, and AI Gateway close together.
-- The core workload is small HTTP handlers, not large server-rendered React trees.
-- You expect to use Cloudflare as DNS, CDN, WAF, and compute.
+Vercel's own docs position the platform around quick app deployment, AI SDK integration, and managed deployment workflows. The AI SDK also runs on Cloudflare Workers, so it doesn't decide the host for you.
 
 Cloudflare's Workers docs emphasize serverless apps, static assets, AI inference, background jobs, and queues on a global network. That makes Cloudflare strong when the app looks more like an edge service than a classic React SaaS dashboard.
 
@@ -123,14 +122,14 @@ Most solo-founder AI apps fall into one of these patterns.
 
 | Product Shape | Recommended Hosting Pattern | Why It Works |
 |---|---|---|
-| AI wrapper with accounts and billing | Vercel + managed backend + hosted model API | Fast deploys, simple previews, low ops |
-| Edge utility or high-traffic public tool | Cloudflare Workers/Pages + R2/D1/KV where needed | Global latency and low request overhead |
+| AI wrapper with accounts and billing | Cloudflare Workers (or Vercel) + managed backend + hosted model API | Deploys on push, preview links, low ops |
+| Edge utility or high-traffic public tool | Cloudflare Workers + R2/D1/KV where needed | Global latency and low request overhead |
 | App-builder prototype | Built-in Lovable/Bolt/Replit hosting, then export or migrate after validation | Fastest path to a live test |
-| SaaS with workers and webhooks | Vercel or Cloudflare frontend + Railway/Render/Fly worker | Keeps slow work out of page requests |
+| SaaS with workers and webhooks | Cloudflare Queues and Workflows, or any frontend host + Railway/Render/Fly worker | Keeps slow work out of page requests |
 | AI media or custom-model product | Normal web host + managed GPU/inference platform | The web app and model runtime scale separately |
 | Compliance-heavy B2B app | Managed cloud with explicit data controls, logging, and contracts | Procurement needs beat founder convenience |
 
-The table is not a ranking. It is a way to keep the first version honest. A hosted model API can power a real business. A Vercel app with Supabase can handle far more validation than most founders reach. A Cloudflare Worker can run serious production traffic. A GPU cluster is only leverage when inference is the product's bottleneck.
+The table is not a ranking. It is a way to keep the first version honest. A hosted model API can power a real business. A Cloudflare Worker can run serious production traffic. So can a Vercel app with Supabase. A GPU cluster is only leverage when inference is the product's bottleneck.
 
 ## Where Founders Overbuild
 
@@ -148,7 +147,7 @@ The table is not a ranking. It is a way to keep the first version honest. A host
 
 Use this sequence before choosing a vendor:
 
-1. **Name the web framework.** If it is Next.js, start with Vercel unless edge-first constraints are stronger. If it is framework-agnostic or Worker-native, evaluate Cloudflare early.
+1. **Name the web framework.** Start with Cloudflare Workers. If it is Next.js, run `npx vinext check` first, and use Vercel if the app needs something the Cloudflare adapters don't support.
 2. **Name the state boundary.** Decide where auth, database records, files, and sessions live. Do not let this be implicit inside generated code.
 3. **List every slow operation.** Anything that can exceed a normal request-response window belongs in a worker, queue, or workflow.
 4. **Classify AI calls.** Hosted provider API, gateway-routed API, or custom inference. Most start as hosted provider API.
@@ -162,18 +161,19 @@ Recommended path by constraint:
 
 | Constraint | Start Here | Upgrade When |
 |---|---|---|
-| Fastest validated launch | App-builder hosting or Vercel | Users need reliable auth, data exports, and rollback |
-| Next.js SaaS with AI chat | Vercel + managed backend | Background jobs or provider routing becomes important |
-| Global edge utility | Cloudflare Workers/Pages | You need heavy server rendering or Node-specific packages |
+| Fastest validated launch | App-builder hosting, or the host you already know | Users need reliable auth, data exports, and rollback |
+| Next.js SaaS with AI chat | Cloudflare Workers + managed backend, or Vercel if the adapter check fails | Background jobs or provider routing becomes important |
+| Global edge utility | Cloudflare Workers | You need heavy server rendering or Node-specific packages |
 | Long-running backend | Railway, Render, or Fly.io | You need custom networking, enterprise controls, or K8s |
 | Custom model or media generation | Hosted model API first | Volume, latency, or privacy justifies managed GPU |
 | Enterprise procurement | Major cloud or contract-backed PaaS | Internal platform standards require deeper integration |
 
-For a solo founder, the most defensible first answer is usually: Vercel or Cloudflare for the web layer, a managed backend for state, direct hosted model APIs for inference, and a small worker only when the product proves it needs one. Move to specialized infrastructure after the product creates the constraint, not before.
+For a solo founder, the most defensible first answer is usually: Cloudflare or Vercel for the web layer, a managed backend for state, direct hosted model APIs for inference, and a small worker only when the product proves it needs one. Move to specialized infrastructure after the product creates the constraint, not before.
 
 ## See Also
 
-- [Vercel](./vercel) - the frontend-first deployment baseline for many Next.js AI apps.
+- [Cloudflare](./cloudflare) - the default host in our guides, and what Data Advantage uses.
+- [Vercel](./vercel) - the main alternative, made by the team behind Next.js.
 - [Cloudflare Workers vs Vercel Edge Functions](./cloudflare-workers-vs-vercel-edge) - the edge runtime comparison behind many hosting decisions.
 - [Container & PaaS Platforms](./container-paas-platforms) - where to run long-lived backends, workers, sockets, and containers.
 - [ML Inference & GPU Hosting Platforms](./ml-inference-gpu-platforms) - when hosted model APIs stop being enough.

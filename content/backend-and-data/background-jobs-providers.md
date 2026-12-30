@@ -10,6 +10,7 @@ If you're building a SaaS in 2026 and need to run code that doesn't fit in a sin
 |---|---|---|---|---|---|
 | Inngest | Event-driven durable workflows | DX, function-as-a-step pattern, replays | Free → $50/mo | Very high | Indie SaaS doing event-driven async work |
 | Trigger.dev | Durable workflows + cron | OSS-friendly, GitHub-native, agent-friendly | Free → $20/mo | Very high | TypeScript-heavy teams, AI agents |
+| [Cloudflare Queues, Workflows and Cron Triggers](https://developers.cloudflare.com/workflows/) | Queue + durable workflows + cron | All three run in the same Worker project | Free plan available | High | Apps on Cloudflare Workers |
 | [Vercel Queues](../cloud-and-hosting/vercel-queues.md) | Event streaming (durable, at-least-once) | Vercel-native, Fluid Compute | Public beta | High | Vercel-stack apps that want first-party queueing |
 | [Vercel Workflow](../cloud-and-hosting/vercel-workflow.md) | Durable workflows (WDK) | Crash-safe step execution, Vercel-native | Public beta | High | Vercel-stack apps needing pause/resume orchestration |
 | Upstash QStash | HTTP message queue | Serverless-friendly, REST-based | Free → $10/mo | High | Edge / serverless apps wanting simple HTTP queueing |
@@ -29,6 +30,7 @@ The first decision is **what shape of work**. Cron jobs, fire-and-forget async t
 You need to run code on a schedule — daily summary email, hourly cleanup, weekly billing job. No multi-step orchestration, no need to retry indefinitely, no parallelism worth tracking.
 
 Right tools:
+- **Cloudflare Cron Triggers** (built into Workers): schedule a function in the same project as your app, in UTC time
 - **Vercel Cron** (built into Vercel) — schedule a route hit; works for most indie SaaS
 - **GitHub Actions scheduled workflows** — surprisingly capable, free for public repos
 - **Cron-job.org / EasyCron** — external HTTP-based cron, works regardless of your hosting
@@ -252,14 +254,20 @@ Pick when: GCP-deep teams. Skip otherwise.
 ## Pragmatic Stack Patterns
 
 **Indie SaaS, just-cron + occasional async tasks**:
-- Vercel Cron for scheduled jobs (free)
-- Upstash QStash for fire-and-forget tasks ($0–$10/mo)
+- On Cloudflare: Cron Triggers for schedules and Queues for fire-and-forget tasks
+- On Vercel: Vercel Cron for schedules and Upstash QStash for fire-and-forget tasks
 - Total: $0–$10/mo. Don't add complexity.
 
 **Indie SaaS, real durable workflows (onboarding sequences, AI agents, multi-step business logic)**:
 - Inngest or Trigger.dev (free tier → $20-50/mo as you scale)
-- Vercel Cron for plain scheduled jobs you don't want to run through Inngest
+- Cloudflare Cron Triggers or Vercel Cron for plain scheduled jobs you don't want to run through Inngest
 - Total: $0–$50/mo
+
+**Cloudflare-native, all-in on platform**:
+- Cron Triggers for schedules
+- Queues for fire-and-forget, with a dead-letter queue for jobs that keep failing
+- Workflows for durable, multi-step jobs
+- All on the Cloudflare bill
 
 **Vercel-native, all-in on platform**:
 - [Vercel Cron](../cloud-and-hosting/vercel-functions.md) for schedules
@@ -269,7 +277,7 @@ Pick when: GCP-deep teams. Skip otherwise.
 
 **TypeScript team that wants OSS-first**:
 - Trigger.dev (cloud or self-host) for workflows
-- Vercel Cron / GitHub Actions for plain scheduled jobs
+- Cloudflare Cron Triggers, Vercel Cron or GitHub Actions for plain scheduled jobs
 
 **Self-hosted, Node-heavy team**:
 - BullMQ + Redis (Upstash, Railway, Fly) for queues
@@ -287,19 +295,20 @@ Pick when: GCP-deep teams. Skip otherwise.
 
 ## Decision Framework: Three Questions
 
-1. **Are you on Vercel and want first-party?** → Vercel Queues + Vercel Workflow + Vercel Cron. Stop here.
+1. **Do you want your host's own tools?** → Cloudflare: Cron Triggers + Queues + Workflows. Vercel: Vercel Cron + Queues + Workflow. Stop here.
 2. **Do you need multi-step durable workflows?** → Inngest (default) or Trigger.dev (OSS-leaning). Stop here.
-3. **Do you only need fire-and-forget tasks or cron?** → Vercel Cron + Upstash QStash. Stop here.
+3. **Do you only need fire-and-forget tasks or cron?** → Your host's cron + Upstash QStash. Stop here.
 
-Three questions, three picks. Most indie SaaS in 2026 will land on either Inngest/Trigger or the Vercel-native trio. Don't reach for Temporal unless you can articulate why Inngest/Trigger don't fit your workload.
+Three questions, three picks. Most indie SaaS will land on either Inngest/Trigger or the tools built into their host. Don't reach for Temporal unless you can articulate why Inngest/Trigger don't fit your workload.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
 - **Default for durable workflows**: Inngest. The DX is best-in-class and the free tier is generous.
 - **OSS-leaning team**: Trigger.dev or Hatchet.
+- **Apps on Cloudflare**: Cron Triggers + Queues + Workflows.
 - **Vercel-stack apps**: Vercel Queues + Vercel Workflow.
-- **Simple async tasks + cron**: Vercel Cron + Upstash QStash.
+- **Simple async tasks + cron**: Cloudflare Cron Triggers + Queues, or Vercel Cron + Upstash QStash.
 - **Self-host with Redis**: BullMQ.
 - **Genuine enterprise scale, polyglot**: Temporal.
 
@@ -307,6 +316,7 @@ Most importantly: **don't over-engineer.** The "I'll set up Temporal because we'
 
 ## See Also
 
+- [Cloudflare](../cloud-and-hosting/cloudflare.md) — the default host in our guides, with cron, queues and workflows built in
 - [Vercel Queues](../cloud-and-hosting/vercel-queues.md) — deep-dive on the Vercel-native event stream
 - [Vercel Workflow](../cloud-and-hosting/vercel-workflow.md) — deep-dive on Vercel's durable workflow SDK
 - [Vercel Functions](../cloud-and-hosting/vercel-functions.md) — the runtime workers run on
