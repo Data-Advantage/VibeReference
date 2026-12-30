@@ -114,11 +114,11 @@ Many hosting platforms and frameworks have preferred pairings, such as Vercel + 
 
 | Platform | Best For | Free Tier |
 |----------|----------|-----------|
+| **Cloudflare Workers** | Static assets + server code at the edge, with DNS, R2 and email in the same account | Generous |
 | **Vercel** | Next.js apps | Generous (hobby) |
 | **Netlify** | Static sites, Jamstack | Generous |
 | **Railway** | Full-stack with backend services | $5/month credit |
 | **Fly.io** | Docker containers, edge deployment | Limited free tier |
-| **Cloudflare Workers** | Static assets + server code at the edge, with DNS, R2 and email in the same account | Generous |
 | **AWS Amplify** | AWS-native apps | 12 months free tier |
 
 **Recommendation**: Cloudflare Workers with static assets is what Data Advantage uses, for static sites and apps alike. It puts hosting, DNS, storage and email in one account. Vercel remains a smooth choice for Next.js-heavy apps that lean on Vercel-specific features. Compare the two in [Cloudflare Workers vs Vercel Edge](/cloud-and-hosting/cloudflare-workers-vs-vercel-edge).
@@ -139,21 +139,21 @@ Many hosting platforms and frameworks have preferred pairings, such as Vercel + 
 Best for most projects. Maximum AI tool support and community resources.
 - Next.js + Tailwind CSS + shadcn/ui
 - Supabase (database + auth + storage)
-- Vercel (hosting)
+- Cloudflare Workers (hosting), or Vercel
 - Stripe (payments)
 
 ### The "Lean Prototype" Stack
 Fastest path to a working demo. Minimize setup time.
 - Next.js + Tailwind CSS + shadcn/ui
 - Supabase (database + auth)
-- Vercel (hosting)
+- Cloudflare Workers (hosting), or Vercel
 
 ### The "Real-Time SaaS" Stack
 For collaborative tools, live dashboards, and multiplayer features where real-time sync is core.
 - Next.js + Tailwind CSS + shadcn/ui
 - Convex (reactive database + serverless functions)
 - Clerk (auth + user management)
-- Vercel (hosting)
+- Cloudflare Workers (hosting), or Vercel
 
 ### The "Content-First" Stack
 For products where content/SEO is the primary growth channel.

@@ -296,7 +296,7 @@ Pick when: marketing site, docs site, blog — anything fully static.
 
 ## Decision Framework: Three Questions
 
-1. **What''s your primary cloud / hosting?** → Vercel: Vercel CDN bundled. AWS: CloudFront. Else: Cloudflare.
+1. **What''s your primary cloud / hosting?** → Default: Cloudflare. Vercel: Vercel CDN bundled. AWS: CloudFront.
 2. **Is media / egress a major cost?** → Yes: Cloudflare R2 + CDN, or Bunny. No: Cloudflare standard.
 3. **Do you need edge compute / VCL?** → Yes: Cloudflare Workers / Fastly. No: any CDN.
 

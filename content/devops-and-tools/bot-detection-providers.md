@@ -274,17 +274,17 @@ Pick when: you want cheap baseline defense AND a real tool. Don''t rely on alone
 
 ## Decision Framework: Three Questions
 
-1. **Are you on a platform with bundled detection?** → Vercel: BotID. Cloudflare: Turnstile.
+1. **Are you on a platform with bundled detection?** → Cloudflare: Turnstile. Vercel: BotID.
 2. **What''s the threat?** → Signup spam: any CAPTCHA. ATO: Castle + 2FA. Scraping: Cloudflare Bot Management.
 3. **What''s your scale / budget?** → Indie: free tiers fit. Enterprise: budget for Arkose / Sift.
 
-Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Vercel BotID if on Vercel; Cloudflare Turnstile if on Cloudflare; hCaptcha otherwise**. Skip reCAPTCHA unless legacy.
+Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Cloudflare Turnstile by default; Vercel BotID if on Vercel; hCaptcha if you want neither**. Skip reCAPTCHA unless legacy.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
-- **Default on Vercel**: Vercel BotID (bundled).
-- **Default on Cloudflare**: Cloudflare Turnstile (free).
+- **Default**: Cloudflare Turnstile (free, and works on any host).
+- **On Vercel**: Vercel BotID (bundled).
 - **Cross-platform free**: hCaptcha.
 - **EU / accessibility**: Friendly Captcha.
 - **Account takeover focus**: Castle.

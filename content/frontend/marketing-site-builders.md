@@ -1,4 +1,4 @@
-# Marketing Site Builders & Hosting: Webflow, Framer, Next.js + Vercel, Astro, Carrd, Squarespace, WordPress, HubSpot CMS
+# Marketing Site Builders & Hosting: Webflow, Framer, Next.js, Astro, Carrd, Squarespace, WordPress, HubSpot CMS
 
 [⬅️ Frontend Overview](../frontend/)
 
@@ -42,8 +42,8 @@ Right tools:
 You''re Next.js / React-heavy team; marketing site lives in same repo; engineers ship updates.
 
 Right tools:
-- **Next.js + Vercel** — modern default
-- **Astro + Vercel** — content-heavy
+- **Astro + Cloudflare**: content-heavy sites, and our default
+- **Next.js + Cloudflare or Vercel**: when the marketing site shares a repo with a Next.js app
 - **SvelteKit / Nuxt** — alternative frameworks
 
 ### Pre-launch / single-page (the 10% case)
@@ -112,16 +112,16 @@ Weaknesses:
 
 Pick when: brand-aesthetic matters; modern design-led team; willing to trade some maturity for DX.
 
-### Next.js + Vercel — Engineering Default
-Next.js (with Vercel hosting) is the engineering default for marketing sites in 2026.
+### Next.js + Cloudflare or Vercel: Same Repo as the App
+Next.js is a common choice when engineers own the marketing site. A static export runs on Cloudflare Workers with no adapter. Vercel suits sites that use server features.
 
 Strengths:
 - Full code control
 - ISR / Cache Components for fast iteration with static-site benefits
 - Bundled with main app deployment
-- Vercel CDN + analytics
+- CDN and analytics included on both hosts
 - Strong SEO via SSG / ISR
-- Cheap (Vercel free tier covers many sites)
+- Cheap (static files are free on Cloudflare; Vercel has a free tier for non-commercial sites)
 - Same repo as product app
 
 Weaknesses:
@@ -130,8 +130,8 @@ Weaknesses:
 
 Pick when: engineering-heavy team; one repo for marketing + app; want full performance control.
 
-### Astro + Vercel — Content-First
-Astro is content-first static-site generator. Multi-framework support. Excellent for blog / docs heavy sites.
+### Astro + Cloudflare: Content-First
+Astro is content-first static-site generator. Multi-framework support. Excellent for blog / docs heavy sites. Host it on Cloudflare Workers by default, or on Vercel.
 
 Strengths:
 - Best-in-class performance (zero JS by default)
@@ -147,12 +147,12 @@ Weaknesses:
 
 Pick when: content-heavy site (blog / docs); SEO is critical; willing to use multiple frameworks.
 
-### SvelteKit / Nuxt + Vercel — Framework Alternatives
+### SvelteKit / Nuxt: Framework Alternatives
 For Vue (Nuxt) or Svelte (SvelteKit) shops.
 
 Strengths:
 - Native to your stack
-- Vercel hosting
+- Runs on Cloudflare or Vercel
 - Modern DX
 
 Weaknesses:
@@ -289,16 +289,16 @@ Pick when: extreme cost control; engineering team enjoys hand-rolling.
 - Total: $14-39/mo
 
 **Engineering-led indie SaaS**:
-- Next.js + Vercel
+- Astro or Next.js on Cloudflare (or Vercel)
 - Sanity / Contentful for content
-- Total: bundled with Vercel + $0-99/mo CMS
+- Total: hosting + $0-99/mo CMS
 
 **Pre-launch / waitlist**:
 - Carrd or Framer Mini
 - Total: $9/yr (Carrd) or free
 
 **Content-heavy SEO play**:
-- Astro + Vercel + MDX
+- Astro + Cloudflare + MDX
 - Total: free hosting
 
 **Already on HubSpot**:
@@ -324,19 +324,19 @@ Pick when: extreme cost control; engineering team enjoys hand-rolling.
 2. **What''s your content velocity?** → High: visual builder with CMS. Low: code-first.
 3. **Is the marketing site separate from product?** → Yes: visual builder. No (same repo / domain): code-first.
 
-Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Webflow if you have a designer; Next.js + Vercel if you''re engineering-heavy; Framer if modern aesthetic matters most**. Skip WordPress unless you have specific reasons.
+Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Webflow if you have a designer; Astro or Next.js on Cloudflare if you''re engineering-heavy; Framer if modern aesthetic matters most**. Skip WordPress unless you have specific reasons.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
 - **Default for designer-led**: Webflow.
-- **Default for engineering-led**: Next.js + Vercel.
+- **Default for engineering-led**: Astro or Next.js on Cloudflare, with Vercel as the alternative.
 - **Modern aesthetic priority**: Framer.
-- **Content / SEO heavy**: Astro + Vercel.
+- **Content / SEO heavy**: Astro + Cloudflare.
 - **Pre-launch / minimal**: Carrd.
 - **Non-technical solo**: Squarespace.
 - **Already on HubSpot**: HubSpot CMS.
-- **Cost minimal**: Plain HTML on Cloudflare Pages.
+- **Cost minimal**: Plain HTML on Cloudflare Workers.
 - **WordPress preference**: WordPress.com.
 
 The hidden cost in marketing-site builders isn''t the seat fee — it''s **iteration speed.** A team that has to file an engineer ticket for every copy change ships marketing changes 10x slower than a team where marketing edits in Webflow directly. The discipline of: matching tool to who-edits + how-often + what-changes — matters more than which tool. The wrong tool creates bottlenecks; the right one disappears.
@@ -348,6 +348,7 @@ The hidden cost in marketing-site builders isn''t the seat fee — it''s **itera
 - [Documentation Site Builders](docs-site-builders.md) — separate concern
 - [CDN Providers](../cloud-and-hosting/cdn-providers.md) — delivery layer
 - [Image CDN Providers](../cloud-and-hosting/image-cdn-providers.md) — image optimization
+- [Cloudflare](../cloud-and-hosting/cloudflare.md) — our default host
 - [Vercel](../cloud-and-hosting/vercel.md) — Vercel hosting
 - [Vercel Domains](../cloud-and-hosting/vercel-domains.md) — domain mgmt
 - [DNS Providers](../cloud-and-hosting/dns-providers.md) — DNS

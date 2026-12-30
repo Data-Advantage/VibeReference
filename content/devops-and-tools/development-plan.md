@@ -279,10 +279,17 @@ Transition to complete local development:
 - Advanced authentication flows
 
 #### 3.5 Production Deployment
-Deploy to Vercel:
+Deploy to Cloudflare (default). Set the project up once with `npx vinext init`, then:
 ```bash
-npx vercel deploy
+npx @vinext/cloudflare deploy
 ```
+
+Or deploy to Vercel:
+```bash
+npx vercel deploy --prod
+```
+
+Both paths are covered step by step in [Deploying to Production](/guides/deploying-to-production).
 
 Configure production environment variables:
 ```

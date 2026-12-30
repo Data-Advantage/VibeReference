@@ -34,7 +34,7 @@ Deleting the file in a later commit does nothing. Git's whole purpose is to pres
 
 ### Secrets don't belong in source at all
 
-A `.env` mixes two things that should live apart: the *shape* of your configuration (which variables exist) and the *values* of those variables (the actual secrets). The shape is worth sharing so teammates know what to set. The values belong in a secret manager or your host's environment-variable settings — Vercel, Netlify, Railway, Fly, AWS Secrets Manager, Doppler, 1Password — where they're access-controlled and auditable. Version control is neither.
+A `.env` mixes two things that should live apart: the *shape* of your configuration (which variables exist) and the *values* of those variables (the actual secrets). The shape is worth sharing so teammates know what to set. The values belong in a secret manager or your host's environment-variable settings — Cloudflare, Vercel, Netlify, Railway, Fly, AWS Secrets Manager, Doppler, 1Password — where they're access-controlled and auditable. Version control is neither.
 
 ## The safe exception: .env.example
 

@@ -171,7 +171,7 @@ Three questions, three add-ons. Most SaaS at $0–$50K MRR end up with 2–3 too
 
 For most readers building a SaaS in 2026:
 - **Errors**: Sentry. Default. Don't overthink.
-- **Logs**: Axiom (high-volume) or Better Stack (one-vendor consolidation) or Vercel built-ins (if on Vercel).
+- **Logs**: Axiom (high-volume) or Better Stack (one-vendor consolidation) or your host's built-in logs (Cloudflare Workers Logs or Vercel).
 - **Uptime + Status**: Better Stack.
 - **Tracing**: Skip until you have a real distributed system. Then Honeycomb.
 - **APM (one-vendor consolidation)**: Datadog if you can afford it. New Relic if you want generous free tier. Vercel Observability if you're Vercel-native.

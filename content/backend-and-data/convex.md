@@ -272,7 +272,7 @@ See current pricing at [convex.dev/pricing](https://www.convex.dev/pricing).
 | File Storage | **Convex Storage** or Cloudflare R2 |
 | AI Functions | Convex Actions → OpenAI / Anthropic |
 | Frontend | Next.js App Router |
-| Hosting | Vercel |
+| Hosting | Cloudflare (default) or Vercel |
 
 Convex replaces Supabase, Prisma, tRPC, and a custom API layer. For most vibe-coded apps, it's the fastest path from zero to a working backend.
 

@@ -121,7 +121,7 @@ Next.js 15 app with TypeScript, Tailwind CSS, and Prisma ORM.
 - Package manager: pnpm
 - Database: PostgreSQL via Prisma
 - Auth: Clerk
-- Hosting: Vercel
+- Hosting: Cloudflare Workers
 
 ## Conventions
 

@@ -23,7 +23,7 @@ The content sites (VibeReference, VibeWeek, LaunchWeek) each shipped in under a 
 
 - **An AI coding tool**: Claude Code (CLI), Cursor (IDE), or GitHub Copilot. Claude Code is the most effective for full-project scaffolding because it reads your entire codebase and makes multi-file edits.
 - **Node.js 18+** installed locally
-- **A Vercel account** (free tier works fine for launch)
+- **A Cloudflare account** (the free plan is enough for a static site). [Vercel](/cloud-and-hosting/vercel) works too, and the steps for both are below
 - **A domain name** (optional for day one, but you will want it)
 - **A clear idea of what you are building**: Not a vague "something with AI" — a specific product with a specific user. Write it down in one sentence before you open your terminal.
 
@@ -54,7 +54,7 @@ the following pages:
 - /about page
 - /[category]/[topic] dynamic route for content pages
 
-Use static generation where possible. No database needed yet.
+Use static export (output: "export"). No database needed yet.
 ```
 
 AI tools generate a working scaffold in under a minute. The key is specifying App Router explicitly — some tools default to Pages Router, which creates migration headaches later.
@@ -196,7 +196,28 @@ Run a Lighthouse audit before deploying. Next.js static sites should score 90+ o
 - Client-side JavaScript that should be server-rendered
 - Missing font display swap on custom fonts
 
-### Step 11: Deploy to Vercel
+### Step 11: Deploy to Cloudflare
+
+A static site is just a folder of files, so it needs no server and no adapter. Set `output: "export"` in `next.config.ts` and Next.js writes the finished site to `out/`. Then add a `wrangler.jsonc` file in the project root:
+
+```jsonc
+{
+  "name": "my-site",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./out", "not_found_handling": "404-page" }
+}
+```
+
+Build and deploy:
+
+```bash
+npm run build
+npx wrangler deploy
+```
+
+To deploy on every push, connect the GitHub repository to the Worker under **Settings > Builds**. Static export turns off the built-in image resizing, so set `images: { unoptimized: true }` or resize images before you add them. If your site needs server code, follow [Deploying to Production](/guides/deploying-to-production) instead.
+
+**Prefer Vercel?** Use its command line tool. It works with static and server-rendered sites:
 
 ```bash
 # Install Vercel CLI
@@ -213,11 +234,15 @@ Vercel auto-detects Next.js and configures the build. The first deploy takes abo
 
 ### Step 12: Connect Your Domain
 
-In the Vercel dashboard:
-1. Go to your project Settings → Domains
-2. Add your custom domain
-3. Update your DNS records (Vercel provides the exact records)
-4. Wait for SSL certificate provisioning (usually under 10 minutes)
+On Cloudflare:
+1. Add your domain to Cloudflare and switch to its nameservers (domains bought there are ready to go)
+2. Open your Worker and go to **Settings > Domains & Routes > Add > Custom Domain**
+3. Enter your domain. Cloudflare creates the DNS record and the HTTPS certificate
+
+On Vercel:
+1. Go to your project **Settings > Domains** and add your domain
+2. Add the DNS records Vercel shows you
+3. Wait for the HTTPS certificate
 
 ## Sunday Afternoon: Launch Checklist
 
@@ -263,14 +288,14 @@ After shipping multiple sites this way, the pattern is clear:
 
 **Spending Sunday on features instead of content.** The number-one predictor of a content site's success is whether it has good content, not whether it has a dark mode toggle. Write content before features.
 
-**Not deploying until everything is perfect.** Deploy on Saturday night with three pages. You will find bugs faster on a real URL than in localhost. Vercel preview deployments are free — use them.
+**Not deploying until everything is perfect.** Deploy on Saturday night with three pages. You will find bugs faster on a real URL than in localhost. Preview deployments are free on Cloudflare and Vercel, so use them.
 
 ## After the Weekend
 
 A shipped site is a starting point, not a finished product. The Monday after launch:
 
 1. Submit your sitemap to Google Search Console
-2. Set up Vercel Analytics (free tier) for basic traffic data
+2. Turn on Cloudflare Web Analytics (or Vercel Analytics if you host there) for basic traffic data
 3. Write three more content pages — search engines reward fresh content
 4. Share the URL in one community where your target users hang out
 5. Check your Core Web Vitals in Search Console after a few days of real traffic

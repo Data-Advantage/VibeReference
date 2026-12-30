@@ -48,9 +48,9 @@ The compiled output in `.next/` can differ between operating systems, Node.js ve
 
 A typical Next.js project's `.next/` directory ranges from 50 MB to 500 MB depending on the number of pages and the size of your dependency tree. The cache directory alone can be hundreds of megabytes. Every build changes thousands of files. If you committed `.next/`, every deployment would generate massive diffs full of minified JavaScript that no human can review. Your Git history would balloon, your clones would slow down, and `git status` would become unusable during development.
 
-## How Vercel and Netlify handle it
+## How Cloudflare, Vercel and Netlify handle it
 
-If you deploy to Vercel or Netlify — the two most common platforms for Next.js apps — neither expects `.next/` to exist in your repository. Their build process is straightforward:
+If you deploy to Cloudflare Workers, Vercel or Netlify, none of them expects `.next/` to exist in your repository. Their build process is straightforward:
 
 1. Clone your repository
 2. Run `npm ci` (or `pnpm install --frozen-lockfile`) to install dependencies

@@ -34,23 +34,23 @@ An SSL certificate is a digital document that:
 
 ## SSL Implementation in VibeReference
 
-### With Vercel (Recommended)
+### With Cloudflare (Default)
 
-Vercel automatically provisions and renews SSL certificates for all domains connected to your VibeReference project:
+If your app runs on Cloudflare Workers, HTTPS is part of adding the domain:
+
+1. Add your domain to Cloudflare and switch to its nameservers
+2. Add the domain to your Worker under **Settings > Domains & Routes**
+3. Cloudflare [issues and renews the certificate](https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/) for you
+
+If Cloudflare sits in front of an app on another host, set the SSL/TLS mode to **Full (strict)**. That encrypts both halves of the trip and checks the other host's certificate.
+
+### With Vercel
+
+Vercel also issues and renews certificates for every domain connected to your project:
 
 1. Add your custom domain in the Vercel dashboard
 2. Verify domain ownership (usually through DNS configuration)
-3. Vercel provisions an SSL certificate through Let's Encrypt
-4. HTTPS is automatically enabled for your domain
-
-### With Cloudflare
-
-If using Cloudflare for DNS and security:
-
-1. Add your domain to Cloudflare and point nameservers
-2. Set SSL/TLS encryption mode (typically "Full" or "Full (strict)")
-3. Cloudflare provides SSL between visitors and Cloudflare
-4. Ensure secure connection between Cloudflare and Vercel
+3. HTTPS turns on once the DNS records resolve
 
 ### Manual Certificate Handling
 

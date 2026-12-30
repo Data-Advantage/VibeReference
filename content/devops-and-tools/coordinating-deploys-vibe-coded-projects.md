@@ -20,6 +20,8 @@ The result: after a few months, your projects look like they were built by diffe
 
 ## Deploy Architecture
 
+This fleet ran on Vercel when the guide was written. The same setup works on [Cloudflare](/cloud-and-hosting/cloudflare), the default in our guides: one Worker per site, Workers Builds in place of Vercel builds, and `npx wrangler rollback` in place of **Promote to Production**.
+
 ### One Vercel Project Per Site
 
 The simplest and most common setup for vibe-coded projects:

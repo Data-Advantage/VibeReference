@@ -31,7 +31,7 @@ Picking is now a real decision with real consequences. The framework you pick sh
 
 **Weaknesses**:
 - App Router learning curve (Server Components vs Client Components, caching layers, async boundaries)
-- Vercel-shaped — works best on Vercel; functional but second-class everywhere else
+- Built around Vercel. Other hosts need an adapter: on Cloudflare that is vinext (in beta) or OpenNext, and some features lag behind
 - Bundle size can balloon if not managed
 - Caching behavior has been a source of confusion across versions (substantially better in v15+)
 
@@ -151,7 +151,7 @@ See: [Next.js reference](/frontend/nextjs).
 | **Bundle size** | Medium | Smallest | Small | Medium | Medium | Medium |
 | **Ecosystem size** | Largest | Medium | Smaller | Smaller | Smaller (Vue) | Smallest (newest) |
 | **AI tooling fit** | Best | OK | OK | OK | OK | OK |
-| **Best deployment** | Vercel | Cloudflare/Netlify | Vercel/CF | Anywhere | Anywhere | CF/Vercel |
+| **Best deployment** | Vercel, or Cloudflare with an adapter | Cloudflare/Netlify | Vercel/CF | Anywhere | Anywhere | CF/Vercel |
 | **Hiring pool** | Largest | Medium | Small | Small | Medium (Vue) | Smallest |
 | **Best for** | Most SaaS | Content/marketing | Svelte-team SaaS | Web-platform purist | Vue teams | Type-safety obsessed |
 
@@ -180,21 +180,21 @@ Most SaaS in 2026 fit one of these:
 
 ### Pattern A: "AI SaaS Default"
 - **Frontend**: Next.js
-- **Hosting**: Vercel
-- **AI**: AI SDK + AI Gateway (per [AI Gateway](/cloud-and-hosting/vercel-ai-gateway))
+- **Hosting**: [Cloudflare Workers](/cloud-and-hosting/cloudflare) through vinext or OpenNext, or Vercel
+- **AI**: AI SDK + an AI gateway ([Cloudflare](/cloud-and-hosting/cloudflare-ai-gateway) or [Vercel](/cloud-and-hosting/vercel-ai-gateway))
 - **DB**: Neon Postgres (per [Vercel Functions](/cloud-and-hosting/vercel-functions))
 - **Auth**: Clerk or Better Auth (per [Auth Providers](/auth-and-payments/auth-providers))
 - **Best for**: most indie / mid-market AI SaaS
 
 ### Pattern B: "Content + Light SaaS"
 - **Frontend**: Astro for content, Next.js or SvelteKit for the app
-- **Hosting**: Cloudflare Pages
+- **Hosting**: Cloudflare Workers
 - **DB**: Cloudflare D1 / Neon
 - **Best for**: content-heavy products with separate app
 
 ### Pattern C: "SvelteKit Full-Stack"
 - **Frontend**: SvelteKit
-- **Hosting**: Vercel or Cloudflare
+- **Hosting**: Cloudflare or Vercel
 - **DB**: Postgres or Convex
 - **Auth**: Better Auth
 - **Best for**: teams that prefer Svelte's mental model

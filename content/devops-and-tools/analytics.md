@@ -22,6 +22,7 @@ Analytics is the systematic computational analysis of data or statistics, used t
 
 ## Common Analytics Tools
 
+- **Cloudflare Web Analytics**: Visits and page speed for any site, no custom events
 - **Vercel Analytics**: Built-in analytics for Vercel-deployed applications
 - **Google Analytics**: Comprehensive web and app analytics platform
 - **Mixpanel**: Event-based user analytics platform
@@ -37,4 +38,4 @@ Analytics is the systematic computational analysis of data or statistics, used t
 
 ## How It's Used in VibeReference
 
-In Day 5 of the VibeReference workflow, you'll implement basic analytics to track key user actions in your SaaS application. This includes setting up Vercel Analytics, configuring event tracking for important conversion points, and monitoring Web Vitals for performance. Starting with minimal analytics helps you understand user behavior without overcomplicating your launch. 
+In Day 5 of the VibeReference workflow, you'll implement basic analytics to track key user actions in your SaaS application. This includes setting up Cloudflare Web Analytics (or Vercel Analytics if you host there), configuring event tracking for important conversion points, and monitoring Web Vitals for performance. Starting with minimal analytics helps you understand user behavior without overcomplicating your launch. 

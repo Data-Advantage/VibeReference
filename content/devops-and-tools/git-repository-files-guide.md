@@ -107,7 +107,7 @@ NEXT_PUBLIC_API_URL=http://localhost:3000/api
 
 **Commit `.env.example`.** It documents what environment variables the project needs without exposing real values. New developers clone the repo, copy `.env.example` to `.env`, fill in their own values, and they're running.
 
-**Gitignore everything else.** `.env`, `.env.local`, `.env.production` — all of them. Production secrets should live in your hosting provider's secrets management (Vercel environment variables, GitHub Actions secrets, AWS Secrets Manager) and never touch a git repository.
+**Gitignore everything else.** `.env`, `.env.local`, `.env.production` — all of them. Production secrets should live in your hosting provider's secrets management (Cloudflare Worker secrets, Vercel environment variables, GitHub Actions secrets, AWS Secrets Manager) and never touch a git repository.
 
 **What if you already committed a `.env` file?** Removing it from the repo is not enough. The secrets are still in git history. You need to rotate every key in that file immediately, then remove the file from history using `git filter-repo` or the BFG Repo-Cleaner.
 

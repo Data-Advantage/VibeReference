@@ -72,7 +72,8 @@ Store API keys and sensitive data in GitHub Settings > Secrets and variables:
 
 ## Integrations
 
-- **Vercel**: Automatic deployments from GitHub pushes
+- **Cloudflare Workers Builds**: Automatic deployments from GitHub pushes
+- **Vercel**: Automatic deployments and previews from GitHub pushes
 - **Netlify**: Alternative deployment platform with GitHub integration
 - **Linear/Jira**: Link issues and PRs to project management tools
 - **Dependabot**: Automated dependency updates via PRs

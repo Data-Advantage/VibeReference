@@ -292,26 +292,27 @@ Pick when: you have simple cron / event-triggered jobs and you don''t want anoth
 
 **Just need cron / scheduled jobs**:
 - GitHub Actions (simple cases)
+- Cloudflare Cron Triggers (on [Cloudflare](../cloud-and-hosting/cloudflare.md))
 - Vercel Cron (per [Vercel Functions](../cloud-and-hosting/vercel-functions.md))
 - Total: bundled
 
 ## Decision Framework: Three Questions
 
-1. **Are you connecting external SaaS tools, or running in-app workflows?** → External tools: Zapier / Make / n8n. In-app: Inngest / Trigger.dev / Vercel Workflow.
+1. **Are you connecting external SaaS tools, or running in-app workflows?** → External tools: Zapier / Make / n8n. In-app: Inngest / Trigger.dev / Cloudflare Workflows / Vercel Workflow.
 2. **Who owns the automation?** → Non-technical: Zapier / Make. Devs: Inngest / Trigger.dev / Pipedream / n8n.
 3. **What''s your scale?** → Indie: Zapier / Inngest / Trigger.dev. Mid-market+: Workato or DIY.
 
-Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Zapier or Make for connect-tools; Inngest or Trigger.dev for in-app workflows; Vercel Workflow if you''re on Vercel for in-app**.
+Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Zapier or Make for connect-tools; Inngest or Trigger.dev for in-app workflows; Cloudflare Workflows or Vercel Workflow if you want your host''s own**.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
 - **Connect external tools (no-code)**: Zapier or Make.
-- **In-app durable workflows (code)**: Inngest, Trigger.dev, or Vercel Workflow.
+- **In-app durable workflows (code)**: Inngest, Trigger.dev, Cloudflare Workflows, or Vercel Workflow.
 - **Code-first developer automation**: Pipedream or n8n.
 - **OSS / self-host**: n8n or Trigger.dev OSS.
 - **Enterprise iPaaS**: Workato or Tray.io.
-- **Simple cron**: GitHub Actions or Vercel Cron.
+- **Simple cron**: Cloudflare Cron Triggers, Vercel Cron or GitHub Actions.
 - **AWS-native**: Step Functions.
 
 The hidden cost in workflow automation isn''t the per-task fee — it''s **the day a critical Zap silently fails** and you discover three weeks later that customer onboarding broke. iPaaS tools are excellent at the happy path; failure visibility is often weak. Add monitoring on critical Zaps; don''t put load-bearing business logic on no-code tools without backup; treat workflow automation as code (versioned, tested, observed) once it matters.

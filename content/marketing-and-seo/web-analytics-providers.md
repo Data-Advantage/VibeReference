@@ -279,18 +279,18 @@ Pick when: you already use PostHog. Don''t install PostHog just for marketing-si
 
 ## Decision Framework: Three Questions
 
-1. **Are you on a platform that bundles analytics?** → Vercel: use Vercel Analytics. Cloudflare: use Cloudflare Web Analytics.
+1. **Are you on a platform that bundles analytics?** → Cloudflare: use Cloudflare Web Analytics. Vercel: use Vercel Analytics.
 2. **Do EU customers / privacy matter?** → Yes: Plausible / Fathom / Simple Analytics. No: GA4 still works.
 3. **Do you need OSS / self-host?** → Yes: Umami or Plausible self-hosted or Matomo. No: anything hosted.
 
-Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Plausible if you want privacy-first hosted; Vercel Analytics if you''re on Vercel; Umami if you want OSS / self-host**. Skip GA4 unless you have specific reasons.
+Three questions, three picks. The 90% answer for indie SaaS in 2026 is **Plausible if you want privacy-first hosted; Cloudflare Web Analytics or Vercel Analytics if you want your host''s own; Umami if you want OSS / self-host**. Skip GA4 unless you have specific reasons.
 
 ## Verdict
 
 For most readers building a SaaS in 2026:
 - **Default**: Plausible (or Fathom if you prefer their UX).
+- **On Cloudflare**: Cloudflare Web Analytics (free, web vitals included).
 - **On Vercel**: Vercel Analytics (bundled, web vitals included).
-- **On Cloudflare**: Cloudflare Web Analytics (free).
 - **OSS / self-host**: Umami or Matomo.
 - **Already on PostHog**: PostHog Web mode.
 - **E-commerce / Google Ads**: GA4 (despite UX pain).

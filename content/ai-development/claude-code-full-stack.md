@@ -141,10 +141,10 @@ Claude reads the component code, checks the API route, inspects the Prisma query
 
 ## Deployment
 
-Claude can help with deployment configuration for platforms like Vercel, Railway, or Fly.io:
+Claude can help with deployment configuration for platforms like Cloudflare, Vercel, Railway, or Fly.io:
 
 ```
-> Set up this project for deployment on Vercel. Create the necessary
+> Set up this project for deployment on Cloudflare Workers. Create the necessary
   configuration, set up environment variables for the database URL and
   auth secrets, and make sure the Prisma client is generated during build.
 ```

@@ -9,7 +9,7 @@ Analytics setup, user feedback loops, iteration strategies, and marketing channe
 ## The First Week After Launch
 
 ### Day 1: Monitor everything
-- Watch Vercel Analytics for errors and performance issues
+- Watch your host's logs for errors (Cloudflare Observability or Vercel Logs) and your analytics for slow pages
 - Check Supabase logs for failed queries or auth issues
 - Monitor Stripe for payment processing problems
 - Respond to every piece of user feedback within hours
@@ -26,24 +26,25 @@ Analytics setup, user feedback loops, iteration strategies, and marketing channe
 
 ## Analytics Setup
 
-### Vercel Analytics
+### Visits and Page Speed
 
-Enable in your Vercel project settings. It provides:
+Turn on Cloudflare Web Analytics in the Cloudflare dashboard. If you host on Vercel, turn on Vercel Analytics in the project settings. Either one gives you:
 - **Web Vitals** — Real performance data from users
 - **Page views** — Traffic patterns by page
 - **Top referrers** — Where traffic comes from
 
 ### Custom Event Tracking
 
-Track key user actions beyond page views:
+Track key user actions beyond page views. Cloudflare Web Analytics doesn't record custom events, so use a product analytics tool such as PostHog:
 
 ```typescript
 // lib/analytics.ts
+import posthog from 'posthog-js'
+
 export function trackEvent(name: string, properties?: Record<string, string>) {
-  // Vercel Analytics
-  if (typeof window !== 'undefined' && window.va) {
-    window.va('event', { name, ...properties })
-  }
+  if (typeof window === 'undefined') return
+  posthog.capture(name, properties)
+  // On Vercel you can use track(name, properties) from '@vercel/analytics' instead
 }
 ```
 
@@ -210,7 +211,7 @@ You probably don't need to worry about scale yet. But when you do:
 
 1. **Database**: Add indexes for slow queries, optimize N+1 queries, consider read replicas
 2. **Caching**: Add Redis or in-memory caching for frequently-accessed data
-3. **CDN**: Vercel handles this by default, but verify static assets are cached
+3. **CDN**: Cloudflare and Vercel both handle this by default, but verify static assets are cached
 4. **Background jobs**: Move slow operations (emails, AI calls, image processing) to background workers
 5. **Monitoring**: Add error tracking (Sentry) and uptime monitoring (Better Uptime)
 

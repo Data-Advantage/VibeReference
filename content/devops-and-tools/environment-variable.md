@@ -7,11 +7,11 @@ Store sensitive keys and configuration specific to the deployment environment. N
 ## Authentication Redirect URLs
 
 ```
-NEXT_PUBLIC_SITE_URL=http://localhost:3000 # Change for production (e.g., https://your-app.vercel.app)
+NEXT_PUBLIC_SITE_URL=http://localhost:3000 # Change for production (e.g., https://yourdomain.com)
 NEXT_PUBLIC_AUTH_REDIRECT_URL=http://localhost:3000/auth/callback # Adjust if necessary
 ```
 
-## Supabase Configuration (usually installed via Vercel-Supabase integration or manually from Supabase dashboard)
+## Supabase Configuration (copy from the Supabase dashboard, or install through the Vercel integration if you host there)
 
 ```
 NEXT_PUBLIC_SUPABASE_URL=YOUR_SUPABASE_URL

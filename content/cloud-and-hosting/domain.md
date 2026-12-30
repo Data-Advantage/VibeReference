@@ -29,9 +29,9 @@ Domain names are the addresses users type into their browsers to access your web
 
 ## Domain Management Platforms
 
+- **Cloudflare**: Sells domains at cost, with DNS and hosting in the same account. The default in our guides
 - **Namecheap**: User-friendly interface with competitive pricing
 - **Google Domains**: Simple management with Google integration
-- **Cloudflare**: Advanced features with security benefits
 - **GoDaddy**: Popular option with wide TLD selection
 - **Vercel Domains**: Simplified domain management for Vercel-deployed projects
 

@@ -1,14 +1,26 @@
 ---
 title: "Deploying to Production"
+description: "Put your SaaS live: deploy to Cloudflare Workers from GitHub, set secrets, connect your domain and roll back safely, with the Vercel steps as an alternative."
+lastReviewed: "2026-12-29"
 ---
 
 # Deploying to Production
 
-Vercel deployment, environment variables, custom domains, SSL, and CI/CD basics for your SaaS app.
+How to put your SaaS app live: hosting, secrets, a custom domain, HTTPS and a safe way to ship changes. The steps use [Cloudflare](/cloud-and-hosting/cloudflare), which is the hosting Data Advantage uses. Prefer Vercel? Follow the [Vercel alternative](#vercel-alternative) for hosting, then use the same checklist.
 
-## Deploying to Vercel
+## Cloudflare or Vercel?
 
-Vercel is the default hosting platform for Next.js apps. Deployment takes minutes.
+| Question | Cloudflare Workers | Vercel |
+|---|---|---|
+| Next.js setup | Needs an adapter (vinext, in beta, or OpenNext) | No adapter needed |
+| Static sites | Free, with no request limit | Included in every plan, with usage limits |
+| Domain, file storage and email in the same account | Yes | Domains and storage, no email sending |
+| Deploy on every push, test link per pull request | Yes | Yes |
+| Choose it when | You want one account for everything | You rely on Vercel-only features |
+
+Pick one before launch and stay with it. Running both doubles the settings you have to keep in step.
+
+## Deploying to Cloudflare
 
 ### First Deployment
 
@@ -17,35 +29,49 @@ Vercel is the default hosting platform for Next.js apps. Deployment takes minute
    git init
    git add .
    git commit -m "Initial commit"
-   gh repo create my-app --public --push --source .
+   gh repo create my-app --private --push --source .
    ```
 
-2. **Connect to Vercel**:
-   - Go to vercel.com and sign in with GitHub
-   - Click "Add New Project"
-   - Select your repository
-   - Vercel auto-detects Next.js settings
-   - Click "Deploy"
+2. **Get the app ready.** For Next.js, Cloudflare recommends [vinext](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/). Check first, then set it up:
+   ```bash
+   npx vinext check
+   npx vinext init
+   ```
+   If the check reports a feature you need, use the [OpenNext adapter](https://developers.cloudflare.com/workers/framework-guides/web-apps/opennext/) or Vercel. For other frameworks, follow Cloudflare's [framework guides](https://developers.cloudflare.com/workers/framework-guides/).
 
-That's it. Every push to `main` now triggers an automatic deployment.
+3. **Connect GitHub**:
+   - Sign in at [dash.cloudflare.com](https://dash.cloudflare.com)
+   - Go to **Workers & Pages > Create application** and choose your repository
+   - Make sure the Worker name matches the name in your project's config file
+   - Check the build and deploy commands, then deploy
+
+Every push to `main` now builds and deploys. This feature is called [Workers Builds](https://developers.cloudflare.com/workers/ci-cd/builds/).
+
+**Which plan?** The free plan allows 10 ms of processing per request. Static sites fit. Apps that build pages on the server usually need [Workers Paid](https://developers.cloudflare.com/workers/platform/pricing/), which starts at $5 a month (December 2026).
 
 ### Preview Deployments
 
-Every pull request gets its own preview URL automatically. This is useful for:
-- Testing changes before merging
-- Sharing work-in-progress with others
-- Running QA on a production-like environment
+Turn on builds for other branches in the Worker's **Settings > Builds**, and each pull request gets its own test link. Two things to know:
+
+- Preview links are public by default. Don't put private data behind them.
+- Previews don't copy your production settings. Set their variables separately, and point them at a test database.
 
 ## Environment Variables
 
-### Setting Variables in Vercel
+### Setting Variables in Cloudflare
 
-Go to **Project Settings > Environment Variables** and add each variable.
+Cloudflare keeps two separate lists, and mixing them up is a common cause of "it works locally but not live":
 
-Vercel supports three environments:
-- **Production** — Your live site
-- **Preview** — PR preview deployments
-- **Development** — Used with `vercel dev` locally
+| List | Where | Use it for |
+|------|-------|-----------|
+| Build variables | **Settings > Build** | Values needed while the site is built, including anything starting with `NEXT_PUBLIC_` |
+| Runtime variables and secrets | **Settings > Variables and Secrets** | Values the running app reads, such as your Stripe key |
+
+Save keys as **Secret**, not plain text. You can also add one from the terminal:
+
+```bash
+npx wrangler secret put STRIPE_SECRET_KEY
+```
 
 ### Required Variables for a Typical SaaS
 
@@ -71,30 +97,21 @@ NEXT_PUBLIC_APP_URL=https://yourdomain.com
 
 ## Custom Domains
 
-### Adding a Domain in Vercel
+### Adding a Domain in Cloudflare
 
-1. Go to **Project Settings > Domains**
-2. Enter your domain (e.g., `myapp.com`)
-3. Vercel shows DNS records to configure
+1. Add your domain to Cloudflare and switch the nameservers at your registrar to the two Cloudflare gives you. Domains bought through Cloudflare skip this step.
+2. Open your Worker and go to **Settings > Domains & Routes > Add > Custom Domain**.
+3. Enter the exact address, such as `myapp.com`. Add `www.myapp.com` too if you want it to work.
 
-### DNS Configuration
-
-If your domain is registered elsewhere (Namecheap, Google Domains, etc.):
-
-| Type | Name | Value |
-|------|------|-------|
-| A | @ | `76.76.21.21` |
-| CNAME | www | `cname.vercel-dns.com` |
-
-If you want to use Vercel as your DNS provider (recommended), update your nameservers to the ones Vercel provides.
+Cloudflare creates the DNS record for you. If a record for that name already exists, delete it first or the domain won't attach.
 
 ### SSL/HTTPS
 
-Vercel provides free SSL certificates automatically. No configuration needed. Certificates auto-renew.
+The HTTPS certificate is created and renewed automatically. A new domain can take a little while to become active.
 
 ### Redirect www to apex (or vice versa)
 
-In your Vercel domain settings, choose your preferred domain. Vercel will automatically redirect the other variant.
+Pick one address as the main one. In your domain's **Rules** section, add a redirect rule that sends the other address to it. The other address needs its own proxied DNS record for the rule to run. Search engines then see one site, not two.
 
 ## Production Checklist
 
@@ -109,7 +126,7 @@ Before going live, verify:
 
 ### Functionality
 - [ ] Authentication flow works (signup, login, logout, password reset)
-- [ ] Payment flow works with a real card (use Stripe's test mode toggle)
+- [ ] Payment flow works with a Stripe test card in test mode, then with one small real payment you refund
 - [ ] All pages load without errors (check browser console)
 - [ ] Forms submit correctly
 - [ ] Emails are delivered (verify SMTP or email service)
@@ -128,48 +145,11 @@ Before going live, verify:
 - [ ] CORS configured correctly
 - [ ] Error pages don't expose stack traces
 
-## Build & Deploy Settings
-
-### Vercel Build Configuration
-
-In **Project Settings > General**:
-- **Framework Preset**: Next.js (auto-detected)
-- **Build Command**: `next build` (default)
-- **Output Directory**: `.next` (default)
-- **Node.js Version**: 18.x or 20.x
-
-### Ignoring Builds
-
-To skip deployments for non-code changes (like docs), add to `vercel.json`:
-
-```json
-{
-  "ignoreCommand": "git diff HEAD^ HEAD --quiet -- . ':!docs' ':!*.md'"
-}
-```
-
 ## Monitoring After Deployment
 
-### Vercel Analytics
-
-Enable in **Project Settings > Analytics**. Provides:
-- Core Web Vitals (LCP, FID, CLS)
-- Page views and visitor counts
-- Performance by page
-
-### Vercel Logs
-
-Go to **Project > Logs** to see:
-- Serverless function invocations
-- Build logs
-- Error traces
-
-### Set Up Alerts
-
-Configure alerts in Vercel for:
-- Build failures
-- High error rates
-- Performance degradation
+- **Logs**: open your Worker and go to **Observability** to see requests, errors and anything your code logs.
+- **Visits and page speed**: turn on Cloudflare Web Analytics. It doesn't track actions such as sign-ups, so add a tool like PostHog for those.
+- **Alerts**: set up a [Cloudflare notification](https://developers.cloudflare.com/notifications/) and an [uptime check](/devops-and-tools/uptime-synthetic-monitoring-tools) so you hear about problems before customers do.
 
 ## Continuous Deployment Workflow
 
@@ -180,16 +160,65 @@ main (production) ← PR ← feature-branch (preview)
 ```
 
 1. Create a feature branch
-2. Push changes → Vercel creates a preview deployment
-3. Test on the preview URL
-4. Open a PR → Team reviews code + preview
-5. Merge to `main` → Vercel deploys to production
+2. Push changes, and the host builds a preview
+3. Test on the preview link
+4. Open a pull request and review the code
+5. Merge to `main`, and the host deploys to production
 
 ### Rollbacks
 
-If a bad deployment goes live:
-1. Go to **Project > Deployments**
-2. Find the last working deployment
-3. Click the three-dot menu > **Promote to Production**
+If a bad deployment goes live on Cloudflare:
 
-This is instant — no rebuild needed.
+1. Open your Worker and go to **Deployments**
+2. Find the last version that worked
+3. Choose **Rollback**, or run `npx wrangler rollback`
+
+A rollback restores your code. It does not undo changes to your database, so plan database changes separately.
+
+## Vercel Alternative
+
+Vercel makes Next.js, so there is no adapter to set up. Use this section in place of the Cloudflare steps above.
+
+### First Deployment on Vercel
+
+1. Push your code to GitHub
+2. Go to vercel.com and sign in with GitHub
+3. Click **Add New Project** and select your repository
+4. Vercel detects the Next.js settings. Click **Deploy**
+
+Every push to `main` deploys, and every pull request gets a preview link.
+
+### Variables on Vercel
+
+Go to **Project Settings > Environment Variables**. Each variable can apply to **Production** (your live site), **Preview** (pull request deployments) or **Development** (used with `vercel dev`).
+
+### Domain on Vercel
+
+1. Go to **Project Settings > Domains** and enter your domain
+2. Add the DNS records Vercel shows you at your registrar, or switch to Vercel's nameservers
+3. Choose which address redirects to the other
+
+The HTTPS certificate is automatic. The [Vercel domain setup guide](/guides/vercel-domain-setup-guide) covers the common problems.
+
+### Skipping Builds
+
+To skip deployments for changes that only touch docs, add this to `vercel.json`:
+
+```json
+{
+  "ignoreCommand": "git diff HEAD^ HEAD --quiet -- . ':!docs' ':!*.md'"
+}
+```
+
+### Monitoring and Rollback on Vercel
+
+- **Visits and page speed**: turn on [Vercel Analytics](/cloud-and-hosting/vercel-analytics) in the project's **Analytics** tab
+- **Logs**: open **Project > Logs** for function calls and errors
+- **Rollback**: go to **Project > Deployments**, find the last good one, open the three-dot menu and choose **Promote to Production**
+
+## See Also
+
+- [Cloudflare for Solo Founders](/cloud-and-hosting/cloudflare)
+- [Cloudflare Workers vs Vercel Edge Functions](/cloud-and-hosting/cloudflare-workers-vs-vercel-edge)
+- [AI App Hosting Decision Framework](/cloud-and-hosting/ai-app-hosting-decision-framework)
+- [Post-Launch Growth Playbook](/guides/post-launch-growth-playbook)

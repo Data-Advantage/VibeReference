@@ -150,7 +150,7 @@ See current pricing at [xano.com/pricing](https://www.xano.com/pricing).
 | File Storage | **Xano Storage** or Cloudflare R2 |
 | AI Integration | Xano function stack → OpenAI / Anthropic |
 | Frontend | WeWeb / FlutterFlow / Next.js App Router |
-| Hosting | Xano-managed (backend) + Vercel (Next.js frontend) |
+| Hosting | Xano-managed (backend) + Cloudflare or Vercel (Next.js frontend) |
 
 Xano replaces the need for a separate database, ORM, API server, and job runner. For teams building on no-code frontends, it's often the only backend tool needed.
 

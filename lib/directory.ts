@@ -135,13 +135,31 @@ async function mdToHtml(content: string): Promise<string> {
     .use(remarkGfm)
     .use(remarkHtml, { sanitize: false })
     .process(content);
+  const seenIds = new Map<string, number>();
   // Wrap <table> elements in a scrollable container for mobile
   return result
     .toString()
-    .replace(/<table>/g, '<div class="table-scroll-wrapper"><table>')
+    .replace(/<table>/g, '<div class="table-scroll-wrapper" tabindex="0"><table>')
     .replace(/<\/table>/g, '</table></div>')
     // Strip .md extensions from relative links (foo.md → foo, ./foo.md → ./foo, ../bar/baz.md → ../bar/baz)
-    .replace(/href="((?:\.{1,2}\/)?[^"]*?)\.md"/g, 'href="$1"');
+    .replace(/href="((?:\.{1,2}\/)?[^"]*?)\.md"/g, 'href="$1"')
+    // Give each heading the id GitHub would, so #section links work
+    .replace(/<h([1-6])>(.*?)<\/h\1>/g, (match, level: string, inner: string) => {
+      const base = inner
+        .replace(/<[^>]+>/g, "")
+        .replace(/&(?:#x?[0-9a-f]+|[a-z]+);/gi, "")
+        .trim()
+        .toLowerCase()
+        .replace(/[^\p{L}\p{N}\s_-]/gu, "")
+        .replace(/\s/g, "-");
+      if (!base) return match;
+      const count = seenIds.get(base) ?? 0;
+      seenIds.set(base, count + 1);
+      return `<h${level} id="${count ? `${base}-${count}` : base}">${inner}</h${level}>`;
+    })
+    // Wide code boxes and tables scroll sideways, so keyboard users need to focus them
+    .replace(/<pre>/g, '<pre tabindex="0">')
+    .replace(/<input type="checkbox"/g, '<input type="checkbox" aria-label="Checklist item"');
 }
 
 function extractTitle(
