@@ -66,9 +66,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '', '/pricing', '/about', '/blog',
   ].map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: route === '' ? 1 : 0.8,
   }))
 
   // Add dynamic pages (blog posts, etc.)
@@ -78,6 +75,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [...staticPages]
 }
 ```
+
+Google ignores `priority` and `changeFrequency`, and it trusts `lastModified` only when the date is real. For blog posts, use the date the post last changed, not the build time. See [Sitemaps](/marketing-and-seo/sitemap).
 
 ### Robots.txt
 
@@ -183,14 +182,14 @@ Focus on content types that attract your target audience:
 ### Setup
 
 1. Go to search.google.com/search-console
-2. Add your property (use the URL prefix method)
-3. Verify ownership via DNS record or HTML file
+2. Add a Domain property, which covers `www`, subdomains and both `http` and `https`
+3. Verify ownership with the DNS record Google gives you
 4. Submit your sitemap URL
 
 ### Key Reports
 
 - **Performance** — Which queries drive clicks, impressions, and your average position
-- **Coverage** — Which pages are indexed and which have errors
+- **Page indexing** — Which pages are indexed, and why others aren't
 - **Core Web Vitals** — Performance issues affecting rankings
 - **Links** — External sites linking to you
 

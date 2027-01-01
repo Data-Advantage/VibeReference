@@ -23,8 +23,8 @@ Key benefits:
 | **Self-hosted** | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | **Open source** | ❌ | ❌ | ❌ | ❌ | ✅ (gateway) | ✅ |
 | **Semantic caching** | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| **Exact-match caching** | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| **Fallbacks / routing** | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ |
+| **Exact-match caching** | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ |
+| **Fallbacks / routing** | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | **Load balancing** | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ |
 | **Observability dashboard** | ✅ | ✅ | ✅ | CloudWatch | ✅ | ✅ |
 | **Spend analytics** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -32,7 +32,7 @@ Key benefits:
 | **RAG / Knowledge bases** | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
 | **IAM / SSO access control** | Vercel teams | Cloudflare | ❌ | AWS IAM | ✅ | ❌ |
 | **VPC / private networking** | ❌ | ❌ | ❌ | ✅ | ❌ | Self-hosted |
-| **Guardrails / content filters** | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| **Guardrails / content filters** | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
 | **Free tier** | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 
 ## Supported Providers
@@ -50,8 +50,8 @@ Key benefits:
 
 | Gateway | Base price | Caching savings | Volume discounts |
 |---------|-----------|----------------|-----------------|
-| **Vercel AI Gateway** | Included in Vercel plan | Yes (exact match) | With Vercel plan |
-| **Cloudflare AI Gateway** | Free (within Workers limits) | Yes (exact match) | Cloudflare plans |
+| **Vercel AI Gateway** | No markup on provider token prices | Provider prompt caching only | With Vercel plan |
+| **Cloudflare AI Gateway** | Core features free; 5% fee if you buy prepaid credits (January 2027) | Yes (exact match) | Cloudflare plans |
 | **OpenRouter** | Free gateway, pay model prices | No | No (pass-through) |
 | **AWS Bedrock** | Pay-per-token (no gateway fee) | No | Provisioned throughput |
 | **Portkey** | Free tier; $49–$199/mo paid | Yes (semantic + exact) | Enterprise plans |
@@ -63,46 +63,38 @@ OpenRouter passes provider costs to you at or slightly above list price. Vercel 
 
 ### Vercel AI Gateway
 
-Best for teams already on Vercel. Tight integration with the Vercel AI SDK — pass `gateway()` in your config and observability is automatic. No separate account or API key. Caching is exact-match only. Does not support fallbacks or load balancing across providers.
+Best for teams already on Vercel. The AI SDK uses it when you pass a `provider/model` name as plain text, and requests are logged automatically. It supports [backup models and provider ordering](https://vercel.com/docs/ai-gateway/models-and-providers/model-fallbacks), and [budgets](https://vercel.com/docs/ai-gateway/observability-and-spend/budgets) that refuse requests once you reach a limit. It uses each provider's prompt caching, but doesn't store full answers for reuse.
 
 ```typescript
-import { gateway } from '@vercel/ai-sdk-gateway';
 import { generateText } from 'ai';
 
 const { text } = await generateText({
-  model: gateway('openai/gpt-4o'),
+  model: 'provider/model-name', // pick one from Vercel's model list
   prompt: 'Hello',
 });
 ```
 
-**Strengths**: Zero-setup for Vercel users, integrated spend dashboard
-**Limitations**: No fallbacks, no semantic caching, Vercel-only
+**Strengths**: Little setup for Vercel users, fallbacks, budgets, integrated spend dashboard
+**Limitations**: No full-response or semantic caching
 
 ---
 
 ### Cloudflare AI Gateway
 
-Best for teams building on Cloudflare Workers or Pages. The gateway runs at Cloudflare's edge — low latency, global distribution, and no additional infrastructure. Supports a wide range of providers with exact-match caching and rate limiting.
+Best for teams building on Cloudflare Workers. It offers exact-match caching, rate limiting and guardrails, plus [dynamic routing](https://developers.cloudflare.com/ai-gateway/features/routing/dynamic-routing/) for backup models and traffic splits. [Policies](https://developers.cloudflare.com/ai-gateway/features/policies/) cap spending in dollars. You can pay AI providers with your own keys or with prepaid Cloudflare credits.
 
 ```typescript
-const response = await fetch(
-  'https://gateway.ai.cloudflare.com/v1/{account-id}/{gateway-id}/openai/chat/completions',
-  {
-    method: 'POST',
-    headers: {
-      'Authorization': `Bearer ${OPENAI_API_KEY}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({
-      model: 'gpt-4o',
-      messages: [{ role: 'user', content: 'Hello' }],
-    }),
-  }
+const answer = await env.AI.run(
+  'provider/model-name', // pick one from Cloudflare's model catalog
+  { messages: [{ role: 'user', content: 'Hello' }] },
+  { gateway: { id: 'my-gateway' } }
 );
 ```
 
-**Strengths**: Edge-native, free tier, easy to set up
-**Limitations**: No fallbacks, no semantic caching, no routing logic
+**Strengths**: Free core features, spending caps, no provider keys needed with prepaid credits
+**Limitations**: No semantic caching, and dynamic routes accept only the OpenAI chat format
+
+See [Cloudflare AI Gateway](./cloudflare-ai-gateway) for billing choices and setup.
 
 ---
 
