@@ -53,6 +53,17 @@
   ],
   "data": [
     {
+      "id": "account",
+      "holds": [
+        "name",
+        "email address"
+      ],
+      "ownedBy": "member",
+      "storedIn": "convex",
+      "sensitivity": "personal",
+      "keptFor": "Until the member deletes the account"
+    },
+    {
       "id": "draft",
       "holds": [
         "notes",
@@ -83,18 +94,83 @@
       ]
     }
   ],
+  "platforms": [
+    {
+      "id": "web",
+      "kind": "web",
+      "state": "planned",
+      "url": "https://follow-up.example.com",
+      "supports": "Current phones and desktop browsers, down to 360 pixels wide"
+    }
+  ],
+  "codingTools": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "kind": "cli",
+      "usedFor": "Builds and changes the whole app",
+      "instructions": [
+        "AGENTS.md"
+      ],
+      "connectedTo": [
+        "convex",
+        "clerk"
+      ]
+    }
+  ],
   "services": [
     {
       "id": "workers",
       "name": "Cloudflare Workers",
       "does": "hosting",
-      "state": "in-use"
+      "state": "in-use",
+      "plan": "Free",
+      "configFile": "wrangler.jsonc",
+      "whenDown": "The whole app is unreachable.",
+      "howToLeave": "The app is ordinary web code. Move the build to another host and point the domain at it."
     },
     {
       "id": "clerk",
       "name": "Clerk",
       "does": "sign-in",
-      "state": "in-use"
+      "state": "in-use",
+      "receives": [
+        "account"
+      ],
+      "whenDown": "Nobody can sign in. People already signed in keep working until their session ends.",
+      "howToLeave": "Export the user list, then ask people to set a new password.",
+      "settings": [
+        {
+          "id": "sign-in-methods",
+          "name": "Sign-in methods",
+          "value": [
+            "Google",
+            "Email code"
+          ],
+          "why": "No passwords to lose or reset."
+        },
+        {
+          "id": "redirects-dev",
+          "name": "Allowed redirect addresses",
+          "value": [
+            "http://localhost:3000"
+          ],
+          "appliesIn": [
+            "dev"
+          ]
+        },
+        {
+          "id": "redirects-prod",
+          "name": "Allowed redirect addresses",
+          "value": [
+            "https://follow-up.example.com"
+          ],
+          "appliesIn": [
+            "prod"
+          ],
+          "why": "Sign-in fails when the live address is missing here."
+        }
+      ]
     },
     {
       "id": "convex",
@@ -103,14 +179,75 @@
       "state": "in-use",
       "considered": [
         "Supabase"
-      ]
+      ],
+      "receives": [
+        "account",
+        "draft"
+      ],
+      "configFile": "convex/schema.ts",
+      "howToLeave": "Export every table, then load it into another database."
     },
     {
       "id": "ai-gateway",
       "name": "Cloudflare AI Gateway",
       "does": "ai-gateway",
       "state": "in-use",
-      "purpose": "Writes the email drafts"
+      "purpose": "Carries every AI request, so cost and errors are in one place",
+      "receives": [
+        "draft"
+      ],
+      "settings": [
+        {
+          "id": "log-requests",
+          "name": "Save request text in logs",
+          "value": false,
+          "why": "Meeting notes are private."
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Claude API",
+      "vendor": "Anthropic",
+      "does": "ai-model",
+      "state": "in-use",
+      "purpose": "Writes the email drafts",
+      "receives": [
+        "draft"
+      ],
+      "whenDown": "The member keeps their notes and sees a button to try again."
+    }
+  ],
+  "ai": [
+    {
+      "id": "write-email",
+      "does": "Turns meeting notes into a follow-up email",
+      "workflows": [
+        "write-follow-up"
+      ],
+      "service": "anthropic",
+      "model": "claude-haiku-5-5",
+      "through": "ai-gateway",
+      "fallbacks": [
+        {
+          "service": "anthropic",
+          "model": "claude-sonnet-5-6"
+        }
+      ],
+      "instructions": [
+        "convex/prompts/follow-up.md"
+      ],
+      "spendLimit": "20 emails a day for each member, then a message to come back tomorrow",
+      "why": "Short text, so a small fast model is enough."
+    }
+  ],
+  "domains": [
+    {
+      "id": "app",
+      "name": "follow-up.example.com",
+      "usedFor": "app",
+      "environment": "prod",
+      "dnsWith": "workers"
     }
   ],
   "environments": [
@@ -126,7 +263,8 @@
           "service": "convex",
           "mode": "test"
         }
-      ]
+      ],
+      "deploys": "by-hand"
     },
     {
       "id": "prod",
@@ -143,7 +281,10 @@
           "service": "convex",
           "mode": "live"
         }
-      ]
+      ],
+      "deploys": "on-push",
+      "deployedBy": "workers",
+      "undo": "Roll back to the last version in the Cloudflare dashboard, then revert the change in the code."
     }
   ],
   "variables": [
@@ -174,6 +315,45 @@
         "dev",
         "prod"
       ]
+    },
+    {
+      "name": "CLERK_WEBHOOK_SIGNING_SECRET",
+      "purpose": "Proves a message really came from Clerk",
+      "service": "clerk",
+      "secret": true,
+      "keptIn": "Convex environment variables",
+      "neededIn": [
+        "dev",
+        "prod"
+      ]
+    }
+  ],
+  "webhooks": [
+    {
+      "id": "clerk-users",
+      "service": "clerk",
+      "path": "/clerk-users-webhook",
+      "events": [
+        "user.created",
+        "user.updated",
+        "user.deleted"
+      ],
+      "does": "Keeps the member list in step, and deletes drafts when an account is deleted",
+      "signedWith": "CLERK_WEBHOOK_SIGNING_SECRET",
+      "neededIn": [
+        "dev",
+        "prod"
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "id": "tone-picker",
+      "controls": "Lets the member pick a tone before the email is written",
+      "onIn": [
+        "dev"
+      ],
+      "removeWhen": "The tone picker is live for everyone"
     }
   ],
   "qualities": [

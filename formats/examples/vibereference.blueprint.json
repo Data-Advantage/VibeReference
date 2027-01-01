@@ -1,0 +1,319 @@
+{
+  "$schema": "../openblueprint/schema/0.1/blueprint.schema.json",
+  "openblueprint": "0.1",
+  "id": "vibereference",
+  "name": "VibeReference",
+  "description": "A free reference site that helps solo founders who build with AI choose their workflow and tools.",
+  "visibility": "public",
+  "promise": {
+    "user": "Solo founder who builds with AI",
+    "job": "Choose how to build, then which tools to use",
+    "outcome": "A workflow and a list of tools, with the trade-offs explained",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "agents",
+        "icp"
+      ]
+    }
+  },
+  "workflows": [
+    {
+      "id": "read-guide",
+      "name": "Find and read a guide",
+      "state": "available",
+      "acceptance": [
+        {
+          "id": "no-sign-up",
+          "text": "Every guide opens without an account."
+        },
+        {
+          "id": "links-work",
+          "text": "Every link between guides points to a guide that exists."
+        }
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents",
+          "policy"
+        ]
+      }
+    }
+  ],
+  "outOfScope": [
+    "Accounts",
+    "Forms that collect personal data",
+    "Rankings or claims without a source"
+  ],
+  "interfaces": [
+    {
+      "id": "llms",
+      "kind": "feed",
+      "state": "available",
+      "url": "https://www.vibereference.com/llms.txt",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents"
+        ]
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "id": "web",
+      "kind": "web",
+      "state": "available",
+      "url": "https://www.vibereference.com/"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "layer": "framework",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents"
+        ]
+      }
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind CSS",
+      "layer": "styling",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents"
+        ]
+      }
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "layer": "language",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents"
+        ]
+      }
+    }
+  ],
+  "codingTools": [
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "kind": "cli",
+      "instructions": [
+        "AGENTS.md",
+        "CLAUDE.md"
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "stack"
+        ]
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "workers",
+      "name": "Cloudflare Workers",
+      "does": "hosting",
+      "state": "in-use",
+      "purpose": "Serves the finished pages",
+      "replaces": "vercel",
+      "configFile": "wrangler.jsonc",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents",
+          "wrangler"
+        ]
+      }
+    },
+    {
+      "id": "workers-builds",
+      "name": "Cloudflare Workers Builds",
+      "does": "ci",
+      "state": "in-use",
+      "purpose": "Builds and releases every change to main",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents"
+        ]
+      }
+    },
+    {
+      "id": "cloudflare-dns",
+      "name": "Cloudflare DNS",
+      "does": "dns",
+      "state": "in-use",
+      "settings": [
+        {
+          "id": "proxied",
+          "name": "Proxy status of both site addresses",
+          "value": "Proxied",
+          "why": "The Worker only gets visitors while this is on.",
+          "provenance": {
+            "basis": "observed",
+            "sources": [
+              "agents",
+              "wrangler"
+            ]
+          },
+          "visibility": "public"
+        }
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "wrangler"
+        ]
+      }
+    },
+    {
+      "id": "web-analytics",
+      "name": "Cloudflare Web Analytics",
+      "does": "analytics",
+      "state": "in-use",
+      "purpose": "Counts page views without cookies",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "policy"
+        ]
+      }
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "does": "code-host",
+      "state": "in-use",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents"
+        ]
+      }
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "does": "hosting",
+      "state": "leaving",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents"
+        ],
+        "note": "The site moved on 2026-12-25."
+      }
+    }
+  ],
+  "repositories": [
+    {
+      "id": "main",
+      "url": "https://github.com/Data-Advantage/VibeReference",
+      "liveBranch": "main",
+      "holds": "The site, its articles and these formats"
+    }
+  ],
+  "domains": [
+    {
+      "id": "www",
+      "name": "www.vibereference.com",
+      "usedFor": "app",
+      "environment": "production",
+      "dnsWith": "cloudflare-dns",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "wrangler"
+        ]
+      }
+    },
+    {
+      "id": "apex",
+      "name": "vibereference.com",
+      "usedFor": "redirect",
+      "redirectsTo": "www",
+      "dnsWith": "cloudflare-dns",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "wrangler"
+        ]
+      }
+    }
+  ],
+  "environments": [
+    {
+      "id": "production",
+      "kind": "production",
+      "url": "https://www.vibereference.com/",
+      "branch": "main",
+      "hostedOn": "workers",
+      "deploys": "on-push",
+      "deployedBy": "workers-builds",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "agents"
+        ]
+      },
+      "visibility": "public"
+    }
+  ],
+  "qualities": [
+    {
+      "id": "no-tracking-cookies",
+      "kind": "privacy",
+      "requirement": "No page sets a cookie for tracking.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "policy"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "agents",
+      "title": "Repository guide for agents",
+      "path": "AGENTS.md",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "icp",
+      "title": "Who the site is for",
+      "path": "docs/icp.md",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "policy",
+      "title": "Privacy policy page",
+      "path": "app/policy/page.tsx",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "stack",
+      "title": "The stack Data Advantage uses",
+      "path": "lib/site.ts",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "wrangler",
+      "title": "Cloudflare setup file",
+      "path": "wrangler.jsonc",
+      "retrieved": "2027-01-01"
+    }
+  ]
+}

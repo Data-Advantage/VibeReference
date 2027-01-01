@@ -7,7 +7,7 @@ Plain JSON files that describe a software company and its apps, so people, tools
 | Format | The question it answers | Goes with |
 |---|---|---|
 | [OpenVenture](openventure/) | Is this a business? Who each app is for, what it costs, how people find it, what it still needs. | [LaunchWeek](https://www.launchweek.ai) |
-| [OpenBlueprint](openblueprint/) | What are we building, and on what? What people can do with the app, its data, services and settings. | [VibeWeek](https://www.vibeweek.ai) |
+| [OpenBlueprint](openblueprint/) | What are we building, and on what? What people can do with the app, its data, its vendors and how each one is set up. | [VibeWeek](https://www.vibeweek.ai) |
 
 [OPF](https://github.com/OpenPresentation/opf) does this for slide decks: a plain file that a person, a tool or an agent can read and write.
 
@@ -44,7 +44,7 @@ Beyond the schemas, the checker finds pointers that lead nowhere, ids used twice
 
 1. **Names, never secrets.** No field is for a key or password. The checker refuses text that looks like one. It can't catch every secret, so look before you publish.
 2. **Say how you know.** `provenance` marks a statement as `observed` (seen in a source), `decided` (the owner chose it) or `assumed` (a guess).
-3. **Private unless you say so.** Nothing is public until the file says `"visibility": "public"`. Even then, these stay private until each is marked public too: strategy, costs, metrics, readiness, agents, environments and variables. Limits, rules, open questions, extensions and local file paths are never exported.
+3. **Private unless you say so.** Nothing is public until the file says `"visibility": "public"`. Even then, these stay private until each is marked public too: strategy, costs, metrics, readiness, agents, environments, variables, service settings, webhooks and switches. Limits, rules, open questions, extensions and local file paths are never exported.
 4. **No unknown fields.** A typo is an error. Your own data goes in `extensions`, under a name you own, such as `com.example.review`.
 
 `public` applies rule 3. Publishing the original file does not, even if it is full of `private` labels.
@@ -62,7 +62,9 @@ Beyond the schemas, the checker finds pointers that lead nowhere, ids used twice
 
 They were written from public pages read between 2026-12-22 and 2027-01-01, so prices may have changed since and the blueprints are not complete. Lines marked `assumed` were drafted to test the format and are not the owner's stated position.
 
-[`follow-up-writer.blueprint.json`](examples/follow-up-writer.blueprint.json) is a made-up app that shows the private parts too: environments, settings and rules.
+[`follow-up-writer.blueprint.json`](examples/follow-up-writer.blueprint.json) is a made-up app that shows every technical part filled in, including the private ones: environments, settings, webhooks and rules.
+
+[`vibereference.blueprint.json`](examples/vibereference.blueprint.json) describes the site in this repository, from the files in this repository.
 
 ## Versions
 

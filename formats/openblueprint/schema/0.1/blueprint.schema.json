@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "blueprint.schema.json",
   "title": "OpenBlueprint app",
-  "description": "DRAFT. What an app does and how it is built: workflows, data, services, environments and the names of its settings.",
+  "description": "DRAFT. What an app does, what it is built on and how that is set up: workflows, data, platforms, services and their settings, environments and the names of its variables.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -117,6 +117,13 @@
       },
       "description": "Ways other software uses it."
     },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Platform"
+      },
+      "description": "Where people use it: the web, a phone, a terminal."
+    },
     "technologies": {
       "type": "array",
       "items": {
@@ -124,12 +131,26 @@
       },
       "description": "What it is written with."
     },
+    "codingTools": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CodingTool"
+      },
+      "description": "AI tools that write or change the code."
+    },
     "services": {
       "type": "array",
       "items": {
         "$ref": "#/$defs/Service"
       },
       "description": "Outside services it depends on."
+    },
+    "ai": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/AiUse"
+      },
+      "description": "What it uses AI models for, and which ones."
     },
     "repositories": {
       "type": "array",
@@ -178,6 +199,13 @@
       },
       "description": "Where the code is."
     },
+    "domains": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Domain"
+      },
+      "description": "Web addresses it owns."
+    },
     "environments": {
       "type": "array",
       "items": {
@@ -191,6 +219,20 @@
         "$ref": "#/$defs/Variable"
       },
       "description": "Settings it needs, by name. Private unless marked public one by one."
+    },
+    "webhooks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Webhook"
+      },
+      "description": "Messages services send to the app. Private unless marked public one by one."
+    },
+    "switches": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Switch"
+      },
+      "description": "Features that can be turned on or off. Private unless marked public one by one."
     },
     "jobs": {
       "type": "array",
@@ -973,6 +1015,58 @@
           "minLength": 1,
           "description": "A label for the account it sits in. Never a login or a password."
         },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "The service's own site or guide."
+        },
+        "plan": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The plan the account is on, such as Free or Pro. What it costs goes in the venture file."
+        },
+        "allowance": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How much that plan allows, and what happens after."
+        },
+        "region": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Where it runs or keeps data."
+        },
+        "receives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "What the app sends it. Ids from `data`.",
+          "uniqueItems": true
+        },
+        "whenDown": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What people see when it stops working."
+        },
+        "howToLeave": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How to take the data out and move to another service."
+        },
+        "configFile": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The file in the repository that holds its setup, such as wrangler.jsonc. Never in a public export."
+        },
+        "settings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Setting"
+          },
+          "description": "Choices made in its own settings. Private unless marked public one by one."
+        },
         "visibility": {
           "$ref": "#/$defs/Visibility",
           "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
@@ -1022,6 +1116,26 @@
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
           "description": "Id of the service it runs on."
+        },
+        "deploys": {
+          "type": "string",
+          "enum": [
+            "on-push",
+            "on-approval",
+            "by-hand",
+            "not-deployed"
+          ],
+          "description": "What puts new code here. on-push: every change to the branch. on-approval: someone says yes first."
+        },
+        "deployedBy": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service that builds and releases it."
+        },
+        "undo": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How to go back to the version before."
         },
         "modes": {
           "type": "array",
@@ -1139,6 +1253,483 @@
           "checked"
         ]
       }
+    },
+    "Platform": {
+      "type": "object",
+      "description": "A place people can use the app.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "web",
+            "ios",
+            "android",
+            "desktop",
+            "browser-extension",
+            "terminal",
+            "chat",
+            "other"
+          ],
+          "description": "The sort of place."
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "planned",
+            "available",
+            "retired"
+          ],
+          "description": "Whether people can use it there."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Where to open it or get it, such as a store page."
+        },
+        "supports": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The oldest or smallest version that must work, such as iOS 18 or a 360 pixel wide screen."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "kind"
+      ]
+    },
+    "CodingTool": {
+      "type": "object",
+      "description": "An AI tool that writes or changes the code.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The product used."
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "cli",
+            "ide",
+            "cloud",
+            "self-hosted",
+            "app-builder",
+            "other"
+          ],
+          "description": "How you work with it: in a terminal, in an editor, on someone else's computer, on your own server, or in a browser that builds the app for you."
+        },
+        "usedFor": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Which work it does here."
+        },
+        "instructions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Files in the repository that tell it how to work, such as AGENTS.md. Never in a public export."
+        },
+        "connectedTo": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Services it can reach directly, for example over MCP. Ids from `services`.",
+          "uniqueItems": true
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind"
+      ]
+    },
+    "Domain": {
+      "type": "object",
+      "description": "A web address the app owns.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The address without https://, such as www.example.com.",
+          "pattern": "^(\\*\\.)?([a-z0-9-]+\\.)+[a-z0-9-]{2,}$"
+        },
+        "usedFor": {
+          "type": "string",
+          "enum": [
+            "app",
+            "redirect",
+            "api",
+            "email",
+            "other"
+          ],
+          "description": "Its job. app: where people go. redirect: sends them on. email: where the app's mail comes from."
+        },
+        "environment": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the environment it opens."
+        },
+        "redirectsTo": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the domain it sends people to."
+        },
+        "registeredWith": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service it was bought through."
+        },
+        "dnsWith": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service that holds its DNS records."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "Setting": {
+      "type": "object",
+      "description": "A choice made in a service's own settings, which the code does not show.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the service calls it, such as Sign-in methods."
+        },
+        "value": {
+          "description": "What it is set to. A list when several are picked. Never a key or password.",
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            }
+          ]
+        },
+        "appliesIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Environments set this way. Leave out when it is the same in all of them. Ids from `environments`.",
+          "uniqueItems": true
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why it is set this way."
+        },
+        "checked": {
+          "type": "string",
+          "format": "date",
+          "description": "The day it was last seen set this way. Written YYYY-MM-DD."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "value"
+      ]
+    },
+    "Webhook": {
+      "type": "object",
+      "description": "A message a service sends to the app when something happens there.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "service": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service that sends it."
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Where the app receives it.",
+          "pattern": "^/"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Which events it is sent for, by the service's own names."
+        },
+        "does": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the app does with it."
+        },
+        "signedWith": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,99}$",
+          "description": "Name of the variable whose value proves the message is real. It must be in `variables`."
+        },
+        "neededIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Environments that need it. Ids from `environments`.",
+          "uniqueItems": true
+        },
+        "presentIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Environments where it has been seen to be set up. Ids from `environments`.",
+          "uniqueItems": true
+        },
+        "checked": {
+          "type": "string",
+          "format": "date",
+          "description": "The day `presentIn` was checked. Written YYYY-MM-DD."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "service",
+        "path"
+      ],
+      "dependentRequired": {
+        "presentIn": [
+          "checked"
+        ]
+      }
+    },
+    "Model": {
+      "type": "object",
+      "description": "An AI model and who runs it.",
+      "additionalProperties": false,
+      "properties": {
+        "service": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service that runs it."
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The model, by the service's own name."
+        }
+      },
+      "required": [
+        "service",
+        "model"
+      ]
+    },
+    "AiUse": {
+      "type": "object",
+      "description": "One thing the app uses an AI model for.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "does": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the model is asked to do."
+        },
+        "workflows": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the workflows that use it.",
+          "uniqueItems": true
+        },
+        "service": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service that runs the model."
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The model, by the service's own name."
+        },
+        "through": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the gateway the request goes through."
+        },
+        "fallbacks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Model"
+          },
+          "description": "What to try next when that fails, in order."
+        },
+        "instructions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Files in the repository that hold its prompts. Never in a public export."
+        },
+        "spendLimit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The most it may cost or be used, and what happens at the limit."
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why this model."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "does",
+        "service",
+        "model"
+      ]
+    },
+    "Switch": {
+      "type": "object",
+      "description": "A feature that can be turned on or off without changing the code.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "controls": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it turns on."
+        },
+        "setWith": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service that holds the switch."
+        },
+        "onIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Environments where it is on. Ids from `environments`.",
+          "uniqueItems": true
+        },
+        "removeWhen": {
+          "type": "string",
+          "minLength": 1,
+          "description": "When it can go."
+        },
+        "checked": {
+          "type": "string",
+          "format": "date",
+          "description": "The day `onIn` was checked. Written YYYY-MM-DD."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "controls"
+      ]
     }
   }
 }

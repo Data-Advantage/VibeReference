@@ -65,6 +65,19 @@ const POINTERS = {
     replaces: "services",
     neededIn: "environments",
     presentIn: "environments",
+    appliesIn: "environments",
+    onIn: "environments",
+    environment: "environments",
+    registeredWith: "services",
+    dnsWith: "services",
+    deployedBy: "services",
+    connectedTo: "services",
+    through: "services",
+    setWith: "services",
+    receives: "data",
+    redirectsTo: "domains",
+    workflows: "workflows",
+    signedWith: "variables",
   },
 };
 // The ids a pointer field holds, or undefined when the field is a list of things rather than of ids.
@@ -76,7 +89,7 @@ function pointerTargets(doc, kind) {
   return Object.fromEntries(
     Object.entries(POINTERS[kind]).map(([field, where]) => {
       const list = where.split("/").reduce((node, key) => node?.[key], doc);
-      return [field, { where, ids: new Set((list ?? []).map((item) => item.id)) }];
+      return [field, { where, ids: new Set((list ?? []).map((item) => item.id ?? item.name)) }];
     }),
   );
 }
@@ -112,6 +125,16 @@ function checkVenture(venture, add) {
   if (sellsDirectly(venture) && !onSale) add("warning", "nothing-to-buy", "/business/takesMoney", "says it takes money, but no paid plan is on sale");
 }
 
+// Frameworks put variables with these prefixes into the code every visitor downloads.
+const SENT_TO_BROWSER = /^(NEXT_PUBLIC_|VITE_|PUBLIC_|EXPO_PUBLIC_|NUXT_PUBLIC_|REACT_APP_|VUE_APP_|GATSBY_)/;
+const NAMES_A_SECRET = /(secret|password|(api|private|secret|access|signing)[ _-]?key|(access|api|auth|bearer)[ _-]?token)s?$/i;
+
+// Needed somewhere, looked for, and not found there.
+function checkPresent(item, label, path, rule, add) {
+  const missing = item.presentIn ? (item.neededIn ?? []).filter((id) => !item.presentIn.includes(id)) : [];
+  if (missing.length) add("warning", rule, path, `${label} is needed in ${missing.join(", ")} but was not found there`);
+}
+
 function checkBlueprint(blueprint, add) {
   checkPointers(blueprint, "blueprint", add);
   if (!blueprint.workflows?.length) add("warning", "no-workflow", "/workflows", "does not say what anyone can get done with it");
@@ -122,8 +145,29 @@ function checkBlueprint(blueprint, add) {
   blueprint.variables?.forEach((v, i) => {
     if (names.has(v.name)) add("error", "duplicate-variable", `/variables/${i}/name`, `"${v.name}" is listed twice`);
     names.add(v.name);
-    const missing = v.presentIn ? (v.neededIn ?? []).filter((id) => !v.presentIn.includes(id)) : [];
-    if (missing.length) add("warning", "variable-missing", `/variables/${i}`, `${v.name} is needed in ${missing.join(", ")} but was not found there`);
+    checkPresent(v, v.name, `/variables/${i}`, "variable-missing", add);
+    if (v.secret && SENT_TO_BROWSER.test(v.name)) {
+      add("error", "secret-in-browser", `/variables/${i}/name`, `${v.name} is marked secret, but its prefix sends the value to every visitor`);
+    }
+  });
+  blueprint.webhooks?.forEach((w, i) => {
+    checkPresent(w, `the "${w.id}" webhook`, `/webhooks/${i}`, "webhook-missing", add);
+    if (!w.signedWith) add("warning", "webhook-unsigned", `/webhooks/${i}`, "nothing says how the app knows the message is real");
+  });
+  blueprint.services?.forEach((s, i) => {
+    const setIn = new Map(); // setting name -> environments it is already set for; "all" when it names none
+    s.settings?.forEach((setting, j) => {
+      const at = `/services/${i}/settings/${j}`;
+      if (typeof setting.value === "string" && NAMES_A_SECRET.test(setting.name)) {
+        add("error", "looks-like-a-secret", at, `"${setting.name}" sounds like a key or password; list its name in variables instead`);
+      }
+      const before = setIn.get(setting.name) ?? [];
+      const now = setting.appliesIn ?? ["all"];
+      if (before.length && (before.includes("all") || now.includes("all") || now.some((id) => before.includes(id)))) {
+        add("error", "setting-conflict", at, `"${setting.name}" is set more than once for the same environment`);
+      }
+      setIn.set(setting.name, [...before, ...now]);
+    });
   });
 }
 
@@ -235,9 +279,9 @@ export function validate(doc, { dir = process.cwd() } = {}) {
 }
 
 // These stay private unless they say public themselves, whatever they sit in.
-// The fields without a visibility of their own (limits, rules, openQuestions) can never be exported.
-const PRIVATE_BY_DEFAULT = new Set(["strategy", "costs", "metrics", "readiness", "agents", "environments", "variables"]);
-const NEVER_PUBLIC = new Set(["extensions", "limits", "rules", "openQuestions"]);
+// The fields without a visibility of their own, and paths inside the repository, can never be exported.
+const PRIVATE_BY_DEFAULT = new Set(["strategy", "costs", "metrics", "readiness", "agents", "environments", "variables", "settings", "webhooks", "switches"]);
+const NEVER_PUBLIC = new Set(["extensions", "limits", "rules", "openQuestions", "instructions", "configFile"]);
 
 function keepPublic(node, inherited, key) {
   if (Array.isArray(node)) {
@@ -295,11 +339,13 @@ function publicDoc(doc, kind, inherited = "private") {
   const kept = keepPublic(doc, inherited);
   // A venture's stage is required, so an app that hides it can't be shown.
   if (!kept || (kind === "venture" && !kept.lifecycle)) return undefined;
-  // An environment's modes are required to name their service, so they go when the service does.
-  for (const e of kept.environments ?? []) {
-    const services = new Set((kept.services ?? []).map((s) => s.id));
-    if (e.modes) e.modes = e.modes.filter((m) => services.has(m.service));
-  }
+  // These are required to name their service, so they go when the service does.
+  const services = new Set((kept.services ?? []).map((s) => s.id));
+  const shown = (list) => list?.filter((item) => services.has(item.service));
+  for (const e of kept.environments ?? []) if (e.modes) e.modes = shown(e.modes);
+  if (kept.webhooks) kept.webhooks = shown(kept.webhooks);
+  if (kept.ai) kept.ai = shown(kept.ai);
+  for (const use of kept.ai ?? []) if (use.fallbacks) use.fallbacks = shown(use.fallbacks);
   dropLocalPaths(kept);
   tidyPointers(kept, kind);
   return kept;

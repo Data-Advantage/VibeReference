@@ -111,6 +111,49 @@ test("keys and passwords are refused anywhere, even in extensions", () => {
   }
 });
 
+test("how each service is set up is described, and mix-ups are caught", () => {
+  const environments = [{ id: "dev", kind: "development" }, { id: "prod", kind: "production" }];
+  const withSettings = (...settings) => blueprint({ environments, services: [{ id: "s", name: "S", does: "sign-in", state: "in-use", settings: settings.map((s, i) => ({ id: `s${i}`, name: "Methods", value: true, ...s })) }] });
+  for (const value of ["on", 3, false, ["a", "b"]]) assert.deepEqual(rules(withSettings({ value })), []);
+  for (const value of [null, {}, [{}]]) assert.equal(validate(withSettings({ value })).ok, false);
+  assert.deepEqual(rules(withSettings({ appliesIn: ["dev"] }, { appliesIn: ["prod"] })), []);
+  assert.deepEqual(rules(withSettings({ appliesIn: ["dev"] }, { appliesIn: ["dev", "prod"] })), ["setting-conflict"]);
+  assert.deepEqual(rules(withSettings({}, { appliesIn: ["prod"] })), ["setting-conflict"]);
+  assert.deepEqual(rules(withSettings({ appliesIn: ["gone"] })), ["broken-pointer"]);
+  assert.deepEqual(rules(withSettings({ name: "Webhook secret", value: "short" })), ["looks-like-a-secret"]);
+  assert.deepEqual(rules(withSettings({ name: "Access token lifetime", value: "1 hour" })), []);
+});
+
+test("a secret may not have a name that sends it to the browser", () => {
+  assert.deepEqual(rules(blueprint({ variables: [{ name: "NEXT_PUBLIC_A_KEY", secret: true }] })), ["secret-in-browser"]);
+  assert.deepEqual(rules(blueprint({ variables: [{ name: "NEXT_PUBLIC_A_KEY", secret: false }, { name: "A_KEY", secret: true }] })), []);
+});
+
+test("webhooks need a known signing secret and must be where they are needed", () => {
+  const hook = { id: "h", service: "s", path: "/hook", signedWith: "S_SECRET", neededIn: ["prod"] };
+  const withHook = (extra) => blueprint({ services: [{ id: "s", name: "S", does: "payments", state: "in-use" }], environments: [{ id: "prod", kind: "production" }], variables: [{ name: "S_SECRET", secret: true }], webhooks: [{ ...hook, ...extra }] });
+  assert.deepEqual(rules(withHook()), []);
+  assert.deepEqual(rules(withHook({ signedWith: "GONE" })), ["broken-pointer"]);
+  assert.deepEqual(rules(withHook({ signedWith: undefined })), ["webhook-unsigned"]);
+  assert.deepEqual(rules(withHook({ presentIn: [], checked: "2027-01-01" })), ["webhook-missing"]);
+});
+
+test("pointers in the setup parts must lead somewhere", () => {
+  const bad = [
+    { ai: [{ id: "a", does: "x", service: "no", model: "m" }] },
+    { ai: [{ id: "a", does: "x", service: "s", model: "m", through: "no" }] },
+    { ai: [{ id: "a", does: "x", service: "s", model: "m", workflows: ["no"] }] },
+    { ai: [{ id: "a", does: "x", service: "s", model: "m", fallbacks: [{ service: "no", model: "m" }] }] },
+    { domains: [{ id: "d", name: "example.com", redirectsTo: "no" }] },
+    { domains: [{ id: "d", name: "example.com", environment: "no" }] },
+    { codingTools: [{ id: "c", name: "C", kind: "cli", connectedTo: ["no"] }] },
+    { switches: [{ id: "w", controls: "x", onIn: ["no"] }] },
+    { services: [{ id: "s", name: "S", does: "ai-model", state: "in-use", receives: ["no"] }] },
+  ];
+  const services = [{ id: "s", name: "S", does: "ai-model", state: "in-use" }];
+  for (const part of bad) assert.deepEqual(rules(blueprint({ services, ...part })), ["broken-pointer"], JSON.stringify(part));
+});
+
 const selling = { business: { models: ["subscription"], takesMoney: "yes" } };
 const paidPlan = { pricing: { plans: [{ id: "pro", name: "Pro", state: "on-sale", prices: [{ money: { amount: 8, currency: "USD" }, interval: "month" }] }] } };
 
@@ -187,6 +230,28 @@ test("a public blueprint leaves out environments, settings and rules and stays v
   assert.doesNotMatch(JSON.stringify(shared), /hidden|"hid"/);
   assert.deepEqual(shared.variables, [{ name: "SHOWN", visibility: "public", neededIn: ["prod"] }]);
   assert.deepEqual(shared.environments[0].modes, [{ service: "open", mode: "live" }]);
+  assert.deepEqual(validate(shared).findings, []);
+});
+
+test("a public blueprint leaves out how things are set up and stays valid", () => {
+  const full = blueprint({
+    visibility: "public",
+    codingTools: [{ id: "c", name: "C", kind: "cli", instructions: ["hidden.md"] }],
+    services: [
+      { id: "open", name: "Open", does: "ai-model", state: "in-use", configFile: "hidden.json", settings: [{ id: "a", name: "hidden setting", value: true }, { id: "b", name: "Shown", value: true, visibility: "public" }] },
+      { id: "hid", name: "hidden service", does: "ai-model", state: "in-use", visibility: "private" },
+    ],
+    ai: [
+      { id: "one", does: "Shown", service: "open", model: "m", through: "hid", instructions: ["hidden.md"], fallbacks: [{ service: "hid", model: "hidden model" }, { service: "open", model: "n" }] },
+      { id: "two", does: "hidden use", service: "hid", model: "m" },
+    ],
+    webhooks: [{ id: "h", service: "open", path: "/hidden" }, { id: "i", service: "hid", path: "/hidden", visibility: "public" }],
+    switches: [{ id: "w", controls: "hidden feature" }],
+  });
+  const shared = toPublic(full);
+  assert.doesNotMatch(JSON.stringify(shared), /hidden|"hid"/);
+  assert.deepEqual(shared.services[0].settings.map((s) => s.id), ["b"]);
+  assert.deepEqual(shared.ai, [{ id: "one", does: "Shown", service: "open", model: "m", fallbacks: [{ service: "open", model: "n" }] }]);
   assert.deepEqual(validate(shared).findings, []);
 });
 
