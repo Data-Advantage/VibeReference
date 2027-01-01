@@ -1,0 +1,194 @@
+{
+  "$schema": "../openblueprint/schema/0.1/blueprint.schema.json",
+  "openblueprint": "0.1",
+  "id": "follow-up-writer",
+  "name": "Follow-up Writer",
+  "description": "Made-up example. A consultant pastes meeting notes and gets a follow-up email.",
+  "promise": {
+    "user": "Solo consultant",
+    "job": "Turn meeting notes into a follow-up email",
+    "outcome": "An email to edit, with a summary, decisions and next steps"
+  },
+  "workflows": [
+    {
+      "id": "write-follow-up",
+      "name": "Write a follow-up",
+      "role": "member",
+      "state": "planned",
+      "screens": [
+        "new",
+        "history"
+      ],
+      "acceptance": [
+        {
+          "id": "paste-notes",
+          "text": "The member can paste notes into a form."
+        },
+        {
+          "id": "get-email",
+          "text": "The app returns an email with a summary, decisions and next steps, and saves it."
+        },
+        {
+          "id": "copy-email",
+          "text": "The member can copy the email."
+        }
+      ]
+    }
+  ],
+  "outOfScope": [
+    "Billing",
+    "Teams",
+    "Admin"
+  ],
+  "roles": [
+    {
+      "id": "member",
+      "can": [
+        "Create, read and delete their own drafts"
+      ],
+      "cannot": [
+        "See anyone else's drafts"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "id": "draft",
+      "holds": [
+        "notes",
+        "email",
+        "created date"
+      ],
+      "ownedBy": "member",
+      "storedIn": "convex",
+      "sensitivity": "personal",
+      "keptFor": "Until the member deletes it"
+    }
+  ],
+  "screens": [
+    {
+      "id": "new",
+      "path": "/new",
+      "purpose": "Paste notes and get the email",
+      "roles": [
+        "member"
+      ]
+    },
+    {
+      "id": "history",
+      "path": "/history",
+      "purpose": "Reopen past emails",
+      "roles": [
+        "member"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "workers",
+      "name": "Cloudflare Workers",
+      "does": "hosting",
+      "state": "in-use"
+    },
+    {
+      "id": "clerk",
+      "name": "Clerk",
+      "does": "sign-in",
+      "state": "in-use"
+    },
+    {
+      "id": "convex",
+      "name": "Convex",
+      "does": "backend",
+      "state": "in-use",
+      "considered": [
+        "Supabase"
+      ]
+    },
+    {
+      "id": "ai-gateway",
+      "name": "Cloudflare AI Gateway",
+      "does": "ai-gateway",
+      "state": "in-use",
+      "purpose": "Writes the email drafts"
+    }
+  ],
+  "environments": [
+    {
+      "id": "dev",
+      "kind": "development",
+      "modes": [
+        {
+          "service": "clerk",
+          "mode": "test"
+        },
+        {
+          "service": "convex",
+          "mode": "test"
+        }
+      ]
+    },
+    {
+      "id": "prod",
+      "kind": "production",
+      "url": "https://follow-up.example.com",
+      "branch": "main",
+      "hostedOn": "workers",
+      "modes": [
+        {
+          "service": "clerk",
+          "mode": "live"
+        },
+        {
+          "service": "convex",
+          "mode": "live"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "CLERK_SECRET_KEY",
+      "service": "clerk",
+      "secret": true,
+      "keptIn": "Worker secrets",
+      "neededIn": [
+        "dev",
+        "prod"
+      ]
+    },
+    {
+      "name": "CONVEX_DEPLOYMENT",
+      "service": "convex",
+      "secret": false,
+      "neededIn": [
+        "dev"
+      ]
+    },
+    {
+      "name": "AI_GATEWAY_API_KEY",
+      "service": "ai-gateway",
+      "secret": true,
+      "keptIn": "Convex environment variables",
+      "neededIn": [
+        "dev",
+        "prod"
+      ]
+    }
+  ],
+  "qualities": [
+    {
+      "id": "fast-draft",
+      "kind": "speed",
+      "requirement": "An email appears within 15 seconds of pressing the button."
+    }
+  ],
+  "rules": [
+    "Never log meeting notes."
+  ],
+  "extensions": {
+    "com.example.review": {
+      "reviewer": "design"
+    }
+  }
+}

@@ -1,0 +1,1144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "blueprint.schema.json",
+  "title": "OpenBlueprint app",
+  "description": "DRAFT. What an app does and how it is built: workflows, data, services, environments and the names of its settings.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "openblueprint",
+    "id",
+    "name"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri-reference",
+      "description": "Path or address of the schema, so editors can help."
+    },
+    "openblueprint": {
+      "type": "string",
+      "const": "0.1",
+      "description": "Version of the format this file is written for."
+    },
+    "id": {
+      "$ref": "#/$defs/Id",
+      "description": "Short name of the app. Use the same one in its OpenVenture file."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The name people see."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What it does, in plain words."
+    },
+    "visibility": {
+      "$ref": "#/$defs/Visibility",
+      "description": "Who may see this file. Without it, private."
+    },
+    "promise": {
+      "type": "object",
+      "description": "What the app does for one kind of person.",
+      "additionalProperties": false,
+      "properties": {
+        "user": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Who it is for."
+        },
+        "job": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What they need done."
+        },
+        "outcome": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What they end up with."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "user",
+        "job",
+        "outcome"
+      ]
+    },
+    "workflows": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Workflow"
+      },
+      "description": "What people can get done, most important first."
+    },
+    "outOfScope": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "What not to build, even if it seems helpful."
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Role"
+      },
+      "description": "Kinds of user."
+    },
+    "data": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Data"
+      },
+      "description": "The main kinds of thing it keeps."
+    },
+    "screens": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Screen"
+      },
+      "description": "The main screens."
+    },
+    "interfaces": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Interface"
+      },
+      "description": "Ways other software uses it."
+    },
+    "technologies": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Technology"
+      },
+      "description": "What it is written with."
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Service"
+      },
+      "description": "Outside services it depends on."
+    },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "description": "Where the code is.",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/Id"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://",
+            "description": "Its address."
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The folder inside it, when the app shares a repository."
+          },
+          "liveBranch": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The branch that real users get."
+          },
+          "holds": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Which part of the app is in it."
+          },
+          "visibility": {
+            "$ref": "#/$defs/Visibility",
+            "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+          },
+          "provenance": {
+            "$ref": "#/$defs/Provenance",
+            "description": "Where this came from and how sure it is."
+          }
+        },
+        "required": [
+          "id",
+          "url"
+        ]
+      },
+      "description": "Where the code is."
+    },
+    "environments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Environment"
+      },
+      "description": "Running copies. Private unless marked public one by one."
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Variable"
+      },
+      "description": "Settings it needs, by name. Private unless marked public one by one."
+    },
+    "jobs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "description": "Work that runs by itself.",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/Id"
+          },
+          "does": {
+            "type": "string",
+            "minLength": 1,
+            "description": "What it does."
+          },
+          "when": {
+            "type": "string",
+            "minLength": 1,
+            "description": "When it runs."
+          },
+          "runsOn": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "Id of the service that runs it."
+          },
+          "visibility": {
+            "$ref": "#/$defs/Visibility",
+            "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+          },
+          "provenance": {
+            "$ref": "#/$defs/Provenance",
+            "description": "Where this came from and how sure it is."
+          }
+        },
+        "required": [
+          "id",
+          "does",
+          "when"
+        ]
+      },
+      "description": "Work that runs by itself."
+    },
+    "qualities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "description": "A standard the app must meet beyond its features.",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/Id"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "speed",
+              "reliability",
+              "security",
+              "privacy",
+              "accessibility",
+              "cost",
+              "compatibility",
+              "other"
+            ],
+            "description": "The sort of standard."
+          },
+          "requirement": {
+            "type": "string",
+            "minLength": 1,
+            "description": "What must hold, in words anyone can check."
+          },
+          "visibility": {
+            "$ref": "#/$defs/Visibility",
+            "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+          },
+          "provenance": {
+            "$ref": "#/$defs/Provenance",
+            "description": "Where this came from and how sure it is."
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "requirement"
+        ]
+      },
+      "description": "Standards it must meet beyond its features."
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "What anyone changing the code must follow. Never in a public export."
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "description": "A technical choice that was made.",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/Id"
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "The day it was made. Written YYYY-MM-DD."
+          },
+          "decision": {
+            "type": "string",
+            "minLength": 1,
+            "description": "What was chosen."
+          },
+          "why": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The reason."
+          },
+          "by": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Who made it."
+          },
+          "visibility": {
+            "$ref": "#/$defs/Visibility",
+            "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+          },
+          "provenance": {
+            "$ref": "#/$defs/Provenance",
+            "description": "Where this came from and how sure it is."
+          }
+        },
+        "required": [
+          "id",
+          "decision"
+        ]
+      },
+      "description": "Technical choices made."
+    },
+    "openQuestions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "What still has to be decided. Never in a public export."
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Document"
+      },
+      "description": "Longer writing that goes with this file."
+    },
+    "business": {
+      "type": "object",
+      "description": "Pointer to the OpenVenture file for the same app.",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its path, relative to this file."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its web address."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "path"
+          ]
+        },
+        {
+          "required": [
+            "url"
+          ]
+        }
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "description": "Where facts in this file came from."
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Your own data, each part under a name you own, such as `com.example.review`. Tools keep it and ignore it, and a public export leaves it out. Never put secrets here.",
+      "additionalProperties": true,
+      "propertyNames": {
+        "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"
+      }
+    }
+  },
+  "$defs": {
+    "Id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Short name other parts of the file use to point here: lowercase words joined by hyphens."
+    },
+    "Visibility": {
+      "type": "string",
+      "enum": [
+        "public",
+        "private"
+      ],
+      "description": "public: fine for anyone to read. private: for the owner only, and left out of a public export."
+    },
+    "Provenance": {
+      "type": "object",
+      "description": "Where a statement came from. Lets a reader tell a fact from a guess.",
+      "additionalProperties": false,
+      "properties": {
+        "basis": {
+          "type": "string",
+          "enum": [
+            "observed",
+            "decided",
+            "assumed"
+          ],
+          "description": "observed: seen in a source. decided: the owner chose it. assumed: a guess nobody has confirmed."
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids from this app's `sources` list.",
+          "uniqueItems": true
+        },
+        "asOf": {
+          "type": "string",
+          "format": "date",
+          "description": "The day it was last true. Written YYYY-MM-DD."
+        },
+        "by": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The person, agent or tool that recorded it."
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Anything a reader needs to judge it."
+        }
+      },
+      "required": [
+        "basis"
+      ]
+    },
+    "Source": {
+      "type": "object",
+      "description": "A place facts came from.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the source is called."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its web address."
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its path in a repository, when it is a file."
+        },
+        "retrieved": {
+          "type": "string",
+          "format": "date",
+          "description": "The day it was read. Written YYYY-MM-DD."
+        }
+      },
+      "required": [
+        "id",
+        "title"
+      ]
+    },
+    "Document": {
+      "type": "object",
+      "description": "A longer piece of writing that goes with this file, such as a brand guide or a marketing plan.",
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it is called."
+        },
+        "about": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it covers."
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its path, relative to this file."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its web address."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        }
+      },
+      "required": [
+        "title"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "path"
+          ]
+        },
+        {
+          "required": [
+            "url"
+          ]
+        }
+      ]
+    },
+    "Workflow": {
+      "type": "object",
+      "description": "Something a person can get done with the app, start to finish.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the person is doing."
+        },
+        "role": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the role that does it."
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "planned",
+            "available",
+            "retired"
+          ],
+          "description": "planned: agreed, not there yet. available: people can use it now."
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What happens, in order."
+        },
+        "screens": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the screens it uses.",
+          "uniqueItems": true
+        },
+        "acceptance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "One thing that must be true for it to count as working.",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/Id"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "description": "What must be true, in words anyone can check."
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ]
+          },
+          "description": "How to tell it works. Tests and bug reports can point to these ids."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "Role": {
+      "type": "object",
+      "description": "A kind of user, and what they are allowed to do.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What you call them."
+        },
+        "can": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What they may do."
+        },
+        "cannot": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What they must be stopped from doing."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "can"
+      ]
+    },
+    "Data": {
+      "type": "object",
+      "description": "A kind of thing the app keeps. Field types stay in the code.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What you call it."
+        },
+        "holds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What is in it, in plain words."
+        },
+        "ownedBy": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the role it belongs to."
+        },
+        "storedIn": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service that keeps it."
+        },
+        "sensitivity": {
+          "type": "string",
+          "enum": [
+            "public",
+            "internal",
+            "personal",
+            "payment",
+            "health",
+            "other-sensitive"
+          ],
+          "description": "The most sensitive thing in it."
+        },
+        "keptFor": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How long it is kept and how it is deleted."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "holds"
+      ]
+    },
+    "Screen": {
+      "type": "object",
+      "description": "A page or screen.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What you call it."
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its path in the app.",
+          "pattern": "^/"
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it is for."
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the roles that can open it. Leave out when anyone can.",
+          "uniqueItems": true
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "purpose"
+      ]
+    },
+    "Interface": {
+      "type": "object",
+      "description": "A way other software uses the app.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "rest-api",
+            "graphql",
+            "mcp",
+            "cli",
+            "sdk",
+            "webhook",
+            "feed",
+            "embed",
+            "other"
+          ],
+          "description": "The sort of interface."
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "planned",
+            "available",
+            "retired"
+          ],
+          "description": "Whether it can be used."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its address."
+        },
+        "spec": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its machine-readable description, such as an OpenAPI file."
+        },
+        "docs": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its guide."
+        },
+        "signIn": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How callers prove who they are. Never a real key."
+        },
+        "limits": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How much a caller may use it."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "kind"
+      ]
+    },
+    "Technology": {
+      "type": "object",
+      "description": "Something the app is written with. Versions stay in the code.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its name."
+        },
+        "layer": {
+          "type": "string",
+          "enum": [
+            "language",
+            "runtime",
+            "framework",
+            "interface",
+            "styling",
+            "testing",
+            "build",
+            "package-manager",
+            "other"
+          ],
+          "description": "The job it does."
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why it was chosen."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "layer"
+      ]
+    },
+    "Service": {
+      "type": "object",
+      "description": "An outside service the app depends on.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The product used."
+        },
+        "vendor": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The company behind it, when the name does not say."
+        },
+        "does": {
+          "type": "string",
+          "enum": [
+            "hosting",
+            "dns",
+            "registrar",
+            "code-host",
+            "ci",
+            "database",
+            "backend",
+            "storage",
+            "sign-in",
+            "payments",
+            "email",
+            "analytics",
+            "search",
+            "monitoring",
+            "ai-gateway",
+            "ai-model",
+            "queue",
+            "support",
+            "other"
+          ],
+          "description": "The job it does."
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "planned",
+            "in-use",
+            "leaving"
+          ],
+          "description": "leaving: still there, being moved away from."
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What this app uses it for."
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why it was chosen over the others."
+        },
+        "considered": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What else was looked at."
+        },
+        "replaces": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service it takes over from."
+        },
+        "account": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A label for the account it sits in. Never a login or a password."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "does",
+        "state"
+      ]
+    },
+    "Environment": {
+      "type": "object",
+      "description": "A running copy of the app. Private unless it says public itself.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "local",
+            "development",
+            "preview",
+            "production"
+          ],
+          "description": "What it is for."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its address."
+        },
+        "branch": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The branch it is built from."
+        },
+        "hostedOn": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service it runs on."
+        },
+        "modes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "Which side of a service it talks to.",
+            "additionalProperties": false,
+            "properties": {
+              "service": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                "description": "Id of a service in `services`."
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "test",
+                  "live"
+                ],
+                "description": "test: a sandbox or development copy. live: real users or real money."
+              },
+              "checked": {
+                "type": "string",
+                "format": "date",
+                "description": "The day it was checked. Written YYYY-MM-DD."
+              }
+            },
+            "required": [
+              "service",
+              "mode"
+            ]
+          },
+          "description": "Which services are in test and which are live here."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "kind"
+      ]
+    },
+    "Variable": {
+      "type": "object",
+      "description": "A setting the app needs, by name only. There is no field for its value. Private unless it says public itself.",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,99}$",
+          "description": "The name of the setting, such as STRIPE_SECRET_KEY."
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it is for."
+        },
+        "service": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Id of the service it belongs to."
+        },
+        "secret": {
+          "type": "boolean",
+          "description": "Whether its value must be kept secret."
+        },
+        "keptIn": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Where its value is kept, such as the name of a secret store."
+        },
+        "neededIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Environments that need it. Ids from `environments`.",
+          "uniqueItems": true
+        },
+        "presentIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Environments where it has been seen to be set. Ids from `environments`.",
+          "uniqueItems": true
+        },
+        "checked": {
+          "type": "string",
+          "format": "date",
+          "description": "The day `presentIn` was checked. Written YYYY-MM-DD."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "dependentRequired": {
+        "presentIn": [
+          "checked"
+        ]
+      }
+    }
+  }
+}

@@ -48,6 +48,8 @@ CI (`Content validation` workflow) runs validate, lint and build on every PR and
 - `content/<category>/<slug>.md`: the articles. Categories are registered in `lib/directory.ts`.
 - `app/`: pages (home, category, topic, `/policy`, `/terms`, `/llms.txt`, sitemap, robots).
 - `lib/directory.ts`: reads `content/`. `lib/site.ts`: site facts, the builder path and the Data Advantage stack.
+- `formats/`: OpenVenture (the business) and OpenBlueprint (the build), two open JSON formats with one checker. They have their own `package.json`, tests and CI (`.github/workflows/formats.yml`); the site build does not use them. Change a schema, its examples and its README together.
+- `agent-templates/`: the public copy of LaunchWeek's five agent templates.
 - `docs/icp.md`, `docs/brandscript.md`, `docs/brand.md`: who the site is for, the story, the look.
 - `ARTICLE-AUTHORING.md` and `skills/vibereference-article/`: how to write an article.
 - `seo-plan.md`, `PRODUCT.md`: content strategy and product strategy.

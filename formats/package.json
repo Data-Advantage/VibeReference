@@ -1,0 +1,21 @@
+{
+  "name": "open-formats-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Checker for OpenVenture and OpenBlueprint files (draft formats)",
+  "type": "module",
+  "bin": {
+    "open-formats": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node cli.mjs validate examples/portfolio.json examples/follow-up-writer.blueprint.json"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "ajv": "^8.21.0",
+    "ajv-formats": "^3.0.1"
+  }
+}

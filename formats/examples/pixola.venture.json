@@ -1,0 +1,418 @@
+{
+  "$schema": "../openventure/schema/0.1/venture.schema.json",
+  "openventure": "0.1",
+  "id": "pixola",
+  "name": "Pixola",
+  "tagline": "AI image generator with the top models in one place.",
+  "description": "Write one prompt and compare images from many AI models under one account.",
+  "kind": "app",
+  "visibility": "public",
+  "domain": "pixola.ai",
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.pixola.ai/"
+    },
+    {
+      "kind": "docs",
+      "label": "Developer docs",
+      "url": "https://www.pixola.ai/docs"
+    }
+  ],
+  "keywords": [
+    "ai images",
+    "image generator"
+  ],
+  "lifecycle": {
+    "stage": "live",
+    "health": "on-track",
+    "since": "2025-09-12",
+    "launched": "2025-09-12",
+    "framework": {
+      "name": "launchweek-9",
+      "step": "launch"
+    },
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "pipeline"
+      ]
+    }
+  },
+  "business": {
+    "models": [
+      "subscription",
+      "credits"
+    ],
+    "summary": "Monthly or yearly plans that come with image credits. A free plan gives credits once at sign-up.",
+    "takesMoney": "unknown",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "pricing-page"
+      ],
+      "note": "The page offers paid plans. Nobody has tested a real payment for this file, so takesMoney is unknown."
+    }
+  },
+  "customers": [
+    {
+      "id": "creators",
+      "name": "Prosumer creators",
+      "priority": "primary",
+      "description": "People who make a lot of images and want them fast and cheap, without Adobe-level complexity.",
+      "job": "Get the right image without learning a new tool for each model.",
+      "pains": [
+        "There are many image models and each needs a different tool."
+      ],
+      "tried": [
+        "Midjourney",
+        "DALL-E in ChatGPT"
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pipeline",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "developers",
+      "name": "Developers and agents",
+      "priority": "secondary",
+      "job": "Generate images from code through one API instead of one per model.",
+      "provenance": {
+        "basis": "assumed",
+        "note": "Drafted from the public site to test the format. Not confirmed by the owner.",
+        "sources": [
+          "llms"
+        ]
+      }
+    }
+  ],
+  "positioning": {
+    "category": "AI image generator",
+    "statement": "For creators who make many images, Pixola is the image generator that puts the top AI models behind one prompt and one plan.",
+    "alternatives": [
+      {
+        "id": "midjourney",
+        "name": "Midjourney",
+        "kind": "competitor"
+      },
+      {
+        "id": "dall-e",
+        "name": "DALL-E",
+        "kind": "competitor"
+      },
+      {
+        "id": "leonardo-ai",
+        "name": "Leonardo AI",
+        "kind": "competitor"
+      },
+      {
+        "id": "adobe-firefly",
+        "name": "Adobe Firefly",
+        "kind": "competitor"
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "many-models",
+        "claim": "Compare many image models side by side from one account.",
+        "proof": "The pricing page lists 30+ models on every plan.",
+        "customers": [
+          "creators"
+        ],
+        "against": [
+          "midjourney",
+          "dall-e"
+        ],
+        "provenance": {
+          "basis": "observed",
+          "sources": [
+            "pricing-page"
+          ]
+        }
+      },
+      {
+        "id": "free-start",
+        "claim": "Start with 1,000 free credits and no card.",
+        "customers": [
+          "creators"
+        ],
+        "provenance": {
+          "basis": "observed",
+          "sources": [
+            "pricing-page"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "basis": "assumed",
+      "note": "Drafted from the public site to test the format. Not confirmed by the owner.",
+      "sources": [
+        "alternatives"
+      ]
+    }
+  },
+  "messaging": {
+    "headline": "One Prompt. Every Top AI Model. Your Perfect Image.",
+    "problem": "There are 40+ image models and each requires a different tool.",
+    "promise": "Find the one that nails your vision.",
+    "callsToAction": [
+      {
+        "label": "Start creating free",
+        "url": "https://www.pixola.ai/signup",
+        "role": "primary"
+      }
+    ],
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "home"
+      ]
+    }
+  },
+  "pricing": {
+    "summary": "Free to start, then $8 or $64 a month.",
+    "url": "https://www.pixola.ai/pricing",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Free",
+        "state": "on-sale",
+        "prices": [],
+        "includes": [
+          {
+            "unit": "credit",
+            "amount": 1000,
+            "interval": "once"
+          }
+        ],
+        "features": [
+          "Standard quality images",
+          "Community support"
+        ]
+      },
+      {
+        "id": "pro",
+        "name": "Pro",
+        "state": "on-sale",
+        "customers": [
+          "creators"
+        ],
+        "prices": [
+          {
+            "money": {
+              "amount": 8,
+              "currency": "USD"
+            },
+            "interval": "month"
+          },
+          {
+            "money": {
+              "amount": 84,
+              "currency": "USD"
+            },
+            "interval": "year"
+          }
+        ],
+        "includes": [
+          {
+            "unit": "credit",
+            "amount": 2500,
+            "interval": "month"
+          }
+        ],
+        "features": [
+          "HD images",
+          "Email support"
+        ]
+      },
+      {
+        "id": "max",
+        "name": "Max",
+        "state": "on-sale",
+        "customers": [
+          "creators"
+        ],
+        "prices": [
+          {
+            "money": {
+              "amount": 64,
+              "currency": "USD"
+            },
+            "interval": "month"
+          },
+          {
+            "money": {
+              "amount": 672,
+              "currency": "USD"
+            },
+            "interval": "year"
+          }
+        ],
+        "includes": [
+          {
+            "unit": "credit",
+            "amount": 15000,
+            "interval": "month"
+          }
+        ],
+        "features": [
+          "HD images",
+          "Priority email support"
+        ]
+      }
+    ],
+    "refunds": "Credits are non-refundable. Cancel any time and keep access to the end of the period.",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "pricing-page"
+      ],
+      "asOf": "2027-01-01"
+    }
+  },
+  "marketing": {
+    "summary": "Win searches from people comparing image generators.",
+    "channels": [
+      {
+        "id": "search",
+        "kind": "search",
+        "state": "active",
+        "approach": "Comparison pages for each large competitor, plus model and style pages.",
+        "customers": [
+          "creators"
+        ]
+      },
+      {
+        "id": "answer-engines",
+        "kind": "answer-engines",
+        "state": "active",
+        "approach": "An llms.txt file describes the product to AI assistants.",
+        "url": "https://www.pixola.ai/llms.txt"
+      }
+    ],
+    "topics": [
+      {
+        "id": "midjourney-alternatives",
+        "phrase": "Midjourney alternatives",
+        "where": [
+          "search",
+          "answer-engines"
+        ],
+        "page": "https://www.pixola.ai/alternatives/midjourney-alternatives",
+        "customers": [
+          "creators"
+        ]
+      }
+    ],
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "alternatives",
+        "llms"
+      ]
+    }
+  },
+  "promotion": {
+    "campaigns": [
+      {
+        "id": "first-launch",
+        "name": "Public launch",
+        "kind": "launch",
+        "state": "done",
+        "starts": "2025-09-12",
+        "message": "First Data Advantage full-stack SaaS with a paid tier.",
+        "provenance": {
+          "basis": "observed",
+          "sources": [
+            "pipeline"
+          ]
+        }
+      }
+    ]
+  },
+  "legal": {
+    "privacy": "https://www.pixola.ai/privacy",
+    "terms": "https://www.pixola.ai/terms",
+    "governingLaw": "Delaware, USA",
+    "contact": "legal@pixola.ai",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "terms"
+      ]
+    }
+  },
+  "readiness": [
+    {
+      "id": "terms-page",
+      "title": "Terms of service are published",
+      "area": "legal",
+      "result": "pass",
+      "severity": "important",
+      "evidence": [
+        {
+          "note": "The page loads and names a contact address.",
+          "url": "https://www.pixola.ai/terms"
+        }
+      ],
+      "checked": "2027-01-01",
+      "by": "Claude",
+      "visibility": "public"
+    },
+    {
+      "id": "live-payment",
+      "title": "A real card can buy a plan",
+      "area": "payments",
+      "result": "unknown",
+      "severity": "blocks-money",
+      "fix": "Buy the Pro plan with a real card, confirm the credits arrive, then cancel.",
+      "visibility": "public"
+    }
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "title": "Pixola home page",
+      "url": "https://www.pixola.ai/",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "pricing-page",
+      "title": "Pixola pricing page",
+      "url": "https://www.pixola.ai/pricing",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "alternatives",
+      "title": "Pixola comparison pages",
+      "url": "https://www.pixola.ai/alternatives",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "id": "llms",
+      "title": "Pixola llms.txt",
+      "url": "https://www.pixola.ai/llms.txt",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "terms",
+      "title": "Pixola terms",
+      "url": "https://www.pixola.ai/terms",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "pipeline",
+      "title": "LaunchWeek public pipeline",
+      "url": "https://www.launchweek.ai/u/dataadvantage",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "technical": {
+    "path": "pixola.blueprint.json"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "$schema": "../openblueprint/schema/0.1/blueprint.schema.json",
+  "openblueprint": "0.1",
+  "id": "pixola",
+  "name": "Pixola",
+  "description": "Takes a prompt, runs it on the image models the person picks, and keeps the results.",
+  "visibility": "public",
+  "promise": {
+    "user": "A creator who makes many images",
+    "job": "Get the right image from one prompt",
+    "outcome": "Images from several models to compare, kept in one account",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "home"
+      ]
+    }
+  },
+  "workflows": [
+    {
+      "id": "make-image",
+      "name": "Make and compare images",
+      "role": "member",
+      "state": "available",
+      "acceptance": [
+        {
+          "id": "one-prompt",
+          "text": "One prompt can be run on more than one model."
+        },
+        {
+          "id": "credits-used",
+          "text": "Each image uses the number of credits shown for its model."
+        },
+        {
+          "id": "hd-paid",
+          "text": "HD quality works only on paid plans."
+        }
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pricing-page"
+        ],
+        "note": "The acceptance lines restate what the pages promise. They were not tested."
+      }
+    },
+    {
+      "id": "make-image-by-api",
+      "name": "Make an image from code",
+      "role": "developer",
+      "state": "available",
+      "steps": [
+        "Send the prompt.",
+        "Get a batch id back.",
+        "Ask for the batch until the images are ready."
+      ],
+      "acceptance": [
+        {
+          "id": "returns-batch",
+          "text": "The request returns a batch id without waiting for the images."
+        }
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "llms"
+        ]
+      }
+    }
+  ],
+  "roles": [
+    {
+      "id": "member",
+      "can": [
+        "Make images",
+        "See their own images",
+        "Buy a plan"
+      ]
+    },
+    {
+      "id": "developer",
+      "can": [
+        "Everything a member can",
+        "Create API keys"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "id": "image",
+      "holds": [
+        "the picture",
+        "the prompt",
+        "the model used"
+      ],
+      "ownedBy": "member",
+      "storedIn": "r2",
+      "provenance": {
+        "basis": "assumed",
+        "note": "Drafted from the public site to test the format. Not confirmed by the owner."
+      }
+    },
+    {
+      "id": "credit-balance",
+      "holds": [
+        "credits left",
+        "credits used"
+      ],
+      "ownedBy": "member",
+      "storedIn": "convex",
+      "sensitivity": "internal",
+      "provenance": {
+        "basis": "assumed",
+        "note": "Drafted from the public site to test the format. Not confirmed by the owner."
+      }
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "api",
+      "kind": "rest-api",
+      "state": "available",
+      "url": "https://www.pixola.ai/api/v1",
+      "spec": "https://www.pixola.ai/api/v1/openapi.json",
+      "docs": "https://www.pixola.ai/docs/api",
+      "signIn": "An API key the member creates in settings",
+      "limits": "30 requests a minute and 1,000 a day for each key",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "llms"
+        ]
+      }
+    },
+    {
+      "id": "mcp",
+      "kind": "mcp",
+      "state": "available",
+      "url": "https://www.pixola.ai/mcp",
+      "docs": "https://www.pixola.ai/docs/mcp",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "llms"
+        ]
+      }
+    }
+  ],
+  "technologies": [
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "layer": "framework",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pipeline"
+        ]
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "convex",
+      "name": "Convex",
+      "does": "backend",
+      "state": "in-use",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pipeline"
+        ]
+      }
+    },
+    {
+      "id": "clerk",
+      "name": "Clerk",
+      "does": "sign-in",
+      "state": "in-use",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pipeline"
+        ]
+      }
+    },
+    {
+      "id": "r2",
+      "name": "Cloudflare R2",
+      "does": "storage",
+      "state": "in-use",
+      "purpose": "Keeps the images",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pipeline"
+        ]
+      }
+    },
+    {
+      "id": "fal",
+      "name": "Fal.ai",
+      "does": "ai-model",
+      "state": "in-use",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pricing-page"
+        ]
+      }
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "does": "ai-model",
+      "state": "in-use",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pricing-page"
+        ]
+      }
+    },
+    {
+      "id": "google",
+      "name": "Google Gemini and Imagen",
+      "does": "ai-model",
+      "state": "in-use",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pricing-page"
+        ]
+      }
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "does": "ai-model",
+      "state": "in-use",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pricing-page"
+        ]
+      }
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "does": "ai-model",
+      "state": "in-use",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pricing-page"
+        ]
+      }
+    }
+  ],
+  "openQuestions": [
+    "Which payment service takes the subscriptions? No public page says, so none is listed."
+  ],
+  "business": {
+    "path": "pixola.venture.json"
+  },
+  "sources": [
+    {
+      "id": "home",
+      "title": "Pixola home page",
+      "url": "https://www.pixola.ai/",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "pricing-page",
+      "title": "Pixola pricing page",
+      "url": "https://www.pixola.ai/pricing",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "llms",
+      "title": "Pixola llms.txt",
+      "url": "https://www.pixola.ai/llms.txt",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "pipeline",
+      "title": "LaunchWeek public pipeline",
+      "url": "https://www.launchweek.ai/u/dataadvantage",
+      "retrieved": "2027-01-01"
+    }
+  ]
+}

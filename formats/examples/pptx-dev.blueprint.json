@@ -1,0 +1,191 @@
+{
+  "$schema": "../openblueprint/schema/0.1/blueprint.schema.json",
+  "openblueprint": "0.1",
+  "id": "pptx-dev",
+  "name": "pptx.dev",
+  "description": "An API that turns an OPF deck into a PowerPoint file.",
+  "visibility": "public",
+  "promise": {
+    "user": "A developer who needs decks in their product",
+    "job": "Make a PowerPoint file from data or text",
+    "outcome": "A file with text people can edit",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "home"
+      ]
+    }
+  },
+  "workflows": [
+    {
+      "id": "make-deck",
+      "name": "Make a deck from code",
+      "role": "developer",
+      "state": "available",
+      "steps": [
+        "Describe the deck in OPF.",
+        "Check it.",
+        "Ask for the file."
+      ],
+      "acceptance": [
+        {
+          "id": "check-free",
+          "text": "Checking a deck costs nothing."
+        },
+        {
+          "id": "editable",
+          "text": "Text in the file can be edited in PowerPoint."
+        },
+        {
+          "id": "allowance-ends",
+          "text": "After 50 free slides in a month the API answers 402."
+        }
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "home"
+        ],
+        "note": "The acceptance lines restate what the page promises. They were not tested."
+      }
+    },
+    {
+      "id": "buy-credit",
+      "name": "Buy credit",
+      "role": "developer",
+      "state": "planned",
+      "acceptance": [
+        {
+          "id": "keeps-working",
+          "text": "A paid account can go past 50 slides in a month."
+        }
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "home"
+        ]
+      }
+    }
+  ],
+  "roles": [
+    {
+      "id": "developer",
+      "can": [
+        "Create an API key",
+        "Make and check decks"
+      ]
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "api",
+      "kind": "rest-api",
+      "state": "available",
+      "url": "https://api.pptx.dev/v1",
+      "signIn": "An API key",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "llms"
+        ]
+      }
+    },
+    {
+      "id": "mcp",
+      "kind": "mcp",
+      "state": "available",
+      "signIn": "The same API key",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "home"
+        ]
+      }
+    }
+  ],
+  "technologies": [
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "layer": "runtime",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pipeline"
+        ]
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "cloudflare-ai-gateway",
+      "name": "Cloudflare AI Gateway",
+      "does": "ai-gateway",
+      "state": "in-use",
+      "purpose": "Passes AI requests to the model and can log them",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "privacy"
+        ]
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "does": "ai-model",
+      "state": "in-use",
+      "vendor": "Anthropic",
+      "purpose": "Suggests edits in Author",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "privacy"
+        ]
+      }
+    }
+  ],
+  "qualities": [
+    {
+      "id": "no-training",
+      "kind": "privacy",
+      "requirement": "Submitted decks are not used to train AI models.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "privacy"
+        ]
+      }
+    }
+  ],
+  "business": {
+    "path": "pptx-dev.venture.json"
+  },
+  "sources": [
+    {
+      "id": "home",
+      "title": "pptx.dev home page",
+      "url": "https://www.pptx.dev/",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "id": "llms",
+      "title": "pptx.dev llms.txt",
+      "url": "https://www.pptx.dev/llms.txt",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "pipeline",
+      "title": "LaunchWeek public pipeline",
+      "url": "https://www.launchweek.ai/u/dataadvantage",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "privacy",
+      "title": "pptx.dev privacy policy",
+      "url": "https://www.pptx.dev/privacy",
+      "retrieved": "2026-12-26"
+    }
+  ]
+}

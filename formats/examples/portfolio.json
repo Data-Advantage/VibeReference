@@ -1,0 +1,55 @@
+{
+  "$schema": "../openventure/schema/0.1/portfolio.schema.json",
+  "openventure": "0.1",
+  "id": "data-advantage-sample",
+  "name": "Data Advantage (sample)",
+  "description": "Four of Data Advantage's products, used to test the format. Not the full list.",
+  "visibility": "public",
+  "owner": {
+    "name": "Data Advantage LLC",
+    "url": "https://www.buildadataadvantage.com"
+  },
+  "apps": [
+    {
+      "file": "pixola.venture.json"
+    },
+    {
+      "file": "llmreference.venture.json"
+    },
+    {
+      "file": "pptx-dev.venture.json"
+    },
+    {
+      "id": "kirklandnewborn",
+      "name": "Kirkland Newborn",
+      "tagline": "Practice management app for newborn photographers.",
+      "kind": "app",
+      "domain": "kirklandnewborn.com",
+      "lifecycle": {
+        "stage": "planning",
+        "health": "parked",
+        "reason": "Put off on purpose. The launch target is 2027.",
+        "since": "2026-04-02",
+        "revisit": "2026-09-01",
+        "framework": {
+          "name": "launchweek-9",
+          "step": "strategy"
+        },
+        "provenance": {
+          "basis": "observed",
+          "sources": [
+            "pipeline"
+          ]
+        }
+      },
+      "sources": [
+        {
+          "id": "pipeline",
+          "title": "LaunchWeek public pipeline",
+          "url": "https://www.launchweek.ai/u/dataadvantage",
+          "retrieved": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

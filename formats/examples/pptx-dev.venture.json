@@ -1,0 +1,316 @@
+{
+  "$schema": "../openventure/schema/0.1/venture.schema.json",
+  "openventure": "0.1",
+  "id": "pptx-dev",
+  "name": "pptx.dev",
+  "tagline": "Presentations as an API.",
+  "description": "Send a deck described in OPF, the open presentation format, and get back a PowerPoint file people can edit.",
+  "kind": "api",
+  "visibility": "public",
+  "domain": "pptx.dev",
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.pptx.dev/"
+    },
+    {
+      "kind": "app",
+      "label": "Playground",
+      "url": "https://www.pptx.dev/inspector"
+    }
+  ],
+  "lifecycle": {
+    "stage": "building",
+    "health": "on-track",
+    "since": "2026-02-01",
+    "framework": {
+      "name": "launchweek-9",
+      "step": "build_mvp"
+    },
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "pipeline"
+      ],
+      "note": "The site is public and the free allowance works, but credit cannot be bought yet."
+    }
+  },
+  "business": {
+    "models": [
+      "usage",
+      "subscription"
+    ],
+    "summary": "Charged per slide made. Plans will add credit each month.",
+    "operator": "Data Advantage LLC",
+    "takesMoney": "no",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "home",
+        "terms"
+      ],
+      "asOf": "2026-12-26"
+    }
+  },
+  "customers": [
+    {
+      "id": "app-developers",
+      "name": "Developers adding decks to their product",
+      "priority": "primary",
+      "job": "Ship a deck feature without building a deck engine.",
+      "tried": [
+        "Templates they maintain",
+        "Code that places each shape by hand"
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "agents",
+      "name": "AI agents that make decks",
+      "priority": "secondary",
+      "job": "Make and check a deck through one tool.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "home"
+        ]
+      }
+    }
+  ],
+  "positioning": {
+    "category": "PowerPoint API",
+    "statement": "For developers who need decks in their product, pptx.dev turns a deck described in open JSON into a real PowerPoint file.",
+    "alternatives": [
+      {
+        "id": "build-it",
+        "name": "Building a deck engine",
+        "kind": "in-house"
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "open-format",
+        "claim": "Every deck is an open format, so nothing is locked in.",
+        "proof": "OPF is published under the MIT license.",
+        "customers": [
+          "app-developers"
+        ],
+        "against": [
+          "build-it"
+        ],
+        "provenance": {
+          "basis": "observed",
+          "sources": [
+            "home"
+          ]
+        }
+      },
+      {
+        "id": "same-for-agents",
+        "claim": "The same engine, key and limits for code and for agents.",
+        "customers": [
+          "agents"
+        ],
+        "provenance": {
+          "basis": "observed",
+          "sources": [
+            "home"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "basis": "assumed",
+      "note": "Drafted from the public site to test the format. Not confirmed by the owner."
+    }
+  },
+  "messaging": {
+    "headline": "Presentations as an API.",
+    "subheadline": "Ship the deck feature, not a deck engine.",
+    "plan": [
+      "Describe the deck.",
+      "Check it.",
+      "Get the file."
+    ],
+    "callsToAction": [
+      {
+        "label": "Get an API key",
+        "url": "https://www.pptx.dev/sign-up",
+        "role": "primary"
+      },
+      {
+        "label": "Try the playground",
+        "url": "https://www.pptx.dev/inspector",
+        "role": "secondary"
+      }
+    ],
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "home"
+      ],
+      "note": "The plan steps are shortened from the page."
+    }
+  },
+  "pricing": {
+    "summary": "50 free slides a month, then $0.04 a slide once credit goes on sale.",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Free slides",
+        "state": "on-sale",
+        "prices": [],
+        "includes": [
+          {
+            "unit": "slide",
+            "amount": 50,
+            "interval": "month",
+            "rollsOver": false
+          }
+        ],
+        "features": [
+          "Checking a deck is free"
+        ]
+      },
+      {
+        "id": "credit",
+        "name": "Credit plans",
+        "description": "Plans start at this price and add credit.",
+        "state": "planned",
+        "prices": [
+          {
+            "money": {
+              "amount": 3,
+              "currency": "USD"
+            },
+            "interval": "month"
+          },
+          {
+            "money": {
+              "amount": 0.04,
+              "currency": "USD"
+            },
+            "unit": "slide"
+          }
+        ]
+      }
+    ],
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "home"
+      ],
+      "asOf": "2026-12-26"
+    }
+  },
+  "marketing": {
+    "channels": [
+      {
+        "id": "opf",
+        "kind": "sister-app",
+        "name": "Open Presentation Format",
+        "state": "active",
+        "url": "https://www.openpresentation.org/",
+        "approach": "The open format brings in developers who then need a hosted engine.",
+        "provenance": {
+          "basis": "assumed",
+          "note": "Drafted from the public site to test the format. Not confirmed by the owner."
+        }
+      },
+      {
+        "id": "answer-engines",
+        "kind": "answer-engines",
+        "state": "active",
+        "url": "https://www.pptx.dev/llms.txt"
+      }
+    ],
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "llms"
+      ]
+    }
+  },
+  "promotion": {
+    "campaigns": [
+      {
+        "id": "credit-on-sale",
+        "name": "Credit goes on sale",
+        "kind": "launch",
+        "state": "idea",
+        "goal": "First paying developer.",
+        "customers": [
+          "app-developers"
+        ],
+        "provenance": {
+          "basis": "assumed",
+          "note": "Drafted from the public site to test the format. Not confirmed by the owner."
+        }
+      }
+    ]
+  },
+  "legal": {
+    "privacy": "https://www.pptx.dev/privacy",
+    "terms": "https://www.pptx.dev/terms",
+    "governingLaw": "Washington, USA",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "terms"
+      ]
+    }
+  },
+  "readiness": [
+    {
+      "id": "buy-credit",
+      "title": "A customer can buy credit",
+      "area": "payments",
+      "result": "fail",
+      "severity": "blocks-money",
+      "evidence": [
+        {
+          "note": "The home page says buying credit is not open yet.",
+          "url": "https://www.pptx.dev/"
+        }
+      ],
+      "checked": "2026-12-26",
+      "by": "Claude",
+      "fix": "Turn on credit purchases, then buy the smallest plan with a real card.",
+      "visibility": "public"
+    }
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "title": "pptx.dev home page",
+      "url": "https://www.pptx.dev/",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "id": "terms",
+      "title": "pptx.dev terms",
+      "url": "https://www.pptx.dev/terms",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "id": "llms",
+      "title": "pptx.dev llms.txt",
+      "url": "https://www.pptx.dev/llms.txt",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "pipeline",
+      "title": "LaunchWeek public pipeline",
+      "url": "https://www.launchweek.ai/u/dataadvantage",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "technical": {
+    "path": "pptx-dev.blueprint.json"
+  }
+}
