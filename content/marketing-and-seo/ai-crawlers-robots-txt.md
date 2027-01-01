@@ -240,7 +240,7 @@ Two principles to keep in mind:
 Before shipping a new `robots.txt`:
 
 1. Test the file at `yoursite.com/robots.txt` and confirm it's served as `text/plain` with a 200 status.
-2. Run [Google Search Console](/marketing-and-seo/google-search-console)'s robots.txt tester on a few representative URLs.
+2. Run [Google Search Console](/marketing-and-seo/google-search-console)'s robots.txt report to confirm Google can read the file, then URL Inspection on a few representative URLs.
 3. Check server logs for the user agents you intended to block — they should stop appearing within 24 to 72 hours.
 4. Spot-check answer-engine visibility a week later: ask ChatGPT, Perplexity, and Claude a question whose answer is on your site, and confirm you're still cited.
 5. Re-verify quarterly. Vendors add new tokens (Google added `Google-Agent` in March 2026) and the right token list shifts.

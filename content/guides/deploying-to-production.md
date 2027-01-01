@@ -103,11 +103,45 @@ NEXT_PUBLIC_APP_URL=https://yourdomain.com
 2. Open your Worker and go to **Settings > Domains & Routes > Add > Custom Domain**.
 3. Enter the exact address, such as `myapp.com`. Add `www.myapp.com` too if you want it to work.
 
-Cloudflare creates the DNS record for you. If a record for that name already exists, delete it first or the domain won't attach.
+Cloudflare creates the DNS record for you. If an old record for that name exists, such as one pointing to your previous host, the domain [won't attach](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/) until you delete it. On a site with visitors, read the next section before you delete anything.
+
+### Moving a Site That Is Already Live
+
+Your DNS record is the signpost visitors follow. Take down the old one before the new one works and people get an error. There are two ways to switch:
+
+| | Custom Domain | [Route](https://developers.cloudflare.com/workers/configuration/routing/routes/) |
+|---|---|---|
+| What happens to the old DNS record | You delete it, and Cloudflare makes a new one | You keep it, with the proxy (orange cloud) on |
+| Gap for visitors | Possible, between the delete and the new record | None expected, if the record is already proxied |
+| Going back | Remove the domain and re-create the old record | Delete the route, and traffic goes to the old host again |
+| Best for | New sites, and the long-term setup Cloudflare recommends | Switching a live site with a quick way back |
+
+For a live site, a route is the safer first step. Cloudflare suggests Custom Domains when the Worker is the whole site, so you can change over once you trust the new setup.
+
+```jsonc
+{
+  "routes": [
+    { "pattern": "myapp.com/*", "zone_name": "myapp.com" },
+    { "pattern": "www.myapp.com/*", "zone_name": "myapp.com" }
+  ]
+}
+```
+
+Work in this order:
+
+1. **Test on the `workers.dev` address first.** Open your main pages, an old link that should redirect, and a form.
+2. **Save a copy of every DNS record.** Leave the email and verification records (MX, TXT, DKIM) alone. Deleting those breaks email, not the website, so you may not notice for days.
+3. **Set SSL/TLS to Full (strict), then turn on the proxy for the website records.** Check that the old site still loads. A weaker setting can cause endless redirects.
+4. **Add the routes and deploy.** Then check both `myapp.com` and `www.myapp.com`.
+5. **Keep the old host running for a week or two.** It is your way back.
+
+A route only works while its DNS record exists and is proxied. Don't tidy up that record later because it points to a host you no longer use. Deleting it takes the site down.
 
 ### SSL/HTTPS
 
 The HTTPS certificate is created and renewed automatically. A new domain can take a little while to become active.
+
+Also turn on [Always Use HTTPS](https://developers.cloudflare.com/ssl/edge-certificates/additional-options/always-use-https/) in your domain's **SSL/TLS > Edge Certificates** settings, so old `http://` links go to the secure version.
 
 ### Redirect www to apex (or vice versa)
 
@@ -164,6 +198,9 @@ main (production) ← PR ← feature-branch (preview)
 3. Test on the preview link
 4. Open a pull request and review the code
 5. Merge to `main`, and the host deploys to production
+6. Open the live site and check the change is there
+
+Don't skip step 6. Merged means the code was accepted, not that visitors can see it. A build can fail, or never start, after the merge. If you deploy with GitHub Actions instead of Workers Builds, check that the [Cloudflare token and account ID](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) are saved as repository secrets, and make the job fail when they are missing. A deploy step that quietly skips itself looks exactly like success.
 
 ### Rollbacks
 

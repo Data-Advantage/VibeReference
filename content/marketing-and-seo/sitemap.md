@@ -1,420 +1,106 @@
-# Sitemaps in VibeReference
+---
+title: "Sitemaps: What Google Uses and How to Check Yours"
+description: "A sitemap lists the pages you want Google to find. See which fields Google ignores, how to build one in Next.js, and how to check that it is being read."
+lastReviewed: "2027-01-01"
+---
 
-A sitemap is a file that provides information about the pages, videos, and other files on your website, and the relationships between them. In VibeReference, sitemaps are crucial for helping search engines discover and crawl your website efficiently, which can improve your SEO performance.
+# Sitemaps: What Google Uses and How to Check Yours
 
-## Why Sitemaps Matter
+A sitemap is a file that lists the pages you want search engines to find, like a table of contents for your site. It helps Google discover pages. It doesn't make Google index or rank them, so the useful work is keeping the list honest and checking that Google has read the latest version.
 
-Sitemaps serve several important purposes:
+## Do You Need One?
 
-- **Improved Discoverability**: Help search engines find all the important pages on your site
-- **Better Indexing**: Provide metadata that helps search engines index your content properly
-- **Faster Discovery**: Speed up the discovery of new or updated content
-- **Enhanced SEO**: Support your overall search engine optimization strategy
-- **User Navigation**: Can also be used to help users navigate complex websites
+| Your site | Sitemap? |
+|-----------|----------|
+| New, with few links from other sites | Yes |
+| More than about 500 pages | Yes |
+| Pages that few other pages link to | Yes, and add links to them too |
+| Lots of images or video you want found in search | Yes |
+| Under about 500 pages, all reachable by links from the home page | Optional |
 
-## Types of Sitemaps
+The 500-page line is [Google's own rule of thumb](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview). If your framework can generate the file, add one anyway. It costs almost nothing, and it gives you a way to measure indexing.
 
-### XML Sitemaps
+## Which Fields Google Uses
 
-The most common format, used primarily for search engines:
+Many examples fill in four fields for each page. Google [uses two at most](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap):
 
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://yourvibereferenceapp.com/</loc>
-    <lastmod>2023-09-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://yourvibereferenceapp.com/features</loc>
-    <lastmod>2023-09-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://yourvibereferenceapp.com/pricing</loc>
-    <lastmod>2023-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-</urlset>
-```
+| Field | What Google does with it | What to do |
+|-------|--------------------------|------------|
+| `loc` | Reads it as the page address | Use the full, final address, with `https` and the right `www` choice |
+| `lastmod` | Uses it if it is consistently accurate | Set it to the last real change, or leave it out |
+| `changefreq` | Ignores it | Skip it |
+| `priority` | Ignores it | Skip it |
 
-### Sitemap Index
+The common mistake is setting `lastmod` to the time of the build. Every deploy then claims that every page just changed. Google says that when the dates don't match reality, [it stops believing them](https://developers.google.com/search/blog/2023/06/sitemaps-lastmod-ping). A missing date is better than a false one. A real change means the main content, links or structured data, not the year in your footer.
 
-For large sites with multiple sitemaps:
+## Build One in Next.js
 
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap>
-    <loc>https://yourvibereferenceapp.com/sitemap-pages.xml</loc>
-    <lastmod>2023-09-10</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>https://yourvibereferenceapp.com/sitemap-products.xml</loc>
-    <lastmod>2023-09-08</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>https://yourvibereferenceapp.com/sitemap-blog.xml</loc>
-    <lastmod>2023-09-12</lastmod>
-  </sitemap>
-</sitemapindex>
-```
+Add `app/sitemap.ts`. Next.js turns it into `/sitemap.xml`.
 
-### HTML Sitemaps
+```ts
+import type { MetadataRoute } from "next";
+import { getPosts } from "@/lib/posts";
 
-Human-readable sitemaps designed for website visitors:
+const BASE_URL = "https://www.example.com";
 
-```html
-<div class="sitemap">
-  <h2>Site Navigation</h2>
-  <ul>
-    <li><a href="/">Home</a></li>
-    <li>
-      <a href="/products">Products</a>
-      <ul>
-        <li><a href="/products/feature1">Feature 1</a></li>
-        <li><a href="/products/feature2">Feature 2</a></li>
-      </ul>
-    </li>
-    <li><a href="/pricing">Pricing</a></li>
-    <li><a href="/blog">Blog</a></li>
-    <li><a href="/contact">Contact</a></li>
-  </ul>
-</div>
-```
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const posts = await getPosts();
 
-### Image Sitemaps
-
-Specifically for image content:
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://yourvibereferenceapp.com/gallery</loc>
-    <image:image>
-      <image:loc>https://yourvibereferenceapp.com/images/sample1.jpg</image:loc>
-      <image:title>Sample Image 1</image:title>
-      <image:caption>This is a caption for sample image 1</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://yourvibereferenceapp.com/images/sample2.jpg</image:loc>
-      <image:title>Sample Image 2</image:title>
-      <image:caption>This is a caption for sample image 2</image:caption>
-    </image:image>
-  </url>
-</urlset>
-```
-
-### Video Sitemaps
-
-For websites featuring video content:
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url>
-    <loc>https://yourvibereferenceapp.com/videos/tutorial</loc>
-    <video:video>
-      <video:thumbnail_loc>https://yourvibereferenceapp.com/thumbnails/tutorial.jpg</video:thumbnail_loc>
-      <video:title>Getting Started with VibeReference</video:title>
-      <video:description>A beginner's guide to using VibeReference</video:description>
-      <video:content_loc>https://yourvibereferenceapp.com/videos/tutorial.mp4</video:content_loc>
-      <video:duration>360</video:duration>
-    </video:video>
-  </url>
-</urlset>
-```
-
-## Implementing Sitemaps in Next.js
-
-### Static Sitemap Generation
-
-For websites with static routes, create a sitemap.xml file in the public directory:
-
-```typescript
-// scripts/generate-sitemap.ts
-import fs from 'fs';
-import { globby } from 'globby';
-import prettier from 'prettier';
-
-async function generateSitemap() {
-  const prettierConfig = await prettier.resolveConfig('./.prettierrc.js');
-  const pages = await globby([
-    'pages/**/*.tsx',
-    'pages/*.tsx',
-    '!pages/_*.tsx',
-    '!pages/api',
-  ]);
-
-  const baseUrl = 'https://yourvibereferenceapp.com';
-  const currentDate = new Date().toISOString();
-
-  // Create sitemap items for each page
-  const sitemap = `
-    <?xml version="1.0" encoding="UTF-8"?>
-    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-      ${pages
-        .map((page) => {
-          const path = page
-            .replace('pages', '')
-            .replace('.tsx', '')
-            .replace('/index', '');
-          const route = path === '' ? '' : path;
-          
-          return `
-            <url>
-              <loc>${baseUrl}${route}</loc>
-              <lastmod>${currentDate}</lastmod>
-              <changefreq>monthly</changefreq>
-              <priority>${route === '' ? '1.0' : '0.8'}</priority>
-            </url>
-          `;
-        })
-        .join('')}
-    </urlset>
-  `;
-
-  const formatted = prettier.format(sitemap, {
-    ...prettierConfig,
-    parser: 'html',
-  });
-
-  fs.writeFileSync('public/sitemap.xml', formatted);
-  console.log('Sitemap generated successfully!');
-}
-
-generateSitemap();
-```
-
-Add this script to your package.json:
-
-```json
-{
-  "scripts": {
-    "build": "next build",
-    "generate-sitemap": "ts-node --project tsconfig.json ./scripts/generate-sitemap.ts",
-    "prebuild": "npm run generate-sitemap"
-  }
+  return [
+    { url: BASE_URL },
+    { url: `${BASE_URL}/pricing` },
+    ...posts.map((post) => ({
+      url: `${BASE_URL}/blog/${post.slug}`,
+      lastModified: post.updatedAt, // the date the content changed
+    })),
+  ];
 }
 ```
 
-### Dynamic Sitemap Generation
+The [Next.js reference](https://nextjs.org/docs/app/api-reference/file-conventions/metadata/sitemap) covers images, video, languages and splitting large sitemaps. Its examples use `new Date()` for `lastModified`. Swap in a real date from your content.
 
-For websites with dynamic routes, create an API endpoint:
+One file can hold up to 50,000 addresses or 50 MB. Past that, split it and list the parts in a sitemap index.
 
-```typescript
-// pages/api/sitemap.xml.ts
-import { NextApiRequest, NextApiResponse } from 'next';
-import { createClient } from '@supabase/supabase-js';
+Then point to it from `robots.txt`, so every search engine can find it:
 
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-);
-
-export default async function handler(req: NextApiRequest, res: NextApiResponse) {
-  // Set the response type
-  res.setHeader('Content-Type', 'text/xml');
-  
-  try {
-    // Fetch your dynamic page data
-    const { data: products, error } = await supabase
-      .from('products')
-      .select('slug, updated_at')
-      .order('updated_at', { ascending: false });
-    
-    if (error) throw error;
-    
-    // Create the XML sitemap
-    const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-      <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-        <url>
-          <loc>https://yourvibereferenceapp.com/</loc>
-          <lastmod>${new Date().toISOString()}</lastmod>
-          <changefreq>daily</changefreq>
-          <priority>1.0</priority>
-        </url>
-        ${products.map(product => `
-          <url>
-            <loc>https://yourvibereferenceapp.com/products/${product.slug}</loc>
-            <lastmod>${new Date(product.updated_at).toISOString()}</lastmod>
-            <changefreq>weekly</changefreq>
-            <priority>0.8</priority>
-          </url>
-        `).join('')}
-      </urlset>`;
-    
-    // Send the sitemap
-    res.status(200).send(sitemap);
-  } catch (error) {
-    console.error('Error generating sitemap:', error);
-    res.status(500).send('Error generating sitemap');
-  }
-}
+```txt
+Sitemap: https://www.example.com/sitemap.xml
 ```
 
-Then configure your `next.config.js` to rewrite requests:
+## What Belongs in It
 
-```javascript
-// next.config.js
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  reactStrictMode: true,
-  async rewrites() {
-    return [
-      {
-        source: '/sitemap.xml',
-        destination: '/api/sitemap.xml',
-      },
-    ];
-  },
-};
+List only pages you would be happy for a stranger to land on from search.
 
-module.exports = nextConfig;
-```
+| Include | Leave out |
+|---------|-----------|
+| Public pages that load normally | Pages that redirect or return an error |
+| The preferred address of each page | Duplicates, such as versions with tracking or sort parameters |
+| Pages with something useful on them | Near-empty or near-identical pages |
+| | Pages marked `noindex`, or blocked in `robots.txt` |
+| | Logged-in pages and admin screens |
 
-### Using next-sitemap Package
+Leaving a page out doesn't hide it. Google can still find it through links. To keep a page out of search, [use `noindex`](https://developers.google.com/search/docs/crawling-indexing/block-indexing). To protect private data, require a login.
 
-For an easier implementation, use the `next-sitemap` package:
+If you have many thin pages that say nearly the same thing, merge them into one good page and redirect the old addresses to it. A longer sitemap isn't a better one.
 
-```bash
-npm install next-sitemap
-```
+## Check That Google Has Read It
 
-Create `next-sitemap.config.js` in your project root:
+Submitting once and forgetting is how a sitemap goes stale. Google can keep working from an old copy while your site grows. In [Google Search Console](./google-search-console), open **Sitemaps** and compare three numbers:
 
-```javascript
-/** @type {import('next-sitemap').IConfig} */
-module.exports = {
-  siteUrl: 'https://yourvibereferenceapp.com',
-  generateRobotsTxt: true,
-  changefreq: 'weekly',
-  priority: 0.7,
-  exclude: ['/admin/*', '/dashboard/*'],
-  robotsTxtOptions: {
-    additionalSitemaps: [
-      'https://yourvibereferenceapp.com/server-sitemap.xml',
-    ],
-  },
-};
-```
+| Check | Healthy | If not |
+|-------|---------|--------|
+| **Last read** | Recent, and after your last big batch of pages | Submit the same address again. Google [fetches it immediately](https://support.google.com/webmasters/answer/7451001) |
+| **Discovered pages** | Matches the number of addresses in your file | Open the file in a browser and look for missing sections |
+| **Indexed pages**, using the sitemap filter in the Page indexing report | Growing over the following weeks | Read the reasons listed there. The cause is usually the pages, not the sitemap |
 
-Add to `package.json`:
+Repeat this after a launch, a domain move or any large batch of new pages. Resubmitting is a hint, not a command, and crawling the listed pages can take weeks.
 
-```json
-{
-  "scripts": {
-    "build": "next build",
-    "postbuild": "next-sitemap"
-  }
-}
-```
+If Google has found your pages but not indexed them, resubmitting again won't help. Add links from pages that are already indexed, improve or merge weak pages, and check that the text is in the HTML your server sends. Google's old "ping" address for announcing sitemap changes no longer works, so remove any script that calls it.
 
-## Sitemap Best Practices
+## See Also
 
-1. **Keep Your Sitemap Updated**: Regenerate regularly as you add or modify content
-2. **Limit Size**: Keep each sitemap under 50,000 URLs and 50MB
-3. **Use Sitemap Index**: For large sites, break into multiple sitemaps
-4. **Include Important Pages Only**: Focus on high-quality, crawlable pages
-5. **Be Consistent with URLs**: Use the same protocol (https) and domain as your website
-6. **Prioritize Properly**: Use the priority attribute thoughtfully
-7. **Submit to Search Engines**: Register your sitemap with Google Search Console and Bing Webmaster Tools
-8. **Include in robots.txt**: Add a reference to your sitemap in robots.txt
-
-Example robots.txt with sitemap reference:
-
-```
-User-agent: *
-Allow: /
-
-Sitemap: https://yourvibereferenceapp.com/sitemap.xml
-```
-
-## Validating Your Sitemap
-
-Before submitting your sitemap to search engines, validate it:
-
-1. **XML Validation**: Ensure it follows the sitemap protocol
-2. **URL Check**: Verify all URLs are accessible and return 200 status codes
-3. **Mobile Friendliness**: Confirm mobile URLs are correct if using mobile sitemaps
-4. **Canonical Verification**: Ensure URLs match your canonical URLs
-
-## Sitemap Analytics and Monitoring
-
-Track how search engines are crawling your sitemap:
-
-1. **Google Search Console**: Monitor coverage and indexing issues
-2. **Server Logs**: Check for search engine bot activity
-3. **Regular Testing**: Periodically test URLs in your sitemap
-
-## Sitemap Design Patterns for VibeReference
-
-### Multi-tenant SaaS Pattern
-
-For VibeReference applications with multiple customer accounts:
-
-```typescript
-// Separate sitemaps for public content and customer-specific content
-async function generateSitemapIndex() {
-  const publicSitemap = 'https://yourvibereferenceapp.com/public-sitemap.xml';
-  const customerSitemaps = await getCustomerDomains().map(
-    domain => `https://${domain}/customer-sitemap.xml`
-  );
-  
-  return `
-    <?xml version="1.0" encoding="UTF-8"?>
-    <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-      <sitemap>
-        <loc>${publicSitemap}</loc>
-        <lastmod>${new Date().toISOString()}</lastmod>
-      </sitemap>
-      ${customerSitemaps.map(url => `
-        <sitemap>
-          <loc>${url}</loc>
-          <lastmod>${new Date().toISOString()}</lastmod>
-        </sitemap>
-      `).join('')}
-    </sitemapindex>
-  `;
-}
-```
-
-### Localized Content Pattern
-
-For multi-language VibeReference applications:
-
-```typescript
-// Generate language-specific sitemaps
-const languages = ['en', 'fr', 'es', 'de'];
-
-const languageSitemaps = languages.map(lang => {
-  return `
-    <sitemap>
-      <loc>https://yourvibereferenceapp.com/sitemaps/sitemap-${lang}.xml</loc>
-      <lastmod>${new Date().toISOString()}</lastmod>
-    </sitemap>
-  `;
-}).join('');
-
-const sitemapIndex = `
-  <?xml version="1.0" encoding="UTF-8"?>
-  <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    ${languageSitemaps}
-  </sitemapindex>
-`;
-```
-
-## Resources
-
-- [Sitemaps.org](https://www.sitemaps.org/): Official sitemap protocol documentation
-- [Google Search Central: Build and submit a sitemap](https://developers.google.com/search/docs/advanced/sitemaps/build-sitemap)
-- [next-sitemap](https://github.com/iamvishnusankar/next-sitemap): Easy sitemap generation for Next.js
-- [XML Sitemap Validator](https://www.xml-sitemaps.com/validate-xml-sitemap.html): Free tool to check your sitemap
-- [Schema.org](https://schema.org/): Enhance your sitemap with structured data
+- [Google Search Console](./google-search-console): where to submit the sitemap and read the results
+- [SEO Fundamentals for SaaS](/guides/seo-fundamentals-for-saas): the wider setup for a new product
+- [Programmatic SEO](./programmatic-seo): planning large sets of pages without thin content
+- [Schema Markup](./schema-markup): describing what is on a page to search engines
+- [AI Crawlers and robots.txt](./ai-crawlers-robots-txt): choosing which bots can read your site
