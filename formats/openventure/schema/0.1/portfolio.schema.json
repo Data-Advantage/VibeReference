@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "portfolio.schema.json",
+  "title": "OpenVenture portfolio",
+  "description": "DRAFT. Every app one owner runs, in one list. An app can be written here in full or kept in its own file.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "openventure",
+    "id",
+    "name",
+    "apps"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri-reference",
+      "description": "Path or address of the schema, so editors can help."
+    },
+    "openventure": {
+      "type": "string",
+      "const": "0.1",
+      "description": "Version of the format this file is written for."
+    },
+    "id": {
+      "$ref": "venture.schema.json#/$defs/Id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The owner or the group of apps."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What ties the apps together."
+    },
+    "visibility": {
+      "$ref": "venture.schema.json#/$defs/Visibility",
+      "description": "Who may see the portfolio. Apps written here in full use it unless they set their own. Without it, private."
+    },
+    "owner": {
+      "type": "object",
+      "description": "Who runs it.",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Person or company."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Web address."
+        }
+      }
+    },
+    "strategy": {
+      "$ref": "venture.schema.json#/$defs/Strategy",
+      "description": "The plan across all apps."
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "$ref": "venture.schema.json#/$defs/Agent"
+      },
+      "description": "AI agents that work across the apps, and what they may do."
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Rules that hold for every app. Never in a public export."
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "venture.schema.json#/$defs/Document"
+      },
+      "description": "Longer writing about the whole portfolio."
+    },
+    "apps": {
+      "type": "array",
+      "items": {
+        "if": {
+          "type": "object",
+          "required": [
+            "file"
+          ]
+        },
+        "then": {
+          "type": "object",
+          "description": "An app kept in its own file.",
+          "additionalProperties": false,
+          "required": [
+            "file"
+          ],
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Path of the app's file, relative to this one.",
+              "pattern": "^(?!/)(?!.*://).+\\.json$"
+            },
+            "visibility": {
+              "$ref": "venture.schema.json#/$defs/Visibility",
+              "description": "Set to private to leave this app out of a public export whatever its own file says."
+            }
+          }
+        },
+        "else": {
+          "$ref": "venture.schema.json#/$defs/Venture"
+        }
+      },
+      "description": "Every app: a pointer to its file, or the app itself."
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "description": "How two apps support each other.",
+        "additionalProperties": false,
+        "properties": {
+          "from": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "Id of the app that gives."
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "Id of the app that gets."
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "sends-customers",
+              "supplies",
+              "shares-audience",
+              "replaces",
+              "part-of"
+            ],
+            "description": "sends-customers: links or refers people. supplies: the other app runs on it. replaces: takes over from it."
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "description": "How it works in practice."
+          },
+          "visibility": {
+            "$ref": "venture.schema.json#/$defs/Visibility"
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "kind"
+        ]
+      },
+      "description": "How the apps support each other."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "venture.schema.json#/$defs/Source"
+      },
+      "description": "Where facts in the portfolio came from."
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Your own data, each part under a name you own, such as `com.example.review`. Tools keep it and ignore it, and a public export leaves it out. Never put secrets here.",
+      "additionalProperties": true,
+      "propertyNames": {
+        "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"
+      }
+    }
+  }
+}

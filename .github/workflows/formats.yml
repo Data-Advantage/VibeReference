@@ -1,0 +1,34 @@
+name: Formats
+
+on:
+  pull_request:
+    paths:
+      - "formats/**"
+      - ".github/workflows/formats.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "formats/**"
+      - ".github/workflows/formats.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check formats
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: formats
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: formats/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run validate

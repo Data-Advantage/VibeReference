@@ -1,0 +1,198 @@
+{
+  "$schema": "../openblueprint/schema/0.1/blueprint.schema.json",
+  "openblueprint": "0.1",
+  "id": "llmreference",
+  "name": "LLM Reference",
+  "description": "A static site built from a checked data file. Nothing is stored about visitors.",
+  "visibility": "public",
+  "promise": {
+    "user": "A developer choosing an AI model",
+    "job": "Find a model that fits the budget and the task",
+    "outcome": "A short list with prices, limits and scores side by side",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "about"
+      ]
+    }
+  },
+  "workflows": [
+    {
+      "id": "find-model",
+      "name": "Find a model",
+      "role": "reader",
+      "state": "available",
+      "acceptance": [
+        {
+          "id": "no-account",
+          "text": "Every page opens without an account."
+        },
+        {
+          "id": "price-sourced",
+          "text": "Each price comes from the provider's own pricing page."
+        }
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "about",
+          "privacy"
+        ],
+        "note": "The acceptance lines restate what the pages promise. They were not tested."
+      }
+    },
+    {
+      "id": "read-as-agent",
+      "name": "Read the model list as an AI agent",
+      "role": "agent",
+      "state": "available",
+      "acceptance": [
+        {
+          "id": "plain-text-list",
+          "text": "The model list can be read as plain text at a fixed address."
+        }
+      ],
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "llms"
+        ]
+      }
+    }
+  ],
+  "outOfScope": [
+    "Accounts",
+    "User-submitted entries",
+    "Personalized ads"
+  ],
+  "roles": [
+    {
+      "id": "reader",
+      "can": [
+        "Read every page"
+      ]
+    },
+    {
+      "id": "agent",
+      "can": [
+        "Read every page and the plain-text lists"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "id": "model",
+      "holds": [
+        "price",
+        "context window",
+        "benchmark scores",
+        "release date"
+      ],
+      "sensitivity": "public",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "about",
+          "llms"
+        ]
+      }
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "model-list",
+      "kind": "feed",
+      "state": "available",
+      "url": "https://www.llmreference.com/docs/models/llms.txt",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "llms"
+        ]
+      }
+    }
+  ],
+  "technologies": [
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "layer": "framework",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "pipeline"
+        ]
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "cloudflare-web-analytics",
+      "name": "Cloudflare Web Analytics",
+      "does": "analytics",
+      "state": "in-use",
+      "why": "It counts visits without cookies.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "privacy"
+        ]
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "id": "check-facts",
+      "does": "Research agents check entries against official sources and flag stale ones.",
+      "when": "Regularly. The pages do not give a schedule.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "about"
+        ]
+      }
+    }
+  ],
+  "qualities": [
+    {
+      "id": "no-tracking",
+      "kind": "privacy",
+      "requirement": "No advertising cookies and no personal details collected.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "privacy"
+        ]
+      }
+    }
+  ],
+  "business": {
+    "path": "llmreference.venture.json"
+  },
+  "sources": [
+    {
+      "id": "about",
+      "title": "LLM Reference about page",
+      "url": "https://www.llmreference.com/about",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "privacy",
+      "title": "LLM Reference privacy policy",
+      "url": "https://www.llmreference.com/privacy",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "pipeline",
+      "title": "LaunchWeek public pipeline",
+      "url": "https://www.launchweek.ai/u/dataadvantage",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "llms",
+      "title": "LLM Reference llms.txt",
+      "url": "https://www.llmreference.com/llms.txt",
+      "retrieved": "2026-12-31"
+    }
+  ]
+}

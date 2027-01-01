@@ -1,0 +1,272 @@
+{
+  "$schema": "../openventure/schema/0.1/venture.schema.json",
+  "openventure": "0.1",
+  "id": "llmreference",
+  "name": "LLM Reference",
+  "tagline": "Pick the right LLM for the job.",
+  "description": "A free reference that compares AI models and providers by price, benchmark scores and limits.",
+  "kind": "content-site",
+  "visibility": "public",
+  "domain": "llmreference.com",
+  "links": [
+    {
+      "kind": "website",
+      "url": "https://www.llmreference.com/"
+    },
+    {
+      "kind": "changelog",
+      "url": "https://www.llmreference.com/changelog"
+    },
+    {
+      "kind": "social",
+      "label": "X",
+      "url": "https://x.com/llmreference"
+    }
+  ],
+  "lifecycle": {
+    "stage": "live",
+    "health": "on-track",
+    "since": "2025-10-15",
+    "launched": "2025-10-15",
+    "framework": {
+      "name": "launchweek-9",
+      "step": "launch"
+    },
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "pipeline"
+      ]
+    }
+  },
+  "business": {
+    "models": [
+      "lead-generation",
+      "affiliate"
+    ],
+    "summary": "Free to read. Meant to earn by sending readers to services and partners.",
+    "operator": "Data Advantage, LLC",
+    "takesMoney": "not-applicable",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "pipeline",
+        "terms"
+      ]
+    }
+  },
+  "customers": [
+    {
+      "id": "developers",
+      "name": "Developers choosing a model",
+      "priority": "primary",
+      "job": "Choose, or re-check, a model and provider.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "about"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-workers",
+      "name": "Knowledge workers",
+      "priority": "secondary",
+      "job": "Pick a model for writing, documents or translation.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "picks"
+        ]
+      }
+    },
+    {
+      "id": "creatives",
+      "name": "Creatives",
+      "priority": "secondary",
+      "job": "Pick a model for images or video.",
+      "provenance": {
+        "basis": "observed",
+        "sources": [
+          "picks"
+        ]
+      }
+    }
+  ],
+  "positioning": {
+    "category": "AI model reference",
+    "statement": "For developers choosing a model, LLM Reference puts price, benchmarks and limits in one place, checked against official sources.",
+    "alternatives": [
+      {
+        "id": "provider-docs",
+        "name": "Each provider's own docs and pricing pages",
+        "kind": "substitute",
+        "weaknesses": [
+          "One provider at a time, so nothing lines up."
+        ]
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "official-sources",
+        "claim": "Facts come from official sources, not from other aggregators or user submissions.",
+        "proof": "The About page describes how entries are checked.",
+        "customers": [
+          "developers"
+        ],
+        "against": [
+          "provider-docs"
+        ],
+        "provenance": {
+          "basis": "observed",
+          "sources": [
+            "about"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "basis": "assumed",
+      "note": "Drafted from the public site to test the format. Not confirmed by the owner."
+    }
+  },
+  "messaging": {
+    "headline": "Every model, one reference.",
+    "oneLiner": "LLM Reference helps developers choose or re-check a model and provider.",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "home",
+        "about"
+      ]
+    }
+  },
+  "pricing": {
+    "summary": "Free, with no account.",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Free",
+        "state": "on-sale",
+        "prices": []
+      }
+    ],
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "terms",
+        "privacy"
+      ]
+    }
+  },
+  "marketing": {
+    "channels": [
+      {
+        "id": "search",
+        "kind": "search",
+        "state": "active",
+        "approach": "A page per model, provider and benchmark, plus ranked picks by job.",
+        "customers": [
+          "developers",
+          "knowledge-workers",
+          "creatives"
+        ]
+      },
+      {
+        "id": "answer-engines",
+        "kind": "answer-engines",
+        "state": "active",
+        "url": "https://www.llmreference.com/llms.txt"
+      },
+      {
+        "id": "x",
+        "kind": "social",
+        "name": "X",
+        "state": "active",
+        "url": "https://x.com/llmreference",
+        "provenance": {
+          "basis": "assumed",
+          "note": "The profile is linked from the site. How often it posts was not checked."
+        }
+      }
+    ],
+    "topics": [
+      {
+        "id": "best-coding-model",
+        "phrase": "best LLM for coding",
+        "where": [
+          "search",
+          "answer-engines"
+        ],
+        "page": "https://www.llmreference.com/best/coding",
+        "customers": [
+          "developers"
+        ]
+      }
+    ],
+    "themes": [
+      "New models",
+      "Price changes",
+      "Benchmark results"
+    ],
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "home",
+        "picks"
+      ]
+    }
+  },
+  "legal": {
+    "privacy": "https://www.llmreference.com/privacy",
+    "terms": "https://www.llmreference.com/terms",
+    "provenance": {
+      "basis": "observed",
+      "sources": [
+        "terms",
+        "privacy"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "home",
+      "title": "LLM Reference home page",
+      "url": "https://www.llmreference.com/",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "about",
+      "title": "LLM Reference about page",
+      "url": "https://www.llmreference.com/about",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "picks",
+      "title": "LLM Reference picks",
+      "url": "https://www.llmreference.com/picks",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "terms",
+      "title": "LLM Reference terms",
+      "url": "https://www.llmreference.com/terms",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "privacy",
+      "title": "LLM Reference privacy policy",
+      "url": "https://www.llmreference.com/privacy",
+      "retrieved": "2027-01-01"
+    },
+    {
+      "id": "pipeline",
+      "title": "LaunchWeek public pipeline",
+      "url": "https://www.launchweek.ai/u/dataadvantage",
+      "retrieved": "2027-01-01"
+    }
+  ],
+  "technical": {
+    "path": "llmreference.blueprint.json"
+  }
+}

@@ -54,6 +54,8 @@ Articles live in `content/<category>/<slug>.md`. To write one, start with [`ARTI
 |---|---|
 | `content/` | The articles, one folder per section |
 | `app/`, `components/`, `lib/` | The Next.js site |
+| `formats/` | Two open JSON formats, one for the business around an app and one for how it is built, with a checker |
+| `agent-templates/` | Fill-in Markdown files for agents that help run a company |
 | `docs/` | ICPs, brandscript, brand guide, older planning notes |
 | `skills/`, `.agents/`, `.claude/` | Agent skills for writing articles and front-end work |
 | `seo-plan.md`, `PRODUCT.md` | Content and product strategy |

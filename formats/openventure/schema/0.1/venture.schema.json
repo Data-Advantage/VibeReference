@@ -1,0 +1,2267 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "venture.schema.json",
+  "title": "OpenVenture venture",
+  "description": "DRAFT. One app and the business around it: who it is for, how it is positioned, what it costs, how people find it and what it still needs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "openventure",
+    "id",
+    "name",
+    "lifecycle"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri-reference",
+      "description": "Path or address of the schema, so editors can help."
+    },
+    "openventure": {
+      "type": "string",
+      "const": "0.1",
+      "description": "Version of the format this file is written for."
+    },
+    "id": {
+      "$ref": "#/$defs/Id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The name customers see."
+    },
+    "tagline": {
+      "type": "string",
+      "minLength": 1,
+      "description": "A few words under the name."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What it does, in plain words."
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "app",
+        "api",
+        "content-site",
+        "marketplace",
+        "community",
+        "open-source",
+        "service",
+        "other"
+      ],
+      "description": "app: people sign in and use it. api: other software calls it. content-site: people come to read."
+    },
+    "visibility": {
+      "$ref": "#/$defs/Visibility",
+      "description": "Who may see this app's file. Without it, private."
+    },
+    "domain": {
+      "type": "string",
+      "pattern": "^([a-z0-9-]+\\.)+[a-z]{2,}$",
+      "description": "Main domain, without https:// or www."
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Link"
+      },
+      "description": "Main addresses."
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Words to find it by."
+    },
+    "lifecycle": {
+      "$ref": "#/$defs/Lifecycle"
+    },
+    "business": {
+      "$ref": "#/$defs/Business"
+    },
+    "customers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Customer"
+      },
+      "description": "Who it is for, and who it is not for."
+    },
+    "positioning": {
+      "$ref": "#/$defs/Positioning"
+    },
+    "messaging": {
+      "$ref": "#/$defs/Messaging"
+    },
+    "strategy": {
+      "$ref": "#/$defs/Strategy"
+    },
+    "pricing": {
+      "$ref": "#/$defs/Pricing"
+    },
+    "marketing": {
+      "$ref": "#/$defs/Marketing"
+    },
+    "promotion": {
+      "$ref": "#/$defs/Promotion"
+    },
+    "brand": {
+      "$ref": "#/$defs/Brand"
+    },
+    "legal": {
+      "$ref": "#/$defs/Legal"
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Metric"
+      },
+      "description": "Numbers, newest last. Private unless marked public one by one."
+    },
+    "readiness": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Check"
+      },
+      "description": "What the business needs and what is in place. Private unless marked public one by one."
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Agent"
+      },
+      "description": "AI agents that work on the business, and what they may do."
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Rules nobody working on this may break, such as claims never to make. Never in a public export."
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Document"
+      },
+      "description": "Longer writing that goes with this file."
+    },
+    "technical": {
+      "$ref": "#/$defs/Technical"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "description": "Where facts in this file came from."
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Your own data, each part under a name you own, such as `com.example.review`. Tools keep it and ignore it, and a public export leaves it out. Never put secrets here.",
+      "additionalProperties": true,
+      "propertyNames": {
+        "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"
+      }
+    }
+  },
+  "$defs": {
+    "Id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Short name other parts of the file use to point here: lowercase words joined by hyphens."
+    },
+    "Visibility": {
+      "type": "string",
+      "enum": [
+        "public",
+        "private"
+      ],
+      "description": "public: fine for anyone to read. private: for the owner only, and left out of a public export."
+    },
+    "Provenance": {
+      "type": "object",
+      "description": "Where a statement came from. Lets a reader tell a fact from a guess.",
+      "additionalProperties": false,
+      "properties": {
+        "basis": {
+          "type": "string",
+          "enum": [
+            "observed",
+            "decided",
+            "assumed"
+          ],
+          "description": "observed: seen in a source. decided: the owner chose it. assumed: a guess nobody has confirmed."
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids from this app's `sources` list.",
+          "uniqueItems": true
+        },
+        "asOf": {
+          "type": "string",
+          "format": "date",
+          "description": "The day it was last true. Written YYYY-MM-DD."
+        },
+        "by": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The person, agent or tool that recorded it."
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Anything a reader needs to judge it."
+        }
+      },
+      "required": [
+        "basis"
+      ]
+    },
+    "Source": {
+      "type": "object",
+      "description": "A place facts came from.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the source is called."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its web address."
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its path in a repository, when it is a file."
+        },
+        "retrieved": {
+          "type": "string",
+          "format": "date",
+          "description": "The day it was read. Written YYYY-MM-DD."
+        }
+      },
+      "required": [
+        "id",
+        "title"
+      ]
+    },
+    "Link": {
+      "type": "object",
+      "description": "A labeled web address.",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "website",
+            "app",
+            "docs",
+            "repository",
+            "status",
+            "changelog",
+            "support",
+            "store",
+            "social",
+            "other"
+          ],
+          "description": "What the link leads to."
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Text to show."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "The address."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        }
+      },
+      "required": [
+        "kind",
+        "url"
+      ]
+    },
+    "Lifecycle": {
+      "type": "object",
+      "description": "Where the app is on its way from idea to running business.",
+      "additionalProperties": false,
+      "properties": {
+        "stage": {
+          "type": "string",
+          "enum": [
+            "idea",
+            "planning",
+            "building",
+            "prelaunch",
+            "live",
+            "retired"
+          ],
+          "description": "idea: not committed. planning: deciding who it is for and how it earns. building: being made. prelaunch: works, not announced. live: open to its customers. retired: shut down."
+        },
+        "health": {
+          "type": "string",
+          "enum": [
+            "on-track",
+            "stalled",
+            "blocked",
+            "parked"
+          ],
+          "description": "parked: set aside on purpose, see `revisit`. stalled: nothing is moving. blocked: something named in `reason` is in the way."
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why it has this health."
+        },
+        "since": {
+          "type": "string",
+          "format": "date",
+          "description": "The day it entered this stage. Written YYYY-MM-DD."
+        },
+        "launched": {
+          "type": "string",
+          "format": "date",
+          "description": "The day it opened to customers. Written YYYY-MM-DD."
+        },
+        "revisit": {
+          "type": "string",
+          "format": "date",
+          "description": "The day to look at a parked app again. Written YYYY-MM-DD."
+        },
+        "framework": {
+          "type": "object",
+          "description": "The step in a finer-grained process, if you follow one.",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The process, such as `launchweek-9`."
+            },
+            "step": {
+              "type": "string",
+              "minLength": 1,
+              "description": "The step, such as `harden`."
+            }
+          },
+          "required": [
+            "name",
+            "step"
+          ]
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "One change of stage.",
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "type": "string",
+                "format": "date",
+                "description": "The day it changed. Written YYYY-MM-DD."
+              },
+              "to": {
+                "type": "string",
+                "minLength": 1,
+                "description": "The stage or step it moved to."
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Why, or what was done."
+              }
+            },
+            "required": [
+              "date",
+              "to"
+            ]
+          },
+          "description": "Past changes, oldest first."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "stage"
+      ]
+    },
+    "Business": {
+      "type": "object",
+      "description": "How the app works as a business.",
+      "additionalProperties": false,
+      "properties": {
+        "models": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "subscription",
+              "usage",
+              "credits",
+              "one-time",
+              "marketplace-fee",
+              "advertising",
+              "affiliate",
+              "lead-generation",
+              "sponsorship",
+              "services",
+              "donations",
+              "none"
+            ],
+            "description": "A way of earning."
+          },
+          "description": "Every way it earns or means to earn. `none` is for an app that is not meant to earn.",
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How it makes money, in one or two sentences."
+        },
+        "operator": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The legal entity that runs it."
+        },
+        "owner": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The person or team answerable for it."
+        },
+        "client": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The client, when it is built for someone else."
+        },
+        "takesMoney": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "test-only",
+            "not-applicable",
+            "unknown"
+          ],
+          "description": "Can a stranger pay today? yes needs a real payment path. test-only means payments are in test mode."
+        },
+        "costs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "A running cost.",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/Id"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "description": "What is paid for."
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "fixed",
+                  "per-use"
+                ],
+                "description": "fixed: same each period. per-use: grows with customers."
+              },
+              "money": {
+                "$ref": "#/$defs/Money"
+              },
+              "interval": {
+                "$ref": "#/$defs/Interval"
+              },
+              "visibility": {
+                "$ref": "#/$defs/Visibility",
+                "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+              },
+              "provenance": {
+                "$ref": "#/$defs/Provenance",
+                "description": "Where this came from and how sure it is."
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          },
+          "description": "Main running costs. Private unless marked public one by one."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      }
+    },
+    "Money": {
+      "type": "object",
+      "description": "An amount of money.",
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "type": "number",
+          "description": "The amount in whole currency units: 8 is eight dollars, 0.04 is four cents.",
+          "minimum": 0
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Three-letter currency code (ISO 4217), such as USD."
+        }
+      },
+      "required": [
+        "amount",
+        "currency"
+      ]
+    },
+    "Interval": {
+      "type": "string",
+      "enum": [
+        "day",
+        "week",
+        "month",
+        "quarter",
+        "year",
+        "once"
+      ],
+      "description": "How often."
+    },
+    "Customer": {
+      "type": "object",
+      "description": "A group of people the app is for, or is not for.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What you call them."
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "primary",
+            "secondary",
+            "feeder",
+            "excluded"
+          ],
+          "description": "primary: built for them first. feeder: often free, some grow into paying. excluded: deliberately not for them."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Who they are."
+        },
+        "job": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What they are trying to get done."
+        },
+        "trigger": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What makes them start looking."
+        },
+        "pains": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What is hard for them now."
+        },
+        "gains": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What better looks like to them."
+        },
+        "tried": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What they use or have tried instead."
+        },
+        "objections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Why they might not buy."
+        },
+        "whereToFind": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Places they already spend time."
+        },
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Their own words. Only real quotes; give the source in `provenance`."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "priority"
+      ]
+    },
+    "Alternative": {
+      "type": "object",
+      "description": "What a customer would use instead: a competitor, a habit or nothing.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its name."
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "competitor",
+            "substitute",
+            "in-house",
+            "do-nothing"
+          ],
+          "description": "competitor: same kind of product. substitute: a different way to get the job done. in-house: they build it."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its web address."
+        },
+        "strengths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What it does better."
+        },
+        "weaknesses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Where it falls short for this customer."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind"
+      ]
+    },
+    "Claim": {
+      "type": "object",
+      "description": "Something you say about the app, with what backs it up.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "claim": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The statement."
+        },
+        "proof": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What backs it up."
+        },
+        "customers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the customers it matters to.",
+          "uniqueItems": true
+        },
+        "against": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the alternatives it beats.",
+          "uniqueItems": true
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "claim"
+      ]
+    },
+    "Positioning": {
+      "type": "object",
+      "description": "Where the app sits in a customer's mind.",
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The kind of product people would file it under."
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1,
+          "description": "For whom, what it is, why it is different."
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Alternative"
+          },
+          "description": "What customers compare it with."
+        },
+        "differentiators": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Claim"
+          },
+          "description": "What it has that the alternatives do not."
+        },
+        "notFor": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Uses it does not try to serve."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      }
+    },
+    "Messaging": {
+      "type": "object",
+      "description": "The words used to sell it.",
+      "additionalProperties": false,
+      "properties": {
+        "oneLiner": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The app in one sentence."
+        },
+        "headline": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Main heading on the home page."
+        },
+        "subheadline": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The line under it."
+        },
+        "problem": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The customer's problem, said back to them."
+        },
+        "promise": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What changes for them."
+        },
+        "plan": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "The steps to get there, in order."
+        },
+        "success": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Life after."
+        },
+        "stakes": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it costs them to do nothing."
+        },
+        "callsToAction": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "A thing you ask the visitor to do.",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "description": "The button text."
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://",
+                "description": "Where it leads."
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "secondary"
+                ],
+                "description": "primary: the one you want most."
+              }
+            },
+            "required": [
+              "label",
+              "role"
+            ]
+          },
+          "description": "What you ask visitors to do."
+        },
+        "voice": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "How it should sound."
+        },
+        "avoid": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Words and claims not to use."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      }
+    },
+    "Goal": {
+      "type": "object",
+      "description": "A result to reach.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The result."
+        },
+        "metric": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The `key` of the metric that shows it."
+        },
+        "target": {
+          "type": "number",
+          "description": "The number to reach."
+        },
+        "due": {
+          "type": "string",
+          "format": "date",
+          "description": "The day to reach it by. Written YYYY-MM-DD."
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "planned",
+            "active",
+            "met",
+            "missed",
+            "dropped"
+          ],
+          "description": "Where it stands."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "statement"
+      ]
+    },
+    "Strategy": {
+      "type": "object",
+      "description": "What you are trying to do and what you have decided. Private unless it says public itself.",
+      "additionalProperties": false,
+      "properties": {
+        "vision": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The world if this works."
+        },
+        "goals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Goal"
+          },
+          "description": "Results to reach."
+        },
+        "priorities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What comes first, in order."
+        },
+        "nonGoals": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What you will not do."
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "Something that must be true for this to work.",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/Id"
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "description": "What must be true."
+              },
+              "test": {
+                "type": "string",
+                "minLength": 1,
+                "description": "How to find out."
+              },
+              "state": {
+                "type": "string",
+                "enum": [
+                  "untested",
+                  "holding",
+                  "broken"
+                ],
+                "description": "What is known so far."
+              },
+              "provenance": {
+                "$ref": "#/$defs/Provenance",
+                "description": "Where this came from and how sure it is."
+              }
+            },
+            "required": [
+              "id",
+              "statement",
+              "state"
+            ]
+          },
+          "description": "What the plan rests on."
+        },
+        "risks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "Something that could go wrong.",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/Id"
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "description": "What could go wrong."
+              },
+              "response": {
+                "type": "string",
+                "minLength": 1,
+                "description": "What you will do about it."
+              },
+              "provenance": {
+                "$ref": "#/$defs/Provenance",
+                "description": "Where this came from and how sure it is."
+              }
+            },
+            "required": [
+              "id",
+              "statement"
+            ]
+          },
+          "description": "What could go wrong."
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "A choice that was made.",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/Id"
+              },
+              "date": {
+                "type": "string",
+                "format": "date",
+                "description": "The day it was made. Written YYYY-MM-DD."
+              },
+              "decision": {
+                "type": "string",
+                "minLength": 1,
+                "description": "What was chosen."
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "description": "The reason."
+              },
+              "by": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Who made it."
+              },
+              "provenance": {
+                "$ref": "#/$defs/Provenance",
+                "description": "Where this came from and how sure it is."
+              }
+            },
+            "required": [
+              "id",
+              "decision"
+            ]
+          },
+          "description": "Choices made."
+        },
+        "openQuestions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What still has to be decided. Never in a public export."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      }
+    },
+    "Price": {
+      "type": "object",
+      "description": "One way to pay for a plan.",
+      "additionalProperties": false,
+      "properties": {
+        "money": {
+          "$ref": "#/$defs/Money"
+        },
+        "interval": {
+          "$ref": "#/$defs/Interval",
+          "description": "How often it is charged. Leave out for a per-unit price."
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What one charge buys when it is not the whole plan: `seat`, `slide`, `credit`."
+        },
+        "from": {
+          "type": "number",
+          "description": "The price applies from this many units.",
+          "minimum": 0
+        },
+        "upTo": {
+          "type": "number",
+          "description": "The price applies up to this many units.",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "money"
+      ]
+    },
+    "Allowance": {
+      "type": "object",
+      "description": "An amount included in a plan.",
+      "additionalProperties": false,
+      "properties": {
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What is counted."
+        },
+        "amount": {
+          "type": "number",
+          "description": "How many.",
+          "minimum": 0
+        },
+        "interval": {
+          "$ref": "#/$defs/Interval"
+        },
+        "rollsOver": {
+          "type": "boolean",
+          "description": "Whether unused amounts carry into the next period."
+        }
+      },
+      "required": [
+        "unit",
+        "amount",
+        "interval"
+      ]
+    },
+    "Plan": {
+      "type": "object",
+      "description": "Something a customer can sign up for or buy.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The name customers see."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Who it suits."
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "planned",
+            "on-sale",
+            "closed"
+          ],
+          "description": "planned: announced or being prepared. on-sale: can be had today. closed: existing customers only."
+        },
+        "customers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the customers it is aimed at.",
+          "uniqueItems": true
+        },
+        "prices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Price"
+          },
+          "description": "Ways to pay. An empty list means free; for a price on request use `contactSales`."
+        },
+        "contactSales": {
+          "type": "boolean",
+          "description": "The price is given on request."
+        },
+        "includes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Allowance"
+          },
+          "description": "Amounts included."
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What else is included."
+        },
+        "trialDays": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Length of the free trial in days."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "state",
+        "prices"
+      ]
+    },
+    "Pricing": {
+      "type": "object",
+      "description": "What it costs.",
+      "additionalProperties": false,
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The pricing in one sentence."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "The public pricing page."
+        },
+        "plans": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Plan"
+          },
+          "description": "Every plan, cheapest first."
+        },
+        "refunds": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The refund rule."
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why it is priced this way."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "plans"
+      ]
+    },
+    "Channel": {
+      "type": "object",
+      "description": "A way people find the app.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "search",
+            "answer-engines",
+            "content",
+            "social",
+            "video",
+            "email",
+            "community",
+            "directory",
+            "marketplace",
+            "partner",
+            "referral",
+            "sister-app",
+            "paid-search",
+            "paid-social",
+            "outbound",
+            "events",
+            "press",
+            "other"
+          ],
+          "description": "The sort of channel."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its name, such as the network or newsletter."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Your page or profile there."
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "idea",
+            "planned",
+            "active",
+            "paused",
+            "stopped"
+          ],
+          "description": "Whether it is in use."
+        },
+        "customers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the customers it reaches.",
+          "uniqueItems": true
+        },
+        "approach": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What you do there and how often."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "state"
+      ]
+    },
+    "SearchTopic": {
+      "type": "object",
+      "description": "Something people search or ask for that should lead here.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "phrase": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The search or question, as people put it."
+        },
+        "where": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "search",
+              "answer-engines"
+            ],
+            "description": "Where they ask."
+          },
+          "description": "Where it is asked.",
+          "uniqueItems": true
+        },
+        "page": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "The page meant to answer it."
+        },
+        "customers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the customers who ask it.",
+          "uniqueItems": true
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "phrase"
+      ]
+    },
+    "Marketing": {
+      "type": "object",
+      "description": "The steady work of being found.",
+      "additionalProperties": false,
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The approach in a sentence or two."
+        },
+        "channels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Channel"
+          },
+          "description": "Ways people find it."
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SearchTopic"
+          },
+          "description": "Searches and questions to win."
+        },
+        "themes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Subjects you keep publishing on."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      }
+    },
+    "Campaign": {
+      "type": "object",
+      "description": "A push with a start and an end: a launch, a sale, an announcement.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What you call it."
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "launch",
+            "feature",
+            "offer",
+            "event",
+            "content",
+            "partnership",
+            "advertising",
+            "other"
+          ],
+          "description": "The sort of push."
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "idea",
+            "planned",
+            "running",
+            "done",
+            "cancelled"
+          ],
+          "description": "Where it stands."
+        },
+        "starts": {
+          "type": "string",
+          "format": "date",
+          "description": "First day. Written YYYY-MM-DD."
+        },
+        "ends": {
+          "type": "string",
+          "format": "date",
+          "description": "Last day. Written YYYY-MM-DD."
+        },
+        "goal": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it should bring."
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The one thing it says."
+        },
+        "offer": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What people get, if there is a deal."
+        },
+        "channels": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the channels used.",
+          "uniqueItems": true
+        },
+        "customers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Ids of the customers it is aimed at.",
+          "uniqueItems": true
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Link"
+          },
+          "description": "Posts, pages and listings."
+        },
+        "result": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What happened."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "state"
+      ]
+    },
+    "Promotion": {
+      "type": "object",
+      "description": "Launches and campaigns.",
+      "additionalProperties": false,
+      "properties": {
+        "campaigns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Campaign"
+          },
+          "description": "Every push, oldest first."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "campaigns"
+      ]
+    },
+    "Brand": {
+      "type": "object",
+      "description": "Name and look.",
+      "additionalProperties": false,
+      "properties": {
+        "spelling": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The exact way to write the name."
+        },
+        "logo": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Web address or repository path of the logo."
+        },
+        "favicon": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Web address or repository path of the favicon."
+        },
+        "socialImage": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Web address or repository path of the sharing image."
+        },
+        "guide": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Web address or repository path of the brand guide."
+        },
+        "colors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "description": "A brand color.",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Its name or role."
+              },
+              "value": {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$",
+                "description": "Six-digit hex."
+              }
+            },
+            "required": [
+              "name",
+              "value"
+            ]
+          },
+          "description": "Main colors."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      }
+    },
+    "Legal": {
+      "type": "object",
+      "description": "Public legal pages.",
+      "additionalProperties": false,
+      "properties": {
+        "privacy": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Privacy policy."
+        },
+        "terms": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Terms of service."
+        },
+        "refunds": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Refund policy."
+        },
+        "governingLaw": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The law the terms name."
+        },
+        "contact": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Public address for legal questions."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      }
+    },
+    "Metric": {
+      "type": "object",
+      "description": "One number at one time. Private unless it says public itself.",
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "description": "What is measured. Use these where they fit: users_total, users_active, customers_paying, subscriptions_active, mrr, revenue, churn_rate, signups, visits, search_clicks, search_impressions, ai_referral_visits, ai_citations."
+        },
+        "value": {
+          "type": "number",
+          "description": "The number."
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "`count`, `ratio` (0.05 is five percent) or a currency code."
+        },
+        "starts": {
+          "type": "string",
+          "format": "date",
+          "description": "First day it covers. Written YYYY-MM-DD."
+        },
+        "ends": {
+          "type": "string",
+          "format": "date",
+          "description": "Last day it covers, or the day it was read. Written YYYY-MM-DD."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "key",
+        "value",
+        "unit",
+        "ends"
+      ]
+    },
+    "Evidence": {
+      "type": "object",
+      "description": "Proof of a check's result.",
+      "additionalProperties": false,
+      "properties": {
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What was seen. Never paste a key, password or token."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Where to see it."
+        }
+      },
+      "required": [
+        "note"
+      ]
+    },
+    "Check": {
+      "type": "object",
+      "description": "One thing the business needs, and whether it is in place. Private unless it says public itself.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What should be true."
+        },
+        "area": {
+          "type": "string",
+          "enum": [
+            "domain",
+            "sign-in",
+            "payments",
+            "email",
+            "analytics",
+            "search",
+            "answer-engines",
+            "brand",
+            "legal",
+            "support",
+            "marketing",
+            "security",
+            "other"
+          ],
+          "description": "The part of the business it belongs to."
+        },
+        "standard": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The rule it comes from, such as `da-excellence/BIL-01`."
+        },
+        "result": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown",
+            "waived",
+            "not-applicable"
+          ],
+          "description": "unknown: nobody has looked, or there is no proof. waived: failing, and accepted for the reason given."
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "blocks-money",
+            "important",
+            "nice-to-have"
+          ],
+          "description": "blocks-money: the app cannot earn until it passes."
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "description": "Proof. Needed for a pass or a fail."
+        },
+        "checked": {
+          "type": "string",
+          "format": "date",
+          "description": "The day it was checked. Written YYYY-MM-DD."
+        },
+        "by": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The person, agent or tool that checked."
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Why it is waived or does not apply."
+        },
+        "fix": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What to do next, clear enough to hand to an agent."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "area",
+        "result"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "result": {
+                "enum": [
+                  "pass",
+                  "fail"
+                ]
+              }
+            },
+            "required": [
+              "result"
+            ]
+          },
+          "then": {
+            "required": [
+              "evidence",
+              "checked"
+            ],
+            "properties": {
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "result": {
+                "const": "waived"
+              }
+            },
+            "required": [
+              "result"
+            ]
+          },
+          "then": {
+            "required": [
+              "reason"
+            ]
+          }
+        }
+      ]
+    },
+    "Agent": {
+      "type": "object",
+      "description": "What an AI agent may do for the business. Private unless it says public itself.",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What you call it."
+        },
+        "job": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it is for."
+        },
+        "may": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What it can do alone."
+        },
+        "needsApproval": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What it must ask about first."
+        },
+        "never": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "What it must not do."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance",
+          "description": "Where this came from and how sure it is."
+        }
+      },
+      "required": [
+        "id",
+        "job"
+      ]
+    },
+    "Document": {
+      "type": "object",
+      "description": "A longer piece of writing that goes with this file, such as a brand guide or a marketing plan.",
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it is called."
+        },
+        "about": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it covers."
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its path, relative to this file."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its web address."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        }
+      },
+      "required": [
+        "title"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "path"
+          ]
+        },
+        {
+          "required": [
+            "url"
+          ]
+        }
+      ]
+    },
+    "Technical": {
+      "type": "object",
+      "description": "Pointer to the OpenBlueprint file that describes how the app is built. Both files use the same id.",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Its path, relative to this file."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Its web address."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this part. Without it, the part follows what it sits in, unless it is a part that is private by default."
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "path"
+          ]
+        },
+        {
+          "required": [
+            "url"
+          ]
+        }
+      ]
+    },
+    "Venture": {
+      "type": "object",
+      "description": "One app and the business around it. Only id, name and lifecycle are needed; add the rest as you learn it.",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "lifecycle"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The name customers see."
+        },
+        "tagline": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A few words under the name."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What it does, in plain words."
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "app",
+            "api",
+            "content-site",
+            "marketplace",
+            "community",
+            "open-source",
+            "service",
+            "other"
+          ],
+          "description": "app: people sign in and use it. api: other software calls it. content-site: people come to read."
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility",
+          "description": "Who may see this app's file. Without it, private."
+        },
+        "domain": {
+          "type": "string",
+          "pattern": "^([a-z0-9-]+\\.)+[a-z]{2,}$",
+          "description": "Main domain, without https:// or www."
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Link"
+          },
+          "description": "Main addresses."
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Words to find it by."
+        },
+        "lifecycle": {
+          "$ref": "#/$defs/Lifecycle"
+        },
+        "business": {
+          "$ref": "#/$defs/Business"
+        },
+        "customers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Customer"
+          },
+          "description": "Who it is for, and who it is not for."
+        },
+        "positioning": {
+          "$ref": "#/$defs/Positioning"
+        },
+        "messaging": {
+          "$ref": "#/$defs/Messaging"
+        },
+        "strategy": {
+          "$ref": "#/$defs/Strategy"
+        },
+        "pricing": {
+          "$ref": "#/$defs/Pricing"
+        },
+        "marketing": {
+          "$ref": "#/$defs/Marketing"
+        },
+        "promotion": {
+          "$ref": "#/$defs/Promotion"
+        },
+        "brand": {
+          "$ref": "#/$defs/Brand"
+        },
+        "legal": {
+          "$ref": "#/$defs/Legal"
+        },
+        "metrics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Metric"
+          },
+          "description": "Numbers, newest last. Private unless marked public one by one."
+        },
+        "readiness": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Check"
+          },
+          "description": "What the business needs and what is in place. Private unless marked public one by one."
+        },
+        "agents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Agent"
+          },
+          "description": "AI agents that work on the business, and what they may do."
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Rules nobody working on this may break, such as claims never to make. Never in a public export."
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Document"
+          },
+          "description": "Longer writing that goes with this file."
+        },
+        "technical": {
+          "$ref": "#/$defs/Technical"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Source"
+          },
+          "description": "Where facts in this file came from."
+        },
+        "extensions": {
+          "type": "object",
+          "description": "Your own data, each part under a name you own, such as `com.example.review`. Tools keep it and ignore it, and a public export leaves it out. Never put secrets here.",
+          "additionalProperties": true,
+          "propertyNames": {
+            "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"
+          }
+        }
+      }
+    }
+  }
+}
